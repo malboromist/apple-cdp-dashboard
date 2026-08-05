@@ -1,0 +1,821 @@
+Year,Questionnaire,Page,Section,Question_ID,Level,Question
+2019,Climate,1,additional metrics,C0.1,2,Give a general description and introduction to your organization.
+2019,Climate,1,additional metrics,C0.2,2,State the start and end date of the year for which you are reporting data.
+2019,Climate,1,additional metrics,C0.3,2,Select the countries/regions for which you will be supplying data.
+2019,Climate,1,additional metrics,C0.4,2,Select the currency used for all financial information disclosed throughout your response.
+2019,Climate,1,additional metrics,C0.5,2,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should
+2019,Climate,38,additional metrics,C9.1,2,Provide any additional climate-related metrics relevant to your business.
+2019,Climate,46,additional metrics,C14.1,2,Provide details for the person that has signed off (approved) your CDP climate change response.
+2020,Climate,1,additional metrics,C0.1,2,Give a general description and introduction to your organization.
+2020,Climate,1,additional metrics,C0.2,2,State the start and end date of the year for which you are reporting data.
+2020,Climate,1,additional metrics,C0.3,2,Select the countries/areas for which you will be supplying data.
+2020,Climate,1,additional metrics,C0.4,2,Select the currency used for all financial information disclosed throughout your response.
+2020,Climate,1,additional metrics,C0.5,2,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should
+2020,Climate,36,additional metrics,C9.1,2,Provide any additional climate-related metrics relevant to your business.
+2020,Climate,47,additional metrics,C15.1,2,Provide details for the person that has signed off (approved) your CDP climate change response.
+2021,Climate,1,additional metrics,C0.1,2,Give a general description and introduction to your organization.
+2021,Climate,1,additional metrics,C0.2,2,State the start and end date of the year for which you are reporting data.
+2021,Climate,1,additional metrics,C0.3,2,Select the countries/areas for which you will be supplying data.
+2021,Climate,1,additional metrics,C0.4,2,Select the currency used for all financial information disclosed throughout your response.
+2021,Climate,1,additional metrics,C0.5,2,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should
+2021,Climate,35,additional metrics,C9.1,2,Provide any additional climate-related metrics relevant to your business.
+2021,Climate,45,additional metrics,C15.1,2,Provide details for the person that has signed off (approved) your CDP climate change response.
+2022,Climate,1,additional metrics,C0.1,2,Give a general description and introduction to your organization.
+2022,Climate,1,additional metrics,C0.2,2,State the start and end date of the year for which you are reporting data.
+2022,Climate,1,additional metrics,C0.3,2,Select the countries/areas in which you operate.
+2022,Climate,1,additional metrics,C0.4,2,Select the currency used for all financial information disclosed throughout your response.
+2022,Climate,1,additional metrics,C0.5,2,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should
+2022,Climate,1,additional metrics,C0.8,2,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?"
+2022,Climate,81,additional metrics,C9.1,2,Provide any additional climate-related metrics relevant to your business.
+2022,Climate,95,additional metrics,C15.1,2,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?
+2022,Climate,95,additional metrics,C15.2,2,Has your organization made a public commitment and/or endorsed any initiatives related to biodiversity?
+2022,Climate,95,additional metrics,C15.3,2,Does your organization assess the impact of its value chain on biodiversity?
+2022,Climate,95,additional metrics,C15.4,2,What actions has your organization taken in the reporting year to progress your biodiversity-related commitments?
+2022,Climate,96,additional metrics,C15.5,2,Does your organization use biodiversity indicators to monitor performance across its activities?
+2022,Climate,96,additional metrics,C15.6,2,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP
+2022,Climate,96,additional metrics,C16.1,2,Provide details for the person that has signed off (approved) your CDP climate change response.
+2023,Climate,1,additional metrics,C0.1,2,Give a general description and introduction to your organization.
+2023,Climate,1,additional metrics,C0.3,2,Select the countries/areas in which you operate.
+2023,Climate,2,additional metrics,C0.4,2,Select the currency used for all financial information disclosed throughout your response.
+2023,Climate,2,additional metrics,C0.5,2,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should
+2023,Climate,2,additional metrics,C0.8,2,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?"
+2023,Climate,116,additional metrics,C9.1,2,Provide any additional climate-related metrics relevant to your business.
+2023,Climate,130,additional metrics,C15.1,2,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?
+2023,Climate,130,additional metrics,C15.2,2,Has your organization made a public commitment and/or endorsed any initiatives related to biodiversity?
+2023,Climate,131,additional metrics,C15.3,2,Does your organization assess the impacts and dependencies of its value chain on biodiversity?
+2023,Climate,131,additional metrics,C15.4,2,Does your organization have activities located in or near to biodiversity- sensitive areas in the reporting year?
+2023,Climate,131,additional metrics,C15.5,2,What actions has your organization taken in the reporting year to progress your biodiversity-related commitments?
+2023,Climate,131,additional metrics,C15.6,2,Does your organization use biodiversity indicators to monitor performance across its activities?
+2023,Climate,131,additional metrics,C15.7,2,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP
+2023,Climate,132,additional metrics,C16.1,2,Provide details for the person that has signed off (approved) your CDP climate change response.
+2024,Corporate,7,additional metrics,1.1,2,In which language are you submitting your response?
+2024,Corporate,7,additional metrics,1.2,2,Select the currency used for all financial information disclosed throughout your response.
+2024,Corporate,7,additional metrics,1.3,2,Provide an overview and introduction to your organization.
+2024,Corporate,7,additional metrics,1.3.2,3,Organization type
+2024,Corporate,7,additional metrics,1.3.3,3,Description of organization
+2024,Corporate,8,additional metrics,1.4.1,3,What is your organization’s annual revenue for the reporting period?
+2024,Corporate,8,additional metrics,1.5,2,Provide details on your reporting boundary.
+2024,Corporate,8,additional metrics,1.5.1,3,Is your reporting boundary for your CDP disclosure the same as that used in your financial statements?
+2024,Corporate,8,additional metrics,1.5.2,3,How does your reporting boundary differ to that used in your financial statement?
+2024,Corporate,8,additional metrics,1.6,2,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?"
+2024,Corporate,9,additional metrics,1.7,2,Select the countries/areas in which you operate.
+2024,Corporate,10,additional metrics,1.24,2,Has your organization mapped its value chain?
+2024,Corporate,10,additional metrics,1.24.1,3,Value chain mapped
+2024,Corporate,10,additional metrics,1.24.2,3,Value chain stages covered in mapping
+2024,Corporate,10,additional metrics,1.24.7,3,Description of mapping process and coverage
+2024,Corporate,471,additional metrics,13.1,2,"Indicate if any environmental information included in your CDP response (not already reported in 7.9.1/2/3,"
+2024,Corporate,472,additional metrics,13.3,2,Provide the following information for the person that has signed off (approved) your CDP response.
+2024,Corporate,472,additional metrics,13.3.1,3,Job title
+2024,Corporate,472,additional metrics,13.3.2,3,Corresponding job category
+2025,Corporate,6,additional metrics,1.1,2,In which language are you submitting your response?
+2025,Corporate,6,additional metrics,1.2,2,Select the currency used for all financial information disclosed throughout your response.
+2025,Corporate,6,additional metrics,1.3,2,Provide an overview and introduction to your organization.
+2025,Corporate,6,additional metrics,1.3.2,3,Organization type
+2025,Corporate,6,additional metrics,1.3.3,3,Description of organization
+2025,Corporate,7,additional metrics,1.4.1,3,What is your organization’s annual revenue for the reporting period?
+2025,Corporate,7,additional metrics,1.5,2,Provide details on your reporting boundary.
+2025,Corporate,7,additional metrics,1.5.1,3,Is your reporting boundary for your CDP disclosure the same as that used in your financial statements?
+2025,Corporate,7,additional metrics,1.5.2,3,How does your reporting boundary differ to that used in your financial statement?
+2025,Corporate,7,additional metrics,1.6,2,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?"
+2025,Corporate,8,additional metrics,1.7,2,Select the countries/areas in which you operate.
+2025,Corporate,9,additional metrics,1.24,2,Has your organization mapped its value chain?
+2025,Corporate,9,additional metrics,1.24.1,3,Value chain mapped
+2025,Corporate,9,additional metrics,1.24.2,3,Value chain stages covered in mapping
+2025,Corporate,9,additional metrics,1.24.7,3,Description of mapping process and coverage
+2025,Corporate,450,additional metrics,13.1,2,"Indicate if any environmental information included in your CDP response (not already reported in 7.9.1/2/3,"
+2025,Corporate,451,additional metrics,13.3,2,Provide the following information for the person that has signed off (approved) your CDP response.
+2025,Corporate,451,additional metrics,13.3.1,3,Job title
+2025,Corporate,451,additional metrics,13.3.2,3,Corresponding job category
+2019,Climate,1,governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2019,Climate,2,governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2019,Climate,2,governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2019,Climate,2,governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2019,Climate,2,governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2019,Climate,2,governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2019,Climate,3,governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2020,Climate,1,governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2020,Climate,2,governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2020,Climate,2,governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2020,Climate,2,governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2020,Climate,2,governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2020,Climate,2,governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2020,Climate,3,governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2021,Climate,1,governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2021,Climate,2,governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2021,Climate,2,governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2021,Climate,2,governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2021,Climate,2,governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2021,Climate,2,governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2021,Climate,3,governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2022,Climate,2,governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2022,Climate,2,governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2022,Climate,2,governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2022,Climate,2,governance,C1.1d,2,Does your organization have at least one board member with competence on climate-related issues?
+2022,Climate,2,governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2022,Climate,2,governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2022,Climate,3,governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2022,Climate,3,governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2023,Climate,3,governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2023,Climate,3,governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2023,Climate,3,governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2023,Climate,3,governance,C1.1d,2,Does your organization have at least one board member with competence on climate-related issues?
+2023,Climate,4,governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2023,Climate,4,governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2023,Climate,4,governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2024,Corporate,23,governance,4.1,2,Does your organization have a board of directors or an equivalent governing body?
+2024,Corporate,23,governance,4.1.1,3,Board of directors or equivalent governing body
+2024,Corporate,23,governance,4.1.2,3,Frequency with which the board or equivalent meets
+2024,Corporate,23,governance,4.1.3,3,Types of directors your board or equivalent is comprised of
+2024,Corporate,23,governance,4.1.4,3,Board diversity and inclusion policy
+2024,Corporate,23,governance,4.1.5,3,Briefly describe what the policy covers
+2024,Corporate,25,governance,4.2,2,Does your organization’s board have competency on environmental issues?
+2024,Corporate,25,governance,4.2.1,3,Board-level competency on this environmental issue
+2024,Corporate,26,governance,4.2.2,3,Mechanisms to maintain an environmentally competent board
+2024,Corporate,26,governance,4.2.3,3,Environmental expertise of the board member
+2024,Corporate,26,governance,4.3,2,Is there management-level responsibility for environmental issues within your organization?
+2024,Corporate,26,governance,4.3.1,3,Provide the highest senior management-level positions or committees with responsibility for environmental issues
+2024,Corporate,28,governance,4.5,2,"Do you provide monetary incentives for the management of environmental issues, including the attainment of"
+2024,Corporate,28,governance,4.5.1,3,Provision of monetary incentives related to this environmental issue
+2024,Corporate,28,governance,4.5.3,3,Please explain
+2024,Corporate,30,governance,4.6,2,Does your organization have an environmental policy that addresses environmental issues?
+2024,Corporate,31,governance,4.6.1,3,Provide details of your environmental policies.
+2024,Corporate,33,governance,4.1,2,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2024,Corporate,33,governance,4.10.1,3,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2024,Corporate,33,governance,4.10.2,3,Collaborative framework or initiative
+2024,Corporate,33,governance,4.10.3,3,Describe your organization’s role within each framework or initiative
+2024,Corporate,33,governance,4.11,2,"In the reporting year, did your organization engage in activities that could directly or indirectly influence policy, law,"
+2024,Corporate,33,governance,4.11.1,3,"External engagement activities that could directly or indirectly influence policy, law, or regulation that may impact"
+2024,Corporate,34,governance,4.11.2,3,Indicate whether your organization has a public commitment or position statement to conduct your engagement
+2024,Corporate,34,governance,4.11.3,3,Global environmental treaties or policy goals in line with public commitment or position statement
+2024,Corporate,34,governance,4.11.4,3,Attach commitment or position statement
+2024,Corporate,34,governance,4.11.5,3,Indicate whether your organization is registered on a transparency register
+2024,Corporate,34,governance,4.11.6,3,Types of transparency register your organization is registered on
+2024,Corporate,34,governance,4.11.7,3,Disclose the transparency registers on which your organization is registered & the relevant ID numbers for your
+2024,Corporate,35,governance,4.11.8,3,Describe the process your organization has in place to ensure that your external engagement activities are
+2024,Corporate,61,governance,4.12,2,Have you published information about your organization’s response to environmental issues for this reporting year
+2024,Corporate,61,governance,4.12.1,3,Provide details on the information published about your organization’s response to environmental issues for this
+2025,Corporate,21,governance,4.1,2,Does your organization have a board of directors or an equivalent governing body?
+2025,Corporate,21,governance,4.1.1,3,Board of directors or equivalent governing body
+2025,Corporate,21,governance,4.1.2,3,Frequency with which the board or equivalent meets
+2025,Corporate,21,governance,4.1.3,3,Types of directors your board or equivalent is comprised of
+2025,Corporate,21,governance,4.1.4,3,Board diversity and inclusion policy
+2025,Corporate,21,governance,4.1.5,3,Briefly describe what the policy covers
+2025,Corporate,23,governance,4.2,2,Does your organization’s board have competency on environmental issues?
+2025,Corporate,23,governance,4.2.1,3,Board-level competency on this environmental issue
+2025,Corporate,23,governance,4.2.2,3,Mechanisms to maintain an environmentally competent board
+2025,Corporate,24,governance,4.2.3,3,Environmental expertise of the board member
+2025,Corporate,24,governance,4.3,2,Is there management-level responsibility for environmental issues within your organization?
+2025,Corporate,24,governance,4.3.1,3,Provide the highest senior management-level positions or committees with responsibility for environmental issues
+2025,Corporate,26,governance,4.5,2,"Do you provide monetary incentives for the management of environmental issues, including the attainment of"
+2025,Corporate,26,governance,4.5.1,3,Provide further details on the monetary incentives provided for the management of environmental issues (do not
+2025,Corporate,28,governance,4.6,2,Does your organization have an environmental policy that addresses environmental issues?
+2025,Corporate,28,governance,4.6.1,3,Provide details of your environmental policies.
+2025,Corporate,30,governance,4.1,2,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2025,Corporate,30,governance,4.10.1,3,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2025,Corporate,30,governance,4.10.2,3,Collaborative framework or initiative
+2025,Corporate,31,governance,4.10.3,3,Describe your organization’s role within each framework or initiative
+2025,Corporate,31,governance,4.11,2,"In the reporting year, did your organization engage in activities that could directly or indirectly influence policy, law,"
+2025,Corporate,31,governance,4.11.1,3,"External engagement activities that could directly or indirectly influence policy, law, or regulation that may impact"
+2025,Corporate,31,governance,4.11.2,3,Indicate whether your organization has a public commitment or position statement to conduct your engagement
+2025,Corporate,31,governance,4.11.3,3,Global environmental treaties or policy goals in line with public commitment or position statement
+2025,Corporate,31,governance,4.11.4,3,Attach commitment or position statement
+2025,Corporate,32,governance,4.11.5,3,Indicate whether your organization is registered on a transparency register
+2025,Corporate,32,governance,4.11.6,3,Types of transparency register your organization is registered on
+2025,Corporate,32,governance,4.11.7,3,Disclose the transparency registers on which your organization is registered & the relevant ID numbers for your
+2025,Corporate,54,governance,4.12,2,Have you published information about your organization’s response to environmental issues for this reporting year
+2025,Corporate,55,governance,4.12.1,3,Provide details on the information published about your organization’s response to environmental issues for this
+2019,Climate,4,risk,C2.1,2,"Describe what your organization considers to be short-, medium- and long-term horizons."
+2019,Climate,4,risk,C2.2,2,"Select the option that best describes how your organization's processes for identifying, assessing, and managing climate-related issues are integrated into"
+2019,Climate,4,risk,C2.2a,2,Select the options that best describe your organization's frequency and time horizon for identifying and assessing climate-related risks.
+2019,Climate,4,risk,C2.2b,2,Provide further details on your organization’s process(es) for identifying and assessing climate-related risks.
+2019,Climate,5,risk,C2.2c,2,Which of the following risk types are considered in your organization's climate-related risk assessments?
+2019,Climate,6,risk,C2.2d,2,Describe your process(es) for managing climate-related risks and opportunities.
+2019,Climate,7,risk,C2.3,2,Have you identified any inherent climate-related risks with the potential to have a substantive financial or strategic impact on your business?
+2019,Climate,7,risk,C2.3a,2,Provide details of risks identified with the potential to have a substantive financial or strategic impact on your business.
+2019,Climate,10,risk,C2.4,2,Have you identified any climate-related opportunities with the potential to have a substantive financial or strategic impact on your business?
+2019,Climate,10,risk,C2.4a,2,Provide details of opportunities identified with the potential to have a substantive financial or strategic impact on your business.
+2019,Climate,12,risk,C2.5,2,Describe where and how the identified risks and opportunities have impacted your business.
+2019,Climate,13,risk,C2.6,2,Describe where and how the identified risks and opportunities have been factored into your financial planning process.
+2020,Climate,3,risk,C2.1,2,"Does your organization have a process for identifying, assessing, and responding to climate-related risks and opportunities?"
+2020,Climate,3,risk,C2.1a,2,"How does your organization define short-, medium- and long-term time horizons?"
+2020,Climate,3,risk,C2.1b,2,How does your organization define substantive financial or strategic impact on your business?
+2020,Climate,4,risk,C2.2,2,"Describe your process(es) for identifying, assessing and responding to climate-related risks and opportunities."
+2020,Climate,4,risk,C2.2a,2,Which risk types are considered in your organization's climate-related risk assessments?
+2020,Climate,5,risk,C2.3,2,Have you identified any inherent climate-related risks with the potential to have a substantive financial or strategic impact on your business?
+2020,Climate,5,risk,C2.3a,2,Provide details of risks identified with the potential to have a substantive financial or strategic impact on your business.
+2020,Climate,8,risk,C2.4,2,Have you identified any climate-related opportunities with the potential to have a substantive financial or strategic impact on your business?
+2020,Climate,8,risk,C2.4a,2,Provide details of opportunities identified with the potential to have a substantive financial or strategic impact on your business.
+2021,Climate,3,risk,C2.1,2,"Does your organization have a process for identifying, assessing, and responding to climate-related risks and opportunities?"
+2021,Climate,3,risk,C2.1a,2,"How does your organization define short-, medium- and long-term time horizons?"
+2021,Climate,3,risk,C2.1b,2,How does your organization define substantive financial or strategic impact on your business?
+2021,Climate,4,risk,C2.2,2,"Describe your process(es) for identifying, assessing and responding to climate-related risks and opportunities."
+2021,Climate,4,risk,C2.2a,2,Which risk types are considered in your organization's climate-related risk assessments?
+2021,Climate,5,risk,C2.3,2,Have you identified any inherent climate-related risks with the potential to have a substantive financial or strategic impact on your business?
+2021,Climate,5,risk,C2.3a,2,Provide details of risks identified with the potential to have a substantive financial or strategic impact on your business.
+2021,Climate,8,risk,C2.4,2,Have you identified any climate-related opportunities with the potential to have a substantive financial or strategic impact on your business?
+2021,Climate,8,risk,C2.4a,2,Provide details of opportunities identified with the potential to have a substantive financial or strategic impact on your business.
+2022,Climate,4,risk,C2.1,2,"Does your organization have a process for identifying, assessing, and responding to climate-related risks and opportunities?"
+2022,Climate,4,risk,C2.1a,2,"How does your organization define short-, medium- and long-term time horizons?"
+2022,Climate,4,risk,C2.1b,2,How does your organization define substantive financial or strategic impact on your business?
+2022,Climate,4,risk,C2.2,2,"Describe your process(es) for identifying, assessing and responding to climate-related risks and opportunities."
+2022,Climate,5,risk,C2.2a,2,Which risk types are considered in your organization's climate-related risk assessments?
+2022,Climate,6,risk,C2.3,2,Have you identified any inherent climate-related risks with the potential to have a substantive financial or strategic impact on your business?
+2022,Climate,6,risk,C2.3a,2,Provide details of risks identified with the potential to have a substantive financial or strategic impact on your business.
+2022,Climate,7,risk,C2.4,2,Have you identified any climate-related opportunities with the potential to have a substantive financial or strategic impact on your business?
+2022,Climate,8,risk,C2.4a,2,Provide details of opportunities identified with the potential to have a substantive financial or strategic impact on your business.
+2023,Climate,5,risk,C2.1,2,"Does your organization have a process for identifying, assessing, and responding to climate-related risks and opportunities?"
+2023,Climate,6,risk,C2.1a,2,"How does your organization define short-, medium- and long-term time horizons?"
+2023,Climate,6,risk,C2.1b,2,How does your organization define substantive financial or strategic impact on your business?
+2023,Climate,6,risk,C2.2,2,"Describe your process(es) for identifying, assessing and responding to climate-related risks and opportunities."
+2023,Climate,7,risk,C2.2a,2,Which risk types are considered in your organization's climate-related risk assessments?
+2023,Climate,7,risk,C2.3,2,Have you identified any inherent climate-related risks with the potential to have a substantive financial or strategic impact on your business?
+2023,Climate,7,risk,C2.3a,2,Provide details of risks identified with the potential to have a substantive financial or strategic impact on your business.
+2023,Climate,9,risk,C2.4,2,Have you identified any climate-related opportunities with the potential to have a substantive financial or strategic impact on your business?
+2023,Climate,9,risk,C2.4a,2,Provide details of opportunities identified with the potential to have a substantive financial or strategic impact on your business.
+2024,Corporate,12,risk,2.1,2,"How does your organization define short-, medium-, and long-term time horizons in relation to the identification,"
+2024,Corporate,12,risk,2.1.1,3,From (years)
+2024,Corporate,12,risk,2.1.3,3,To (years)
+2024,Corporate,12,risk,2.1.4,3,How this time horizon is linked to strategic and/or financial planning
+2024,Corporate,13,risk,2.1.2,3,Is your long-term time horizon open ended?
+2024,Corporate,13,risk,2.2,2,"Does your organization have a process for identifying, assessing, and managing environmental dependencies and/or"
+2024,Corporate,14,risk,2.2.1,3,"Does your organization have a process for identifying, assessing, and managing environmental risks and/or"
+2024,Corporate,14,risk,2.2.2,3,"Provide details of your organization’s process for identifying, assessing, and managing environmental"
+2024,Corporate,18,risk,2.2.7,3,"Are the interconnections between environmental dependencies, impacts, risks and/or opportunities assessed?"
+2024,Corporate,19,risk,2.4,2,How does your organization define substantive effects on your organization?
+2024,Corporate,19,risk,2.4.1,3,Type of definition
+2024,Corporate,19,risk,2.4.6,3,Metrics considered in definition
+2024,Corporate,19,risk,2.4.7,3,Application of definition
+2024,Corporate,21,risk,3.1,2,Have you identified any environmental risks which have had a substantive effect on your organization in the
+2024,Corporate,21,risk,3.1.1,3,Environmental risks identified
+2024,Corporate,21,risk,3.1.2,3,Primary reason why your organization does not consider itself to have environmental risks in your direct
+2024,Corporate,21,risk,3.1.3,3,Please explain
+2024,Corporate,21,risk,3.5,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2024,Corporate,22,risk,3.6,2,Have you identified any environmental opportunities which have had a substantive effect on your organization in the
+2024,Corporate,22,risk,3.6.1,3,Environmental opportunities identified
+2024,Corporate,22,risk,3.6.2,3,Primary reason why your organization does not consider itself to have environmental opportunities
+2024,Corporate,22,risk,3.6.3,3,Please explain
+2025,Corporate,11,risk,2.1,2,"How does your organization define short-, medium-, and long-term time horizons in relation to the identification,"
+2025,Corporate,11,risk,2.1.1,3,From (years)
+2025,Corporate,11,risk,2.1.3,3,To (years)
+2025,Corporate,11,risk,2.1.4,3,How this time horizon is linked to strategic and/or financial planning
+2025,Corporate,12,risk,2.1.2,3,Is your long-term time horizon open ended?
+2025,Corporate,12,risk,2.2,2,"Does your organization have a process for identifying, assessing, and managing environmental dependencies and/or"
+2025,Corporate,13,risk,2.2.1,3,"Does your organization have a process for identifying, assessing, and managing environmental risks and/or"
+2025,Corporate,13,risk,2.2.2,3,"Provide details of your organization’s process for identifying, assessing, and managing environmental"
+2025,Corporate,17,risk,2.2.7,3,"Are the interconnections between environmental dependencies, impacts, risks and/or opportunities assessed?"
+2025,Corporate,18,risk,2.4,2,How does your organization define substantive effects on your organization?
+2025,Corporate,18,risk,2.4.1,3,Type of definition
+2025,Corporate,18,risk,2.4.6,3,Metrics considered in definition
+2025,Corporate,18,risk,2.4.7,3,Application of definition
+2025,Corporate,20,risk,3.5,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2025,Corporate,20,risk,3.5.1,3,Select the carbon pricing regulation(s) which impact your operations.
+2019,Climate,14,strategy,C3.1,2,Are climate-related issues integrated into your business strategy?
+2019,Climate,14,strategy,C3.1a,2,Does your organization use climate-related scenario analysis to inform your business strategy?
+2019,Climate,14,strategy,C3.1c,2,Explain how climate-related issues are integrated into your business objectives and strategy.
+2019,Climate,15,strategy,C3.1g,2,Why does your organization not use climate-related scenario analysis to inform your business strategy?
+2020,Climate,11,strategy,C3.1,2,Have climate-related risks and opportunities influenced your organization’s strategy and/or financial planning?
+2020,Climate,11,strategy,C3.1a,2,Does your organization use climate-related scenario analysis to inform its strategy?
+2020,Climate,11,strategy,C3.1c,2,Why does your organization not use climate-related scenario analysis to inform its strategy?
+2020,Climate,11,strategy,C3.1d,2,Describe where and how climate-related risks and opportunities have influenced your strategy.
+2020,Climate,12,strategy,C3.1e,2,Describe where and how climate-related risks and opportunities have influenced your financial planning.
+2020,Climate,12,strategy,C3.1f,2,Provide any additional information on how climate-related risks and opportunities have influenced your strategy and financial planning (optional).
+2021,Climate,11,strategy,C3.1,2,Have climate-related risks and opportunities influenced your organization’s strategy and/or financial planning?
+2021,Climate,11,strategy,C3.1a,2,Is your organization’s low-carbon transition plan a scheduled resolution item at Annual General Meetings (AGMs)?
+2021,Climate,11,strategy,C3.2,2,Does your organization use climate-related scenario analysis to inform its strategy?
+2021,Climate,11,strategy,C3.2a,2,Provide details of your organization’s use of climate-related scenario analysis.
+2021,Climate,11,strategy,C3.3,2,Describe where and how climate-related risks and opportunities have influenced your strategy.
+2021,Climate,12,strategy,C3.4,2,Describe where and how climate-related risks and opportunities have influenced your financial planning.
+2021,Climate,12,strategy,C3.4a,2,Provide any additional information on how climate-related risks and opportunities have influenced your strategy and financial planning (optional).
+2022,Climate,9,strategy,C3.1,2,Does your organization’s strategy include a transition plan that aligns with a 1.5°C world?
+2022,Climate,9,strategy,C3.2,2,Does your organization use climate-related scenario analysis to inform its strategy?
+2022,Climate,9,strategy,C3.2a,2,Provide details of your organization’s use of climate-related scenario analysis.
+2022,Climate,10,strategy,C3.2b,2,"Provide details of the focal questions your organization seeks to address by using climate-related scenario analysis, and summarize the results with"
+2022,Climate,10,strategy,C3.3,2,Describe where and how climate-related risks and opportunities have influenced your strategy.
+2022,Climate,11,strategy,C3.4,2,Describe where and how climate-related risks and opportunities have influenced your financial planning.
+2022,Climate,11,strategy,C3.5,2,"In your organization’s financial accounting, do you identify spending/revenue that is aligned with your organization’s transition to a 1.5°C world?"
+2023,Climate,10,strategy,C3.1,2,Does your organization’s strategy include a climate transition plan that aligns with a 1.5°C world?
+2023,Climate,11,strategy,C3.2,2,Does your organization use climate-related scenario analysis to inform its strategy?
+2023,Climate,11,strategy,C3.2a,2,Provide details of your organization’s use of climate-related scenario analysis.
+2023,Climate,11,strategy,C3.2b,2,"Provide details of the focal questions your organization seeks to address by using climate-related scenario analysis, and summarize the results with"
+2023,Climate,11,strategy,C3.3,2,Describe where and how climate-related risks and opportunities have influenced your strategy.
+2023,Climate,12,strategy,C3.4,2,Describe where and how climate-related risks and opportunities have influenced your financial planning.
+2023,Climate,12,strategy,C3.5,2,"In your organization’s financial accounting, do you identify spending/revenue that is aligned with your organization’s climate transition?"
+2024,Corporate,67,strategy,5.1,2,Does your organization use scenario analysis to identify environmental outcomes?
+2024,Corporate,67,strategy,5.1.1,3,Use of scenario analysis
+2024,Corporate,67,strategy,5.1.2,3,Frequency of analysis
+2024,Corporate,72,strategy,5.2,2,Does your organization’s strategy include a climate transition plan?
+2024,Corporate,72,strategy,5.2.1,3,Transition plan
+2024,Corporate,72,strategy,5.2.3,3,Publicly available climate transition plan
+2024,Corporate,72,strategy,5.2.4,3,"Plan explicitly commits to cease all spending on, and revenue generation from, activities that contribute to fossil"
+2024,Corporate,73,strategy,5.2.10,3,Description of key assumptions and dependencies on which the transition plan relies
+2024,Corporate,73,strategy,5.2.6,3,Explain why your organization does not explicitly commit to cease all spending on and revenue
+2024,Corporate,73,strategy,5.2.7,3,Mechanism by which feedback is collected from shareholders on your climate transition plan
+2024,Corporate,73,strategy,5.2.8,3,Description of feedback mechanism
+2024,Corporate,73,strategy,5.2.9,3,Frequency of feedback collection
+2024,Corporate,74,strategy,5.2.11,3,Description of progress against transition plan disclosed in current or previous reporting period
+2024,Corporate,74,strategy,5.2.12,3,Attach any relevant documents which detail your climate transition plan (optional)
+2024,Corporate,74,strategy,5.2.13,3,Other environmental issues that your climate transition plan considers
+2024,Corporate,74,strategy,5.4,2,"In your organization’s financial accounting, do you identify spending/revenue that is aligned with your organization’s"
+2024,Corporate,75,strategy,5.11,2,Do you engage with your value chain on environmental issues?
+2024,Corporate,76,strategy,5.11.5,3,Do your suppliers have to meet environmental requirements as part of your organization’s purchasing process?
+2024,Corporate,76,strategy,5.11.6,3,Provide details of the environmental requirements that suppliers have to meet as part of your organization’s
+2024,Corporate,77,strategy,5.11.7,3,Provide further details of your organization’s supplier engagement on environmental issues.
+2024,Corporate,79,strategy,5.11.9,3,Provide details of any environmental engagement activity with other stakeholders in the value chain.
+2024,Corporate,82,strategy,6.1,2,Provide details on your chosen consolidation approach for the calculation of environmental performance data.
+2024,Corporate,82,strategy,6.1.1,3,Consolidation approach used
+2025,Corporate,61,strategy,5.11,2,Do you engage with your value chain on environmental issues?
+2025,Corporate,61,strategy,5.11.5,3,Do your suppliers have to meet environmental requirements as part of your organization’s purchasing process?
+2025,Corporate,61,strategy,5.11.6,3,Provide details of the environmental requirements that suppliers have to meet as part of your organization’s
+2025,Corporate,63,strategy,5.11.7,3,Provide further details of your organization’s supplier engagement on environmental issues.
+2025,Corporate,65,strategy,6.1,2,Provide details on your chosen consolidation approach for the calculation of environmental performance data.
+2025,Corporate,65,strategy,6.1.1,3,Consolidation approach used
+2025,Corporate,65,strategy,6.1.2,3,Provide the rationale for the choice of consolidation approach
+2025,Corporate,66,strategy,7.1.1,3,"Has your organization undergone any structural changes in the reporting year, or are any previous structural"
+2019,Climate,16,targets,C4.1,2,Did you have an emissions target that was active in the reporting year?
+2019,Climate,16,targets,C4.1a,2,Provide details of your absolute emissions target(s) and progress made against those targets.
+2019,Climate,17,targets,C4.2,2,Provide details of other key climate-related targets not already reported in question C4.1/a/b.
+2019,Climate,18,targets,C4.3,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include those in the planning and/or
+2019,Climate,18,targets,C4.3a,2,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages, the estimated CO2e savings."
+2019,Climate,18,targets,C4.3b,2,Provide details on the initiatives implemented in the reporting year in the table below.
+2019,Climate,21,targets,C4.3c,2,What methods do you use to drive investment in emissions reduction activities?
+2019,Climate,21,targets,C4.5,2,Do you classify any of your existing goods and/or services as low-carbon products or do they enable a third party to avoid GHG emissions?
+2019,Climate,21,targets,C4.5a,2,Provide details of your products and/or services that you classify as low-carbon products or that enable a third party to avoid GHG emissions.
+2020,Climate,12,targets,C4.1,2,Did you have an emissions target that was active in the reporting year?
+2020,Climate,12,targets,C4.1a,2,Provide details of your absolute emissions target(s) and progress made against those targets.
+2020,Climate,15,targets,C4.2,2,Did you have any other climate-related targets that were active in the reporting year?
+2020,Climate,15,targets,C4.2a,2,Provide details of your target(s) to increase low-carbon energy consumption or production.
+2020,Climate,16,targets,C4.2b,2,"Provide details of any other climate-related targets, including methane reduction targets."
+2020,Climate,16,targets,C4.3,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include those in the planning and/or
+2020,Climate,16,targets,C4.3a,2,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages, the estimated CO2e savings."
+2020,Climate,17,targets,C4.3b,2,Provide details on the initiatives implemented in the reporting year in the table below.
+2020,Climate,19,targets,C4.3c,2,What methods do you use to drive investment in emissions reduction activities?
+2020,Climate,20,targets,C4.5,2,Do you classify any of your existing goods and/or services as low-carbon products or do they enable a third party to avoid GHG emissions?
+2020,Climate,20,targets,C4.5a,2,Provide details of your products and/or services that you classify as low-carbon products or that enable a third party to avoid GHG emissions.
+2021,Climate,12,targets,C4.1,2,Did you have an emissions target that was active in the reporting year?
+2021,Climate,12,targets,C4.1a,2,Provide details of your absolute emissions target(s) and progress made against those targets.
+2021,Climate,14,targets,C4.2,2,Did you have any other climate-related targets that were active in the reporting year?
+2021,Climate,14,targets,C4.2a,2,Provide details of your target(s) to increase low-carbon energy consumption or production.
+2021,Climate,15,targets,C4.2b,2,"Provide details of any other climate-related targets, including methane reduction targets."
+2021,Climate,16,targets,C4.3,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include those in the planning and/or
+2021,Climate,16,targets,C4.3a,2,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages, the estimated CO2e savings."
+2021,Climate,16,targets,C4.3b,2,Provide details on the initiatives implemented in the reporting year in the table below.
+2021,Climate,19,targets,C4.3c,2,What methods do you use to drive investment in emissions reduction activities?
+2021,Climate,19,targets,C4.5,2,Do you classify any of your existing goods and/or services as low-carbon products or do they enable a third party to avoid GHG emissions?
+2021,Climate,19,targets,C4.5a,2,Provide details of your products and/or services that you classify as low-carbon products or that enable a third party to avoid GHG emissions.
+2022,Climate,11,targets,C4.1,2,Did you have an emissions target that was active in the reporting year?
+2022,Climate,11,targets,C4.1a,2,Provide details of your absolute emissions target(s) and progress made against those targets.
+2022,Climate,14,targets,C4.2,2,Did you have any other climate-related targets that were active in the reporting year?
+2022,Climate,14,targets,C4.2a,2,Provide details of your target(s) to increase low-carbon energy consumption or production.
+2022,Climate,15,targets,C4.3,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include those in the planning and/or
+2022,Climate,15,targets,C4.3a,2,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages, the estimated CO2e savings."
+2022,Climate,16,targets,C4.3b,2,Provide details on the initiatives implemented in the reporting year in the table below.
+2022,Climate,19,targets,C4.3c,2,What methods do you use to drive investment in emissions reduction activities?
+2022,Climate,19,targets,C4.5,2,Do you classify any of your existing goods and/or services as low-carbon products?
+2022,Climate,19,targets,C4.5a,2,Provide details of your products and/or services that you classify as low-carbon products.
+2023,Climate,12,targets,C4.1,2,Did you have an emissions target that was active in the reporting year?
+2023,Climate,12,targets,C4.1a,2,Provide details of your absolute emissions target(s) and progress made against those targets.
+2023,Climate,19,targets,C4.2,2,Did you have any other climate-related targets that were active in the reporting year?
+2023,Climate,19,targets,C4.2a,2,Provide details of your target(s) to increase low-carbon energy consumption or production.
+2023,Climate,20,targets,C4.3,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include those in the planning and/or
+2023,Climate,20,targets,C4.3a,2,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages, the estimated CO2e savings."
+2023,Climate,21,targets,C4.3b,2,Provide details on the initiatives implemented in the reporting year in the table below.
+2023,Climate,23,targets,C4.3c,2,What methods do you use to drive investment in emissions reduction activities?
+2023,Climate,23,targets,C4.5,2,Do you classify any of your existing goods and/or services as low-carbon products?
+2023,Climate,23,targets,C4.5a,2,Provide details of your products and/or services that you classify as low-carbon products.
+2024,Corporate,432,targets,7.53,2,Did you have an emissions target that was active in the reporting year?
+2024,Corporate,432,targets,7.53.1,3,Provide details of your absolute emissions targets and progress made against those targets.
+2024,Corporate,448,targets,7.54,2,Did you have any other climate-related targets that were active in the reporting year?
+2024,Corporate,448,targets,7.54.1,3,Provide details of your targets to increase or maintain low-carbon energy consumption or production.
+2024,Corporate,451,targets,7.55,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include
+2024,Corporate,451,targets,7.55.1,3,"Identify the total number of initiatives at each stage of development, and for those in the implementation stages,"
+2024,Corporate,452,targets,7.55.2,3,Provide details on the initiatives implemented in the reporting year in the table below.
+2025,Corporate,415,targets,7.53,2,Did you have an emissions target that was active in the reporting year?
+2025,Corporate,415,targets,7.53.1,3,Provide details of your absolute emissions targets and progress made against those targets.
+2025,Corporate,431,targets,7.54,2,Did you have any other climate-related targets that were active in the reporting year?
+2025,Corporate,431,targets,7.54.1,3,Provide details of your targets to increase or maintain low-carbon energy consumption or production.
+2025,Corporate,434,targets,7.55,2,Did you have emissions reduction initiatives that were active within the reporting year? Note that this can include
+2025,Corporate,434,targets,7.55.2,3,Provide details on the initiatives implemented in the reporting year in the table below.
+2025,Corporate,437,targets,7.79,2,Has your organization retired any project-based carbon credits within the reporting year?
+2025,Corporate,437,targets,7.79.1,3,Provide details of the project-based carbon credits retired by your organization in the reporting year.
+2019,Climate,21,emissions,C5.1,2,Provide your base year and base year emissions (Scopes 1 and 2).
+2019,Climate,22,emissions,C5.2,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate Scope 1 and Scope 2 emissions."
+2019,Climate,22,emissions,C6.1,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2019,Climate,22,emissions,C6.2,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2019,Climate,23,emissions,C6.3,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2019,Climate,23,emissions,C6.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1 and Scope 2 emissions that are within your selected reporting"
+2019,Climate,23,emissions,C6.4a,2,Provide details of the sources of Scope 1 and Scope 2 emissions that are within your selected reporting boundary which are not included in your
+2019,Climate,24,emissions,C6.5,2,"Account for your organization’s Scope 3 emissions, disclosing and explaining any exclusions."
+2019,Climate,29,emissions,C6.10,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit currency total revenue and provide any
+2019,Climate,29,emissions,C6.7,2,Are carbon dioxide emissions from biologically sequestered carbon relevant to your organization?
+2019,Climate,31,emissions,C7.1,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2019,Climate,31,emissions,C7.1a,2,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each used greenhouse warming potential
+2019,Climate,31,emissions,C7.2,2,Break down your total gross global Scope 1 emissions by country/region.
+2019,Climate,31,emissions,C7.3,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2019,Climate,31,emissions,C7.3a,2,Break down your total gross global Scope 1 emissions by business division.
+2019,Climate,31,emissions,C7.5,2,Break down your total gross global Scope 2 emissions by country/region.
+2019,Climate,31,emissions,C7.6,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2019,Climate,32,emissions,C7.6a,2,Break down your total gross global Scope 2 emissions by business division.
+2019,Climate,32,emissions,C7.9,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the previous reporting year?
+2019,Climate,32,emissions,C7.9a,2,Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined) and for each of them specify how your emissions compare
+2019,Climate,32,emissions,C7.9b,2,Are your emissions performance calculations in C7.9 and C7.9a based on a location-based Scope 2 emissions figure or a market-based Scope 2
+2020,Climate,20,emissions,C5.1,2,Provide your base year and base year emissions (Scopes 1 and 2).
+2020,Climate,21,emissions,C5.2,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate emissions."
+2020,Climate,21,emissions,C6.1,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2020,Climate,21,emissions,C6.2,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2020,Climate,22,emissions,C6.3,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2020,Climate,22,emissions,C6.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1 and Scope 2 emissions that are within your selected reporting"
+2020,Climate,22,emissions,C6.4a,2,Provide details of the sources of Scope 1 and Scope 2 emissions that are within your selected reporting boundary which are not included in your
+2020,Climate,23,emissions,C6.5,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2020,Climate,28,emissions,C6.10,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit currency total revenue and provide any
+2020,Climate,28,emissions,C6.7,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2020,Climate,30,emissions,C7.1,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2020,Climate,30,emissions,C7.1a,2,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each used greenhouse warming potential
+2020,Climate,30,emissions,C7.2,2,Break down your total gross global Scope 1 emissions by country/region.
+2020,Climate,30,emissions,C7.3,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2020,Climate,30,emissions,C7.3a,2,Break down your total gross global Scope 1 emissions by business division.
+2020,Climate,30,emissions,C7.5,2,Break down your total gross global Scope 2 emissions by country/region.
+2020,Climate,30,emissions,C7.6,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2020,Climate,31,emissions,C7.6a,2,Break down your total gross global Scope 2 emissions by business division.
+2020,Climate,31,emissions,C7.9,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the previous reporting year?
+2020,Climate,31,emissions,C7.9a,2,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of them specify how your emissions compare"
+2020,Climate,31,emissions,C7.9b,2,Are your emissions performance calculations in C7.9 and C7.9a based on a location-based Scope 2 emissions figure or a market-based Scope 2
+2021,Climate,20,emissions,C5.1,2,Provide your base year and base year emissions (Scopes 1 and 2).
+2021,Climate,20,emissions,C5.2,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate emissions."
+2021,Climate,21,emissions,C6.1,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2021,Climate,21,emissions,C6.2,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2021,Climate,21,emissions,C6.3,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2021,Climate,22,emissions,C6.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1 and Scope 2 emissions that are within your selected reporting"
+2021,Climate,22,emissions,C6.4a,2,Provide details of the sources of Scope 1 and Scope 2 emissions that are within your selected reporting boundary which are not included in your
+2021,Climate,23,emissions,C6.5,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2021,Climate,27,emissions,C6.10,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit currency total revenue and provide any
+2021,Climate,27,emissions,C6.7,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2021,Climate,29,emissions,C7.1,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2021,Climate,29,emissions,C7.1a,2,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each used greenhouse warming potential
+2021,Climate,29,emissions,C7.2,2,Break down your total gross global Scope 1 emissions by country/region.
+2021,Climate,29,emissions,C7.3,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2021,Climate,29,emissions,C7.3a,2,Break down your total gross global Scope 1 emissions by business division.
+2021,Climate,29,emissions,C7.5,2,Break down your total gross global Scope 2 emissions by country/region.
+2021,Climate,29,emissions,C7.6,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2021,Climate,30,emissions,C7.6a,2,Break down your total gross global Scope 2 emissions by business division.
+2021,Climate,30,emissions,C7.9,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the previous reporting year?
+2021,Climate,30,emissions,C7.9a,2,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of them specify how your emissions compare"
+2021,Climate,30,emissions,C7.9b,2,Are your emissions performance calculations in C7.9 and C7.9a based on a location-based Scope 2 emissions figure or a market-based Scope 2
+2022,Climate,19,emissions,C5.1,2,Is this your first year of reporting emissions data to CDP?
+2022,Climate,20,emissions,C5.1a,2,"Has your organization undergone any structural changes in the reporting year, or are any previous structural changes being accounted for in this"
+2022,Climate,20,emissions,C5.1b,2,"Has your emissions accounting methodology, boundary, and/or reporting year definition changed in the reporting year?"
+2022,Climate,20,emissions,C5.1c,2,Have your organization’s base year emissions been recalculated as result of the changes or errors reported in C5.1a and C5.1b?
+2022,Climate,20,emissions,C5.2,2,Provide your base year and base year emissions.
+2022,Climate,23,emissions,C5.3,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate emissions."
+2022,Climate,23,emissions,C6.1,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2022,Climate,23,emissions,C6.2,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2022,Climate,23,emissions,C6.3,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2022,Climate,23,emissions,C6.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1 and Scope 2 emissions that are within your selected reporting"
+2022,Climate,24,emissions,C6.4a,2,Provide details of the sources of Scope 1 and Scope 2 emissions that are within your selected reporting boundary which are not included in your
+2022,Climate,24,emissions,C6.5,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2022,Climate,28,emissions,C6.7,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2022,Climate,29,emissions,C6.10,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit currency total revenue and provide any
+2022,Climate,31,emissions,C7.1,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2022,Climate,31,emissions,C7.1a,2,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each used greenhouse warming potential
+2022,Climate,31,emissions,C7.2,2,Break down your total gross global Scope 1 emissions by country/region.
+2022,Climate,31,emissions,C7.3,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2022,Climate,31,emissions,C7.3a,2,Break down your total gross global Scope 1 emissions by business division.
+2022,Climate,31,emissions,C7.5,2,Break down your total gross global Scope 2 emissions by country/region.
+2022,Climate,31,emissions,C7.6,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2022,Climate,32,emissions,C7.6a,2,Break down your total gross global Scope 2 emissions by business division.
+2022,Climate,32,emissions,C7.9,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the previous reporting year?
+2022,Climate,32,emissions,C7.9a,2,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of them specify how your emissions compare"
+2022,Climate,32,emissions,C7.9b,2,Are your emissions performance calculations in C7.9 and C7.9a based on a location-based Scope 2 emissions figure or a market-based Scope 2
+2023,Climate,1,emissions,C0.2,2,State the start and end date of the year for which you are reporting data and indicate whether you will be providing emissions data for past reporting
+2023,Climate,24,emissions,C5.1,2,Is this your first year of reporting emissions data to CDP?
+2023,Climate,24,emissions,C5.1a,2,"Has your organization undergone any structural changes in the reporting year, or are any previous structural changes being accounted for in this"
+2023,Climate,24,emissions,C5.1b,2,"Has your emissions accounting methodology, boundary, and/or reporting year definition changed in the reporting year?"
+2023,Climate,25,emissions,C5.1c,2,Have your organization’s base year emissions and past years’ emissions been recalculated as a result of any changes or errors reported in C5.1a and/or
+2023,Climate,25,emissions,C5.2,2,Provide your base year and base year emissions.
+2023,Climate,27,emissions,C5.3,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate emissions."
+2023,Climate,27,emissions,C6.1,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2023,Climate,28,emissions,C6.2,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2023,Climate,28,emissions,C6.3,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2023,Climate,28,emissions,C6.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1, Scope 2 or Scope 3 emissions that are within your selected"
+2023,Climate,28,emissions,C6.4a,2,"Provide details of the sources of Scope 1, Scope 2, or Scope 3 emissions that are within your selected reporting boundary which are not included in your"
+2023,Climate,29,emissions,C6.5,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2023,Climate,33,emissions,C6.7,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2023,Climate,34,emissions,C6.10,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit currency total revenue and provide any
+2023,Climate,35,emissions,C7.1,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2023,Climate,35,emissions,C7.1a,2,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each used greenhouse warming potential
+2023,Climate,35,emissions,C7.2,2,Break down your total gross global Scope 1 emissions by country/area/region.
+2023,Climate,35,emissions,C7.3,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2023,Climate,35,emissions,C7.3a,2,Break down your total gross global Scope 1 emissions by business division.
+2023,Climate,35,emissions,C7.5,2,Break down your total gross global Scope 2 emissions by country/area/region.
+2023,Climate,36,emissions,C7.6,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2023,Climate,36,emissions,C7.6a,2,Break down your total gross global Scope 2 emissions by business division.
+2023,Climate,36,emissions,C7.7,2,Is your organization able to break down your emissions data for any of the subsidiaries included in your CDP response?
+2023,Climate,36,emissions,C7.9,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the previous reporting year?
+2023,Climate,36,emissions,C7.9a,2,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of them specify how your emissions compare"
+2023,Climate,37,emissions,C7.9b,2,Are your emissions performance calculations in C7.9 and C7.9a based on a location-based Scope 2 emissions figure or a market-based Scope 2
+2024,Corporate,8,emissions,1.4,2,"State the end date of the year for which you are reporting data. For emissions data, indicate whether you will be"
+2024,Corporate,82,emissions,6.1.2,3,Provide the rationale for the choice of consolidation approach
+2024,Corporate,83,emissions,7.1,2,Is this your first year of reporting emissions data to CDP?
+2024,Corporate,83,emissions,7.1.1,3,"Has your organization undergone any structural changes in the reporting year, or are any previous structural"
+2024,Corporate,83,emissions,7.1.2,3,"Has your emissions accounting methodology, boundary, and/or reporting year definition changed in the reporting"
+2024,Corporate,84,emissions,7.2,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate"
+2024,Corporate,84,emissions,7.3,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2024,Corporate,84,emissions,7.3.1,3,"Scope 2, location-based"
+2024,Corporate,84,emissions,7.3.2,3,"Scope 2, market-based"
+2024,Corporate,84,emissions,7.3.3,3,Comment
+2024,Corporate,84,emissions,7.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1, Scope 2 or Scope 3"
+2024,Corporate,85,emissions,7.4.1,3,"Provide details of the sources of Scope 1, Scope 2, or Scope 3 emissions that are within your selected reporting"
+2024,Corporate,85,emissions,7.5,2,Provide your base year and base year emissions.
+2024,Corporate,86,emissions,7.5.1,3,Base year end
+2024,Corporate,86,emissions,7.5.2,3,Base year emissions (metric tons CO2e)
+2024,Corporate,86,emissions,7.5.3,3,Methodological details
+2024,Corporate,94,emissions,7.6,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2024,Corporate,94,emissions,7.6.1,3,Gross global Scope 1 emissions (metric tons CO2e)
+2024,Corporate,94,emissions,7.6.3,3,Methodological details
+2024,Corporate,94,emissions,7.7,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2024,Corporate,94,emissions,7.7.1,3,"Gross global Scope 2, location-based emissions (metric tons CO2e)"
+2024,Corporate,95,emissions,7.7.2,3,"Gross global Scope 2, market-based emissions (metric tons CO2e) (if applicable)"
+2024,Corporate,95,emissions,7.7.4,3,Methodological details
+2024,Corporate,95,emissions,7.8,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2024,Corporate,95,emissions,7.8.1,3,Evaluation status
+2024,Corporate,95,emissions,7.8.2,3,Emissions in reporting year (metric tons CO2e)
+2024,Corporate,95,emissions,7.8.3,3,Emissions calculation methodology
+2024,Corporate,95,emissions,7.8.4,3,Percentage of emissions calculated using data obtained from suppliers or value chain partners
+2024,Corporate,96,emissions,7.8.5,3,Please explain
+2024,Corporate,104,emissions,7.9,2,Indicate the verification/assurance status that applies to your reported emissions.
+2024,Corporate,105,emissions,7.9.1,3,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the"
+2024,Corporate,106,emissions,7.9.2,3,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant
+2024,Corporate,107,emissions,7.9.3,3,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant
+2024,Corporate,109,emissions,7.1,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the
+2024,Corporate,109,emissions,7.10.1,3,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of"
+2024,Corporate,111,emissions,7.10.2,3,Are your emissions performance calculations in 7.10 and 7.10.1 based on a location-based Scope 2 emissions
+2024,Corporate,111,emissions,7.12,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2024,Corporate,111,emissions,7.15,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2024,Corporate,111,emissions,7.15.1,3,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each
+2024,Corporate,113,emissions,7.16,2,Break down your total gross global Scope 1 and 2 emissions by country/area.
+2024,Corporate,113,emissions,7.16.1,3,Scope 1 emissions (metric tons CO2e)
+2024,Corporate,113,emissions,7.16.2,3,"Scope 2, location-based (metric tons CO2e)"
+2024,Corporate,113,emissions,7.16.3,3,"Scope 2, market-based (metric tons CO2e)"
+2024,Corporate,132,emissions,7.17,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2024,Corporate,133,emissions,7.17.1,3,Break down your total gross global Scope 1 emissions by business division.
+2024,Corporate,133,emissions,7.2,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2024,Corporate,133,emissions,7.20.1,3,Break down your total gross global Scope 2 emissions by business division.
+2024,Corporate,134,emissions,7.22,2,Break down your gross Scope 1 and Scope 2 emissions between your consolidated accounting group and other
+2024,Corporate,134,emissions,7.22.1,3,Scope 1 emissions (metric tons CO2e)
+2024,Corporate,134,emissions,7.22.2,3,"Scope 2, location-based emissions (metric tons CO2e)"
+2024,Corporate,134,emissions,7.22.3,3,"Scope 2, market-based emissions (metric tons CO2e)"
+2024,Corporate,134,emissions,7.22.4,3,Please explain
+2024,Corporate,135,emissions,7.23,2,Is your organization able to break down your emissions data for any of the subsidiaries included in your CDP
+2024,Corporate,428,emissions,7.45,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit
+2024,Corporate,428,emissions,7.45.1,3,Intensity figure
+2024,Corporate,429,emissions,7.45.2,3,"Metric numerator (Gross global combined Scope 1 and 2 emissions, metric tons CO2e)"
+2024,Corporate,429,emissions,7.45.3,3,Metric denominator
+2024,Corporate,429,emissions,7.45.4,3,Metric denominator: Unit total
+2024,Corporate,429,emissions,7.45.5,3,Scope 2 figure used
+2024,Corporate,429,emissions,7.45.6,3,% change from previous year
+2024,Corporate,429,emissions,7.45.7,3,Direction of change
+2024,Corporate,429,emissions,7.45.8,3,Reasons for change
+2024,Corporate,429,emissions,7.45.9,3,Please explain
+2024,Corporate,461,emissions,7.55.3,3,What methods do you use to drive investment in emissions reduction activities?
+2024,Corporate,462,emissions,7.73,2,Are you providing product level data for your organization’s goods or services?
+2024,Corporate,462,emissions,7.74,2,Do you classify any of your existing goods and/or services as low-carbon products?
+2024,Corporate,462,emissions,7.74.1,3,Provide details of your products and/or services that you classify as low-carbon products.
+2024,Corporate,465,emissions,7.79,2,Has your organization canceled any project-based carbon credits within the reporting year?
+2024,Corporate,465,emissions,7.79.1,3,Provide details of the project-based carbon credits canceled by your organization in the reporting year.
+2025,Corporate,7,emissions,1.4,2,"State the end date of the year for which you are reporting data. For emissions data, indicate whether you will be"
+2025,Corporate,66,emissions,7.1,2,Is this your first year of reporting emissions data to CDP?
+2025,Corporate,66,emissions,7.1.2,3,"Has your emissions accounting methodology, boundary, and/or reporting year definition changed in the reporting"
+2025,Corporate,67,emissions,7.1.3,3,Have your organization’s base year emissions and past years’ emissions been recalculated as a result of any
+2025,Corporate,67,emissions,7.2,2,"Select the name of the standard, protocol, or methodology you have used to collect activity data and calculate"
+2025,Corporate,68,emissions,7.3,2,Describe your organization’s approach to reporting Scope 2 emissions.
+2025,Corporate,68,emissions,7.3.1,3,"Scope 2, location-based"
+2025,Corporate,68,emissions,7.3.2,3,"Scope 2, market-based"
+2025,Corporate,68,emissions,7.3.3,3,Comment
+2025,Corporate,68,emissions,7.4,2,"Are there any sources (e.g. facilities, specific GHGs, activities, geographies, etc.) of Scope 1, Scope 2 or Scope 3"
+2025,Corporate,68,emissions,7.4.1,3,"Provide details of the sources of Scope 1, Scope 2, or Scope 3 emissions that are within your selected reporting"
+2025,Corporate,69,emissions,7.5,2,Provide your base year and base year emissions.
+2025,Corporate,69,emissions,7.5.1,3,Base year end
+2025,Corporate,69,emissions,7.5.2,3,Base year emissions (metric tons CO2e)
+2025,Corporate,69,emissions,7.5.3,3,Methodological details
+2025,Corporate,77,emissions,7.6,2,What were your organization’s gross global Scope 1 emissions in metric tons CO2e?
+2025,Corporate,77,emissions,7.6.1,3,Gross global Scope 1 emissions (metric tons CO2e)
+2025,Corporate,78,emissions,7.6.3,3,Methodological details
+2025,Corporate,78,emissions,7.7,2,What were your organization’s gross global Scope 2 emissions in metric tons CO2e?
+2025,Corporate,78,emissions,7.7.1,3,"Gross global Scope 2, location-based emissions (metric tons CO2e)"
+2025,Corporate,78,emissions,7.7.2,3,"Gross global Scope 2, market-based emissions (metric tons CO2e)"
+2025,Corporate,78,emissions,7.7.4,3,Methodological details
+2025,Corporate,78,emissions,7.8,2,"Account for your organization’s gross global Scope 3 emissions, disclosing and explaining any exclusions."
+2025,Corporate,79,emissions,7.8.1,3,Evaluation status
+2025,Corporate,79,emissions,7.8.2,3,Emissions in reporting year (metric tons CO2e)
+2025,Corporate,79,emissions,7.8.3,3,Emissions calculation methodology
+2025,Corporate,79,emissions,7.8.4,3,Percentage of emissions calculated using data obtained from suppliers or value chain partners
+2025,Corporate,79,emissions,7.8.5,3,Please explain
+2025,Corporate,88,emissions,7.9,2,Indicate the verification/assurance status that applies to your reported emissions.
+2025,Corporate,88,emissions,7.9.1,3,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the"
+2025,Corporate,89,emissions,7.9.2,3,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant
+2025,Corporate,91,emissions,7.9.3,3,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant
+2025,Corporate,92,emissions,7.1,2,How do your gross global emissions (Scope 1 and 2 combined) for the reporting year compare to those of the
+2025,Corporate,92,emissions,7.10.1,3,"Identify the reasons for any change in your gross global emissions (Scope 1 and 2 combined), and for each of"
+2025,Corporate,94,emissions,7.10.2,3,Are your emissions performance calculations in 7.10 and 7.10.1 based on a location-based Scope 2 emissions
+2025,Corporate,94,emissions,7.12,2,Are carbon dioxide emissions from biogenic carbon relevant to your organization?
+2025,Corporate,94,emissions,7.15,2,Does your organization break down its Scope 1 emissions by greenhouse gas type?
+2025,Corporate,94,emissions,7.15.1,3,Break down your total gross global Scope 1 emissions by greenhouse gas type and provide the source of each
+2025,Corporate,96,emissions,7.16,2,Break down your total gross global Scope 1 and 2 emissions by country/area.
+2025,Corporate,96,emissions,7.16.1,3,Scope 1 emissions (metric tons CO2e)
+2025,Corporate,97,emissions,7.16.2,3,"Scope 2, location-based (metric tons CO2e)"
+2025,Corporate,97,emissions,7.16.3,3,"Scope 2, market-based (metric tons CO2e)"
+2025,Corporate,116,emissions,7.17,2,Indicate which gross global Scope 1 emissions breakdowns you are able to provide.
+2025,Corporate,116,emissions,7.17.1,3,Break down your total gross global Scope 1 emissions by business division.
+2025,Corporate,116,emissions,7.2,2,Indicate which gross global Scope 2 emissions breakdowns you are able to provide.
+2025,Corporate,116,emissions,7.20.1,3,Break down your total gross global Scope 2 emissions by business division.
+2025,Corporate,117,emissions,7.22,2,Break down your gross Scope 1 and Scope 2 emissions between your consolidated accounting group and other
+2025,Corporate,117,emissions,7.22.1,3,Scope 1 emissions (metric tons CO2e)
+2025,Corporate,117,emissions,7.22.2,3,"Scope 2, location-based emissions (metric tons CO2e)"
+2025,Corporate,117,emissions,7.22.3,3,"Scope 2, market-based emissions (metric tons CO2e)"
+2025,Corporate,117,emissions,7.22.4,3,Please explain
+2025,Corporate,118,emissions,7.23,2,Is your organization able to break down your emissions data for any of the subsidiaries included in your CDP
+2025,Corporate,118,emissions,7.29,2,What percentage of your total operational spend in the reporting year was on energy?
+2019,Climate,33,energy,C8.1,2,What percentage of your total operational spend in the reporting year was on energy?
+2019,Climate,33,energy,C8.2,2,Select which energy-related activities your organization has undertaken.
+2019,Climate,33,energy,C8.2a,2,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2019,Climate,33,energy,C8.2b,2,Select the applications of your organization’s consumption of fuel.
+2019,Climate,33,energy,C8.2c,2,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2019,Climate,35,energy,C8.2d,2,List the average emission factors of the fuels reported in C8.2c.
+2019,Climate,36,energy,C8.2e,2,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the reporting year."
+2019,Climate,36,energy,C8.2f,2,"Provide details on the electricity, heat, steam and/or cooling amounts that were accounted for at a low-carbon emission factor in the market-based Scope 2"
+2020,Climate,31,energy,C8.1,2,What percentage of your total operational spend in the reporting year was on energy?
+2020,Climate,32,energy,C8.2,2,Select which energy-related activities your organization has undertaken.
+2020,Climate,32,energy,C8.2a,2,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2020,Climate,32,energy,C8.2b,2,Select the applications of your organization’s consumption of fuel.
+2020,Climate,32,energy,C8.2c,2,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2020,Climate,35,energy,C8.2d,2,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the reporting year."
+2020,Climate,35,energy,C8.2e,2,"Provide details on the electricity, heat, steam, and/or cooling amounts that were accounted for at a zero emission factor in the market-based Scope 2"
+2021,Climate,31,energy,C8.1,2,What percentage of your total operational spend in the reporting year was on energy?
+2021,Climate,31,energy,C8.2,2,Select which energy-related activities your organization has undertaken.
+2021,Climate,31,energy,C8.2a,2,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2021,Climate,31,energy,C8.2b,2,Select the applications of your organization’s consumption of fuel.
+2021,Climate,31,energy,C8.2c,2,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2021,Climate,34,energy,C8.2d,2,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the reporting year."
+2021,Climate,34,energy,C8.2e,2,"Provide details on the electricity, heat, steam, and/or cooling amounts that were accounted for at a zero emission factor in the market-based Scope 2"
+2022,Climate,32,energy,C8.1,2,What percentage of your total operational spend in the reporting year was on energy?
+2022,Climate,33,energy,C8.2,2,Select which energy-related activities your organization has undertaken.
+2022,Climate,33,energy,C8.2a,2,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2022,Climate,33,energy,C8.2b,2,Select the applications of your organization’s consumption of fuel.
+2022,Climate,33,energy,C8.2c,2,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2022,Climate,36,energy,C8.2d,2,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the reporting year."
+2022,Climate,36,energy,C8.2g,2,Provide a breakdown of your non-fuel energy consumption by country.
+2022,Climate,44,energy,C8.2h,2,Provide details of your organization’s renewable electricity purchases in the reporting year by country
+2022,Climate,64,energy,C8.2i,2,"Provide details of your organization’s low-carbon heat, steam, and cooling purchases in the reporting year by country."
+2022,Climate,64,energy,C8.2j,2,Provide details of your organization’s renewable electricity generation by country in the reporting year.
+2022,Climate,81,energy,C8.2k,2,Describe how your organization’s renewable electricity sourcing strategy directly or indirectly contributes to bringing new capacity into the grid in the
+2022,Climate,81,energy,C8.2l,2,"In the reporting year, has your organization faced any challenges to sourcing renewable electricity?"
+2023,Climate,37,energy,C8.1,2,What percentage of your total operational spend in the reporting year was on energy?
+2023,Climate,37,energy,C8.2,2,Select which energy-related activities your organization has undertaken.
+2023,Climate,37,energy,C8.2a,2,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2023,Climate,38,energy,C8.2b,2,Select the applications of your organization’s consumption of fuel.
+2023,Climate,38,energy,C8.2c,2,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2023,Climate,40,energy,C8.2d,2,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the reporting year."
+2023,Climate,41,energy,C8.2g,2,Provide a breakdown by country/area of your non-fuel energy consumption in the reporting year.
+2023,Climate,52,energy,C8.2h,2,Provide details of your organization’s renewable electricity purchases in the reporting year by country/area.
+2023,Climate,110,energy,C8.2i,2,"Provide details of your organization’s low-carbon heat, steam, and cooling purchases in the reporting year by country/area.."
+2023,Climate,111,energy,C8.2j,2,Provide details of your organization’s renewable electricity generation by country/area in the reporting year.
+2023,Climate,116,energy,C8.2k,2,Describe how your organization’s renewable electricity sourcing strategy directly or indirectly contributes to bringing new capacity into the grid in the
+2023,Climate,116,energy,C8.2l,2,"In the reporting year, has your organization faced any challenges to sourcing renewable electricity?"
+2024,Corporate,135,energy,7.29,2,What percentage of your total operational spend in the reporting year was on energy?
+2024,Corporate,135,energy,7.3,2,Select which energy-related activities your organization has undertaken.
+2024,Corporate,136,energy,7.30.1,3,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2024,Corporate,140,energy,7.30.6,3,Select the applications of your organization’s consumption of fuel.
+2024,Corporate,141,energy,7.30.7,3,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2024,Corporate,148,energy,7.30.9,3,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the"
+2024,Corporate,150,energy,7.30.16,3,Provide a breakdown by country/area of your electricity/heat/steam/cooling consumption in the reporting year.
+2024,Corporate,193,energy,7.30.17,3,Provide details of your organization’s renewable electricity purchases in the reporting year by country/area.
+2024,Corporate,402,energy,7.30.18,3,"Provide details of your organization’s low-carbon heat, steam, and cooling purchases in the reporting year by"
+2024,Corporate,409,energy,7.30.19,3,Provide details of your organization’s renewable electricity generation by country/area in the reporting year.
+2024,Corporate,427,energy,7.30.20,3,Describe how your organization’s renewable electricity sourcing strategy directly or indirectly contributes to
+2024,Corporate,428,energy,7.30.21,3,"In the reporting year, has your organization faced barriers or challenges to sourcing renewable electricity?"
+2025,Corporate,118,energy,7.3,2,Select which energy-related activities your organization has undertaken.
+2025,Corporate,119,energy,7.30.1,3,Report your organization’s energy consumption totals (excluding feedstocks) in MWh.
+2025,Corporate,123,energy,7.30.6,3,Select the applications of your organization’s consumption of fuel.
+2025,Corporate,124,energy,7.30.7,3,State how much fuel in MWh your organization has consumed (excluding feedstocks) by fuel type.
+2025,Corporate,131,energy,7.30.9,3,"Provide details on the electricity, heat, steam, and cooling your organization has generated and consumed in the"
+2025,Corporate,133,energy,7.30.16,3,Provide a breakdown by country/area of your electricity/heat/steam/cooling consumption in the reporting year.
+2025,Corporate,174,energy,7.30.17,3,Provide details of your organization’s renewable electricity purchases in the reporting year by country/area.
+2025,Corporate,390,energy,7.30.18,3,"Provide details of your organization’s low-carbon heat, steam, and cooling purchases in the reporting year by"
+2025,Corporate,394,energy,7.30.19,3,Provide details of your organization’s renewable electricity generation by country/area in the reporting year.
+2025,Corporate,411,energy,7.30.20,3,Describe how your organization’s renewable electricity sourcing strategy directly or indirectly contributes to
+2025,Corporate,411,energy,7.30.21,3,"In the reporting year, has your organization faced barriers or challenges to sourcing renewable electricity?"
+2025,Corporate,412,energy,7.45,2,Describe your gross global combined Scope 1 and 2 emissions for the reporting year in metric tons CO2e per unit
+2025,Corporate,412,energy,7.45.1,3,Intensity figure
+2025,Corporate,412,energy,7.45.2,3,"Metric numerator (Gross global combined Scope 1 and 2 emissions, metric tons CO2e)"
+2025,Corporate,412,energy,7.45.3,3,Metric denominator
+2025,Corporate,412,energy,7.45.4,3,Metric denominator: Unit total
+2025,Corporate,412,energy,7.45.5,3,Scope 2 figure used
+2025,Corporate,412,energy,7.45.6,3,% change from previous year
+2025,Corporate,412,energy,7.45.7,3,Direction of change
+2025,Corporate,413,energy,7.45.8,3,Reasons for change
+2019,Climate,39,verification,C10.1,2,Indicate the verification/assurance status that applies to your reported emissions.
+2019,Climate,39,verification,C10.1a,2,Provide further details of the verification/assurance undertaken for your Scope 1 and/or Scope 2 emissions and attach the relevant statements.
+2019,Climate,39,verification,C10.1b,2,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant statements.
+2019,Climate,40,verification,C10.2,2,"Do you verify any climate-related information reported in your CDP disclosure other than the emissions figures reported in C6.1, C6.3, and C6.5?"
+2019,Climate,40,verification,C10.2a,2,"Which data points within your CDP disclosure have been verified, and which verification standards were used?"
+2020,Climate,37,verification,C10.1,2,Indicate the verification/assurance status that applies to your reported emissions.
+2020,Climate,37,verification,C10.1a,2,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the relevant statements."
+2020,Climate,37,verification,C10.1b,2,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant statements.
+2020,Climate,38,verification,C10.1c,2,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant statements.
+2020,Climate,40,verification,C10.2,2,"Do you verify any climate-related information reported in your CDP disclosure other than the emissions figures reported in C6.1, C6.3, and C6.5?"
+2020,Climate,40,verification,C10.2a,2,"Which data points within your CDP disclosure have been verified, and which verification standards were used?"
+2021,Climate,35,verification,C10.1,2,Indicate the verification/assurance status that applies to your reported emissions.
+2021,Climate,35,verification,C10.1a,2,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the relevant statements."
+2021,Climate,36,verification,C10.1b,2,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant statements.
+2021,Climate,36,verification,C10.1c,2,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant statements.
+2021,Climate,38,verification,C10.2,2,"Do you verify any climate-related information reported in your CDP disclosure other than the emissions figures reported in C6.1, C6.3, and C6.5?"
+2021,Climate,38,verification,C10.2a,2,"Which data points within your CDP disclosure have been verified, and which verification standards were used?"
+2022,Climate,82,verification,C10.1,2,Indicate the verification/assurance status that applies to your reported emissions.
+2022,Climate,82,verification,C10.1a,2,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the relevant statements."
+2022,Climate,82,verification,C10.1b,2,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant statements.
+2022,Climate,82,verification,C10.1c,2,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant statements.
+2022,Climate,83,verification,C10.2,2,"Do you verify any climate-related information reported in your CDP disclosure other than the emissions figures reported in C6.1, C6.3, and C6.5?"
+2022,Climate,83,verification,C10.2a,2,"Which data points within your CDP disclosure have been verified, and which verification standards were used?"
+2023,Climate,116,verification,C10.1,2,Indicate the verification/assurance status that applies to your reported emissions.
+2023,Climate,117,verification,C10.1a,2,"Provide further details of the verification/assurance undertaken for your Scope 1 emissions, and attach the relevant statements."
+2023,Climate,117,verification,C10.1b,2,Provide further details of the verification/assurance undertaken for your Scope 2 emissions and attach the relevant statements.
+2023,Climate,117,verification,C10.1c,2,Provide further details of the verification/assurance undertaken for your Scope 3 emissions and attach the relevant statements.
+2023,Climate,118,verification,C10.2,2,"Do you verify any climate-related information reported in your CDP disclosure other than the emissions figures reported in C6.1, C6.3, and C6.5?"
+2023,Climate,118,verification,C10.2a,2,"Which data points within your CDP disclosure have been verified, and which verification standards were used?"
+2024,Corporate,471,verification,13.1.1,3,"Which data points within your CDP response are verified and/or assured by a third party, and which standards"
+2025,Corporate,450,verification,13.1.1,3,"Which data points within your CDP response are verified and/or assured by a third party, and which standards"
+2024,Corporate,75,carbon pricing,5.1,2,Does your organization use an internal price on environmental externalities?
+2024,Corporate,75,carbon pricing,5.10.1,3,Use of internal pricing of environmental externalities
+2024,Corporate,75,carbon pricing,5.10.3,3,Primary reason for not pricing environmental externalities
+2024,Corporate,75,carbon pricing,5.10.4,3,Explain why your organization does not price environmental externalities
+2019,Climate,40,carbon pricing,C11.1,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2019,Climate,41,carbon pricing,C11.2,2,Has your organization originated or purchased any project-based carbon credits within the reporting period?
+2019,Climate,41,carbon pricing,C11.3,2,Does your organization use an internal price on carbon?
+2020,Climate,41,carbon pricing,C11.1,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2020,Climate,41,carbon pricing,C11.2,2,Has your organization originated or purchased any project-based carbon credits within the reporting period?
+2020,Climate,41,carbon pricing,C11.3,2,Does your organization use an internal price on carbon?
+2021,Climate,39,carbon pricing,C11.1,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2021,Climate,39,carbon pricing,C11.2,2,Has your organization originated or purchased any project-based carbon credits within the reporting period?
+2021,Climate,39,carbon pricing,C11.2a,2,Provide details of the project-based carbon credits originated or purchased by your organization in the reporting period.
+2021,Climate,39,carbon pricing,C11.3,2,Does your organization use an internal price on carbon?
+2022,Climate,83,carbon pricing,C11.1,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2022,Climate,83,carbon pricing,C11.2,2,Has your organization originated or purchased any project-based carbon credits within the reporting period?
+2022,Climate,83,carbon pricing,C11.2a,2,Provide details of the project-based carbon credits originated or purchased by your organization in the reporting period.
+2022,Climate,84,carbon pricing,C11.3,2,Does your organization use an internal price on carbon?
+2023,Climate,118,carbon pricing,C11.1,2,"Are any of your operations or activities regulated by a carbon pricing system (i.e. ETS, Cap & Trade or Carbon Tax)?"
+2023,Climate,118,carbon pricing,C11.2,2,Has your organization canceled any project-based carbon credits within the reporting year?
+2023,Climate,119,carbon pricing,C11.2a,2,Provide details of the project-based carbon credits canceled by your organization in the reporting year.
+2023,Climate,120,carbon pricing,C11.3,2,Does your organization use an internal price on carbon?
+2019,Climate,41,engagement,C12.1,2,Do you engage with your value chain on climate-related issues?
+2019,Climate,41,engagement,C12.1a,2,Provide details of your climate-related supplier engagement strategy.
+2019,Climate,42,engagement,C12.1b,2,Give details of your climate-related engagement strategy with your customers.
+2019,Climate,42,engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2019,Climate,42,engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2019,Climate,43,engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2019,Climate,43,engagement,C12.3c,2,Enter the details of those trade associations that are likely to take a position on climate change legislation.
+2019,Climate,44,engagement,C12.3e,2,Provide details of the other engagement activities that you undertake.
+2019,Climate,44,engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2019,Climate,45,engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2020,Climate,41,engagement,C12.1,2,Do you engage with your value chain on climate-related issues?
+2020,Climate,41,engagement,C12.1a,2,Provide details of your climate-related supplier engagement strategy.
+2020,Climate,42,engagement,C12.1b,2,Give details of your climate-related engagement strategy with your customers.
+2020,Climate,43,engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2020,Climate,43,engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2020,Climate,43,engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2020,Climate,44,engagement,C12.3c,2,Enter the details of those trade associations that are likely to take a position on climate change legislation.
+2020,Climate,44,engagement,C12.3e,2,Provide details of the other engagement activities that you undertake.
+2020,Climate,45,engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2020,Climate,45,engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2021,Climate,40,engagement,C12.1,2,Do you engage with your value chain on climate-related issues?
+2021,Climate,40,engagement,C12.1a,2,Provide details of your climate-related supplier engagement strategy.
+2021,Climate,40,engagement,C12.1b,2,Give details of your climate-related engagement strategy with your customers.
+2021,Climate,41,engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2021,Climate,41,engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2021,Climate,42,engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2021,Climate,42,engagement,C12.3c,2,Enter the details of those trade associations that are likely to take a position on climate change legislation.
+2021,Climate,42,engagement,C12.3e,2,Provide details of the other engagement activities that you undertake.
+2021,Climate,43,engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2021,Climate,43,engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2022,Climate,84,engagement,C12.1,2,Do you engage with your value chain on climate-related issues?
+2022,Climate,84,engagement,C12.1a,2,Provide details of your climate-related supplier engagement strategy.
+2022,Climate,85,engagement,C12.1b,2,Give details of your climate-related engagement strategy with your customers.
+2022,Climate,86,engagement,C12.2,2,Do your suppliers have to meet climate-related requirements as part of your organization’s purchasing process?
+2022,Climate,86,engagement,C12.2a,2,Provide details of the climate-related requirements that suppliers have to meet as part of your organization’s purchasing process and the compliance
+2022,Climate,87,engagement,C12.3,2,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?"
+2022,Climate,88,engagement,C12.3a,2,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?"
+2022,Climate,90,engagement,C12.3b,2,"Provide details of the trade associations your organization engages with which are likely to take a position on any policy, law or regulation that may"
+2022,Climate,92,engagement,C12.3c,2,"Provide details of the funding you provided to other organizations in the reporting year whose activities could influence policy, law, or regulation that"
+2022,Climate,93,engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2023,Climate,120,engagement,C12.1,2,Do you engage with your value chain on climate-related issues?
+2023,Climate,120,engagement,C12.1a,2,Provide details of your climate-related supplier engagement strategy.
+2023,Climate,121,engagement,C12.2,2,Do your suppliers have to meet climate-related requirements as part of your organization’s purchasing process?
+2023,Climate,121,engagement,C12.2a,2,Provide details of the climate-related requirements that suppliers have to meet as part of your organization’s purchasing process and the compliance
+2023,Climate,122,engagement,C12.3,2,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?"
+2023,Climate,123,engagement,C12.3a,2,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?"
+2023,Climate,125,engagement,C12.3b,2,"Provide details of the trade associations your organization is a member of, or engages with, which are likely to take a position on any policy, law or"
+2023,Climate,128,engagement,C12.3c,2,"Provide details of the funding you provided to other organizations or individuals in the reporting year whose activities could influence policy, law, or"
+2023,Climate,128,engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2023,Climate,130,engagement,C12.5,2,"Indicate the collaborative frameworks, initiatives and/or commitments related to environmental issues for which you are a signatory/member."
+2024,Corporate,10,engagement,1.24.3,3,Highest supplier tier mapped
+2024,Corporate,10,engagement,1.24.4,3,Highest supplier tier known but not mapped
+2025,Corporate,9,engagement,1.24.3,3,Highest supplier tier mapped
+2025,Corporate,9,engagement,1.24.4,3,Highest supplier tier known but not mapped

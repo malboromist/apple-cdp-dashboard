@@ -1,0 +1,89 @@
+import pandas as pd
+from pathlib import Path
+
+# ==========================================================
+# PATHS
+# ==========================================================
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+
+DATA_DIR = PROJECT_ROOT / "data" / "processed"
+
+FILES = [
+    "governance.csv",
+    "risks.csv",
+    "strategy.csv",
+    "targets.csv",
+    "emissions.csv",
+    "energy.csv",
+    "verification.csv",
+    "carbon_pricing.csv",
+    "engagement.csv",
+    "additional_metrics.csv"
+]
+
+OUTPUT_FILE = DATA_DIR / "apple_cdp_final_dataset.csv"
+
+# ==========================================================
+# LOAD & COMBINE
+# ==========================================================
+
+dfs = []
+
+for file in FILES:
+    path = DATA_DIR / file
+
+    if path.exists():
+        df = pd.read_csv(path)
+        dfs.append(df)
+    else:
+        print(f"⚠ Missing: {file}")
+
+# ==========================================================
+# CONCATENATE
+# ==========================================================
+
+final_df = pd.concat(
+    dfs,
+    ignore_index=True,
+    sort=False
+)
+
+# ==========================================================
+# SORT
+# ==========================================================
+
+sort_cols = [c for c in ["Year", "Section", "Question_ID"] if c in final_df.columns]
+
+if sort_cols:
+    final_df = final_df.sort_values(sort_cols)
+
+final_df = final_df.reset_index(drop=True)
+
+# ==========================================================
+# SAVE
+# ==========================================================
+
+final_df.to_csv(OUTPUT_FILE, index=False)
+
+# ==========================================================
+# SUMMARY
+# ==========================================================
+
+print("=" * 60)
+print("APPLE CDP FINAL DATASET CREATED")
+print("=" * 60)
+
+print(f"Rows    : {len(final_df):,}")
+print(f"Columns : {len(final_df.columns)}")
+
+if "Section" in final_df.columns:
+    print("\nRows by Section:")
+    print(final_df.groupby("Section").size())
+
+if "Year" in final_df.columns:
+    print("\nRows by Year:")
+    print(final_df.groupby("Year").size())
+
+print("\nSaved to:")
+print(OUTPUT_FILE)

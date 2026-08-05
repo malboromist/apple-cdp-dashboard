@@ -1,0 +1,1193 @@
+Theme,Year,Questionnaire,Section,Page,Question_ID,Level,Question,Response,Word_Count,Character_Count,Has_Numeric,Has_Table
+Additional Metrics,2019,Climate,additional metrics,1.0,C0.1,2.0,Give a general description and introduction to your organization.,"Apple Inc. and its wholly-owned subsidiaries (hereinafter, collectively, Apple or the Company) designs, manufactures and markets mobile communication and media devices
+and personal computers, and sells a variety of related software, services, accessories, and third-party digital content and applications. The Company’s products and services
+include iPhone®, iPad®, Mac®, Apple Watch®, AirPods®, Apple TV®, HomePod™, a portfolio of consumer and professional software applications, iOS, macOS®,
+watchOS® and tvOS® operating systems, iCloud®, Apple Pay® and a variety of accessory, service and support offerings. The Company sells and delivers digital content and
+applications through the iTunes Store®, App Store®, Mac App Store, TV App Store, Book Store and Apple Music®.
+The Company sells its products worldwide through its retail stores, online stores and direct sales force, as well as through third-party cellular network carriers, wholesalers,
+retailers and resellers. In addition, the Company sells a variety of third-party Apple-compatible products, including application software and various accessories, through its
+retail and online stores. The Company sells to consumers, small and mid-sized businesses and education, enterprise and government customers. The Company’s fiscal year
+is the 52 or 53-week period that ends on the last Saturday of September, with fiscal year 2018 ended onSeptember 29, 2018. The Company is a California corporation
+established in 1977.
+Apple has provided responses in this Questionnaire upon the request of the CDP signatory investors. All such responses are provided solely on a non-reliance basis. Apple’s
+responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current expectations of future events based
+on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking statements are not guarantees of future
+performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements. Apple assumes no obligation to revise or
+update any information included in this Questionnaire.
+C0.2",311,2221,True,False
+Additional Metrics,2019,Climate,additional metrics,1.0,C0.2,2.0,State the start and end date of the year for which you are reporting data.,"Start date
+End date
+Indicate if you are providing emissions data for past reporting years Select the number of past reporting years you will be providing emissions data for
+Row
+1
+September 29
+2017
+September 29
+2018
+No
+<Not Applicable>
+C0.3",41,239,True,True
+Additional Metrics,2019,Climate,additional metrics,1.0,C0.3,2.0,Select the countries/regions for which you will be supplying data.,"Please select
+C0.4",3,18,True,False
+Additional Metrics,2019,Climate,additional metrics,1.0,C0.4,2.0,Select the currency used for all financial information disclosed throughout your response.,"USD
+C0.5",2,8,True,False
+Additional Metrics,2019,Climate,additional metrics,1.0,C0.5,2.0,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should,"align with your consolidation approach to your Scope 1 and Scope 2 greenhouse gas inventory.
+Operational control
+C1. Governance
+C1.1",20,132,True,False
+Additional Metrics,2019,Climate,additional metrics,46.0,C14.1,2.0,Provide details for the person that has signed off (approved) your CDP climate change response.,"Job title
+Corresponding job category
+Row 1
+Vice President, Environment, Policy & Social Initiatives
+Chief Sustainability Officer (CSO)
+SC. Supply chain module
+SC0.0
+CDP
+Page
+ of 48
+46
+
+
+================================================================================
+PAGE 47
+================================================================================
+
+(SC0.0) If you would like to do so, please provide a separate introduction to this module.
+We have a number of programs to reduce product-related emissions. These include our supplier clean energy program to address manufacturing emissions, carbon
+emissions reductions associated with aluminum manufacturing, and product energy efficiency improvements to address emissions from product use.
+(1) Supplier clean energy program: Since the electricity used to process raw materials, make parts, and assemble our products is the largest contributor to our overall product
+carbon footprint, we’re helping our suppliers transition to renewable energy. We launched the clean energy program in 2015, committing to work with our suppliers to
+generate and procure more than 4 gigawatts of new clean power worldwide by 2020, including 2 gigawatts in China alone. Once completed, the 4 gigawatts of clean power will
+represent 30 percent of our current manufacturing carbon footprint.As of April 2019, 44 manufacturing partners in 16 different countries have committed to 100 percent
+renewable energy for Apple production. Additional suppliers have committed to generate or procure clean energy for portions of Apple production, and Apple itself has
+invested directly in renewable energy projects to cover upstream emissions. In 2018, Apple and our suppliers invested in, or procured, 1.9 gigawatts of operational clean
+energy that collectively generated 4.1 billion kilowatt-hours. This clean energy generation avoided about 3.5 million metric tons of CO₂e—roughly equivalent to the electricity
+needed to power over 600,000 homes in the U.S. for a year.
+(2) Lowering carbon emissions by focusing on aluminum: In 2015, aluminum smelting was the single largest contributor to Apple’s carbon footprint. So we prioritized
+aluminum that was smelted using hydroelectricity rather than fossil fuels. This reduced emissions from a number of products launched since 2015. For example, every gram
+of aluminum used in iPhone XR generates 68 percent fewer emissions compared to conventionally sourced aluminum. And we reengineered our manufacturing process to
+reincorporate the scrap aluminum, further reducing its carbon impact.
+(3) Product energy efficiency: We've prioritized the energy efficiency of our products, which reduces their carbon footprint during the use phase. Since 2008, we’ve reduced
+the average energy consumed by Apple products by 70 percent. We use U.S. Environmental Protection Agency’s ENERGY STAR standards to measure our progress. Every
+single product not only meets but exceeds the U.S. Environmental Protection Agency’s strict guidelines for efficiency, when applicable. For example, Apple’s recently
+launched HomePod uses power-efficient components and software that can intelligently power them down during periods of inactivity. HomePod outperforms ENERGY STAR
+Program Requirements for Audio/Video Version 3.0 by consuming 50 percent less energy than what’s required for low power mode. The 11-inch iPad Pro models introduced
+in fall 2018 are more than 69 percent more efficient than the ENERGY STAR standard. iMac Pro consumes 40 percent less power during sleep and off mode—the result of an
+innovation in power supply design. The 2018 MacBook Air with Retina display consumes three times less power in sleep than the previous-generation MacBook Air. We seek
+to increase energy efficiency across all of our products.
+SC0.1
+(SC0.1) What is your company’s annual revenue for the stated reporting period?
+Annual Revenue
+Row 1
+SC0.2
+(SC0.2) Do you have an ISIN for your company that you would be willing to share with CDP?
+Please select
+SC1.1
+(SC1.1) Allocate your emissions to your customers listed below according to the goods or services you have sold them in this reporting period.
+SC1.2
+(SC1.2) Where published information has been used in completing SC1.1, please provide a reference(s).
+SC1.3
+(SC1.3) What are the challenges in allocating emissions to different customers, and what would help you to overcome these challenges?
+Allocation challenges
+Please explain what would help you overcome these challenges
+Doing so would require we disclose business sensitive/proprietary information
+SC1.4
+CDP
+Page
+ of 48
+47
+
+
+================================================================================
+PAGE 48
+================================================================================
+
+(SC1.4) Do you plan to develop your capabilities to allocate emissions to your customers in the future?
+Please select
+SC2.1
+(SC2.1) Please propose any mutually beneficial climate-related projects you could collaborate on with specific CDP Supply Chain members.
+SC2.2
+(SC2.2) Have requests or initiatives by CDP Supply Chain members prompted your organization to take organizational-level emissions reduction initiatives?
+Please select
+SC3.1
+(SC3.1) Do you want to enroll in the 2019-2020 CDP Action Exchange initiative?
+Please select
+SC3.2
+(SC3.2) Is your company a participating supplier in CDP’s 2018-2019 Action Exchange initiative?
+Please select
+SC4.1
+(SC4.1) Are you providing product level data for your organization’s goods or services?
+Please select
+Submit your response
+In which language are you submitting your response?
+English
+Please confirm how your response should be handled by CDP
+Public or Non-Public Submission
+I am submitting to
+Are you ready to submit the additional Supply Chain Questions?
+I am submitting my response
+Public
+Investors
+Customers
+Yes, submit Supply Chain Questions now
+Please confirm below
+I have read and accept the applicable Terms
+CDP
+Page
+ of 48
+48",845,5941,True,True
+Additional Metrics,2019,Climate,additional metrics,38.0,C9.1,2.0,Provide any additional climate-related metrics relevant to your business.,"CDP
+Page
+ of 48
+38
+
+
+================================================================================
+PAGE 39
+================================================================================
+
+C10. Verification
+C10.1",12,215,True,False
+Additional Metrics,2020,Climate,additional metrics,1.0,C0.1,2.0,Give a general description and introduction to your organization.,"Apple Inc. and its wholly-owned subsidiaries (hereinafter, collectively, Apple or the Company) designs, manufactures and markets smartphones, personal computers, tablets,
+wearables and accessories, and sells a variety of related services. The Company’s products include iPhone®, iPad®, Mac®, Apple Watch®, AirPods®, Apple TV®, Beats®
+products, HomePod®. The Company also offers services including digital content stores and streaming services, AppleCare®, and iCloud® among others.
+The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and
+resells third-party products in most of its major markets directly to consumers, small and mid-sized businesses, and education, enterprise and government customers through
+its retail and online stores and its direct sales force. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers,
+wholesalers, retailers and resellers. The Company’s fiscal year is the 52 or 53-week period that ends on the last Saturday of September, with fiscal year 2019 ending on
+September 28, 2019. The Company is a California corporation established in 1977.
+Apple has provided responses in this Questionnaire upon the request of the CDP signatory investors. All such responses are provided solely on a non-reliance basis. Apple’s
+responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current expectations of future events based
+on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking statements are not guarantees of future
+performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements. Apple assumes no obligation to revise or
+update any information included in this Questionnaire.
+C0.2",277,1989,True,False
+Additional Metrics,2020,Climate,additional metrics,1.0,C0.2,2.0,State the start and end date of the year for which you are reporting data.,"Start date
+End date
+Indicate if you are providing emissions data for past reporting
+years
+Select the number of past reporting years you will be providing emissions data
+for
+Reporting
+year
+September 29
+2018
+September 28
+2019
+No
+<Not Applicable>
+C0.3",41,248,True,False
+Additional Metrics,2020,Climate,additional metrics,1.0,C0.3,2.0,Select the countries/areas for which you will be supplying data.,"Please select
+C0.4",3,18,True,False
+Additional Metrics,2020,Climate,additional metrics,1.0,C0.4,2.0,Select the currency used for all financial information disclosed throughout your response.,"USD
+C0.5",2,8,True,False
+Additional Metrics,2020,Climate,additional metrics,1.0,C0.5,2.0,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should,"align with your chosen approach for consolidating your GHG inventory.
+Operational control
+C1. Governance
+C1.1",15,109,True,False
+Additional Metrics,2020,Climate,additional metrics,47.0,C15.1,2.0,Provide details for the person that has signed off (approved) your CDP climate change response.,"Job title
+Corresponding job category
+Row 1
+Vice President, Environment, Policy & Social Initiatives
+Chief Sustainability Officer (CSO)
+SC. Supply chain module
+SC0.0
+(SC0.0) If you would like to do so, please provide a separate introduction to this module.
+We have a number of programs to reduce product-related emissions. We recently announced our goal to become carbon neutral across our entire business, manufacturing
+supply chain, and product life cycle by 2030. Apple is already carbon neutral today for its global corporate operations, and this new commitment means that by 2030, every
+Apple device sold will have net zero climate impact. This goal builds on Apple’s prior success powering all of our facilities worldwide with 100 percent renewable energy,
+which is another example of our substantive, visible commitment to mitigating climate change. As part of its carbon neutrality goal, Apple also plans to transition its entire
+supply chain to 100 percent renewable energy, which will significantly reduce our Scope 3 emissions from manufacturing products. The Supplier Clean Energy Program now
+has 7.8 gigawatts of clean energy commitments, of which 2.7 gigawatts was operational in 2019. In fiscal year 2019, renewable energy already online generated 5.7 million
+megawatt-hours of clean energy across 17 countries, resulting in about 4.4 million metric tons of carbon emissions avoided within our supply chain.
+SC0.1
+(SC0.1) What is your company’s annual revenue for the stated reporting period?
+Annual Revenue
+Row 1
+SC0.2
+(SC0.2) Do you have an ISIN for your company that you would be willing to share with CDP?
+Please select
+CDP
+Page
+ of 49
+47
+
+
+================================================================================
+PAGE 48
+================================================================================
+
+SC1.1
+(SC1.1) Allocate your emissions to your customers listed below according to the goods or services you have sold them in this reporting period.
+SC1.2
+(SC1.2) Where published information has been used in completing SC1.1, please provide a reference(s).
+SC1.3
+(SC1.3) What are the challenges in allocating emissions to different customers, and what would help you to overcome these challenges?
+Allocation challenges
+Please explain what would help you overcome these challenges
+Doing so would require we disclose business sensitive/proprietary information
+SC1.4
+(SC1.4) Do you plan to develop your capabilities to allocate emissions to your customers in the future?
+Please select
+SC2.1
+(SC2.1) Please propose any mutually beneficial climate-related projects you could collaborate on with specific CDP Supply Chain members.
+SC2.2
+(SC2.2) Have requests or initiatives by CDP Supply Chain members prompted your organization to take organizational-level emissions reduction initiatives?
+Please select
+SC3.1
+(SC3.1) Do you want to enroll in the 2020-2021 CDP Action Exchange initiative?
+Please select
+SC3.2
+(SC3.2) Is your company a participating supplier in CDP’s 2019-2020 Action Exchange initiative?
+Please select
+SC4.1
+(SC4.1) Are you providing product level data for your organization’s goods or services?
+Please select
+Submit your response
+In which language are you submitting your response?
+English
+Please confirm how your response should be handled by CDP
+I am submitting to
+Public or Non-Public Submission
+Are you ready to submit the additional Supply Chain Questions?
+I am submitting my response
+Investors
+Customers
+Public
+Yes, submit Supply Chain Questions now
+CDP
+Page
+ of 49
+48
+
+
+================================================================================
+PAGE 49
+================================================================================
+
+Please confirm below
+I have read and accept the applicable Terms
+CDP
+Page
+ of 49
+49",532,3774,True,True
+Additional Metrics,2020,Climate,additional metrics,36.0,C9.1,2.0,Provide any additional climate-related metrics relevant to your business.,"C10. Verification
+CDP
+Page
+ of 49
+36
+
+
+================================================================================
+PAGE 37
+================================================================================
+
+C10.1",12,215,True,False
+Additional Metrics,2021,Climate,additional metrics,1.0,C0.1,2.0,Give a general description and introduction to your organization.,"Apple Inc. and its wholly-owned subsidiaries (hereinafter, collectively, Apple or the Company) designs, manufactures and markets smartphones, personal computers, tablets,
+wearables and accessories, and sells a variety of related services. The Company’s products include iPhone®, iPad®, Mac®, Apple Watch®, AirPods®, Apple TV®, Beats®
+products, HomePod®, HomePod miniTM, iPod touch® and other Apple-branded and third-party accessories. We operate various platforms, including the App Store®, that
+allow customers to discover and download applications and digital content, such as books, music, video, games and podcasts. We also offer digital content through
+subscription-based services, including Apple ArcadeSM, Apple Music®, Apple News+SM, Apple TV+SM and Apple Fitness+SM, and a variety of other services, including
+AppleCare®, iCloud®, Apple CardTM, and Apple Pay®. The Company also offers services including digital content stores and streaming services, AppleCare®, and iCloud®
+among others.
+The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and
+resells third-party products in most of its major markets directly to consumers, small and mid-sized businesses, and education, enterprise and government customers through
+its retail and online stores and its direct sales force. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers,
+wholesalers, retailers and resellers. The Company’s fiscal year is the 52 or 53-week period that ends on the last Saturday of September, with fiscal year 2020 beginning
+September 27, 2019 and ending on September 26, 2020. The Company is a California corporation established in 1977.
+Apple has provided responses in this Questionnaire upon the request of the CDP signatory investors. All such responses are provided solely on a non-reliance basis. Apple’s
+responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current expectations of future events based
+on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking statements are not guarantees of future
+performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements. Apple assumes no obligation to revise or
+update any information included in this Questionnaire.
+C0.2",353,2538,True,False
+Additional Metrics,2021,Climate,additional metrics,1.0,C0.2,2.0,State the start and end date of the year for which you are reporting data.,"Start date
+End date
+Indicate if you are providing emissions data for past reporting
+years
+Select the number of past reporting years you will be providing emissions data
+for
+Reporting
+year
+September 27
+2019
+September 26
+2020
+Yes
+1 year
+C0.3",41,239,True,False
+Additional Metrics,2021,Climate,additional metrics,1.0,C0.3,2.0,Select the countries/areas for which you will be supplying data.,C0.4,1,4,True,False
+Additional Metrics,2021,Climate,additional metrics,1.0,C0.4,2.0,Select the currency used for all financial information disclosed throughout your response.,"USD
+C0.5",2,8,True,False
+Additional Metrics,2021,Climate,additional metrics,1.0,C0.5,2.0,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should,"align with your chosen approach for consolidating your GHG inventory.
+Operational control
+C1. Governance
+C1.1
+CDP
+Page of 46
+1
+
+
+================================================================================
+PAGE 2
+================================================================================",24,297,True,False
+Additional Metrics,2021,Climate,additional metrics,45.0,C15.1,2.0,Provide details for the person that has signed off (approved) your CDP climate change response.,"Job title
+Corresponding job category
+Row 1
+Vice President, Environment, Policy & Social Initiatives
+Chief Sustainability Officer (CSO)
+SC. Supply chain module
+SC0.0
+(SC0.0) If you would like to do so, please provide a separate introduction to this module.
+We have a number of programs to reduce product-related emissions. We recently announced our goal to become carbon neutral across our entire business, manufacturing
+supply chain, and product life cycle by 2030. Apple is already carbon neutral today for its global corporate operations, and this new commitment means that by 2030, every
+Apple device sold will have net zero climate impact. This goal builds on Apple’s prior success powering all of our facilities worldwide with 100 percent renewable energy,
+which is another example of our substantive, visible commitment to mitigating climate change. As part of its carbon neutrality goal, Apple also plans to transition its entire
+supply chain to 100 percent renewable energy, which will significantly reduce our Scope 3 emissions from manufacturing products. The Supplier Clean Energy Program now
+has nearly 8 gigawatts of clean energy commitments, of which more than 4 gigawatts was operational in 2020. The renewable energy already online generated 11.4 million
+megawatt-hours of clean energy in fiscal year 2020, avoiding 8.6 million metric tons of carbon emissions in our supply chain.
+Our Product Environmental Reports include product-level carbon emissions data for each major product release. These are available at:
+https://www.apple.com/environment/#reports-product
+SC0.1
+(SC0.1) What is your company’s annual revenue for the stated reporting period?
+Annual Revenue
+Row 1
+SC0.2
+(SC0.2) Do you have an ISIN for your company that you would be willing to share with CDP?
+SC1.1
+(SC1.1) Allocate your emissions to your customers listed below according to the goods or services you have sold them in this reporting period.
+SC1.2
+CDP
+Page
+ of 46
+45
+
+
+================================================================================
+PAGE 46
+================================================================================
+
+(SC1.2) Where published information has been used in completing SC1.1, please provide a reference(s).
+SC1.3
+(SC1.3) What are the challenges in allocating emissions to different customers, and what would help you to overcome these challenges?
+Allocation challenges
+Please explain what would help you overcome these challenges
+Doing so would require we disclose business sensitive/proprietary information
+SC1.4
+(SC1.4) Do you plan to develop your capabilities to allocate emissions to your customers in the future?
+SC2.1
+(SC2.1) Please propose any mutually beneficial climate-related projects you could collaborate on with specific CDP Supply Chain members.
+SC2.2
+(SC2.2) Have requests or initiatives by CDP Supply Chain members prompted your organization to take organizational-level emissions reduction initiatives?
+SC4.1
+(SC4.1) Are you providing product level data for your organization’s goods or services?
+Submit your response
+In which language are you submitting your response?
+English
+Please confirm how your response should be handled by CDP
+I am submitting to
+Public or Non-Public Submission
+Are you ready to submit the additional Supply Chain questions?
+I am submitting my response
+Investors
+Customers
+Public
+Yes, I will submit the Supply Chain questions now
+Please confirm below
+I have read and accept the applicable Terms
+CDP
+Page
+ of 46
+46",503,3482,True,True
+Additional Metrics,2021,Climate,additional metrics,35.0,C9.1,2.0,Provide any additional climate-related metrics relevant to your business.,"C10. Verification
+C10.1",3,23,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.1,2.0,Give a general description and introduction to your organization.,"Apple Inc. and its wholly-owned subsidiaries (hereinafter, collectively, Apple or the Company) designs, manufactures and markets smartphones, personal computers, tablets,
+wearables and accessories, and sells a variety of related services. The Company’s products include iPhone®, iPad®, Mac®, Apple Watch®, AirPods®, AirPods Max™, Apple
+TV®, Beats® products, HomePod®, iPod touch® and other Apple-branded and third-party accessories. The Company operates various platforms, including the App Store®,
+that allow customers to discover and download applications and digital content, such as books, music, video, games and podcasts. Apple also offers digital content through
+subscription-based services, including Apple Arcade®, Apple Music®, Apple News+®, Apple TV+® and Apple Fitness+SM, and a variety of other services, including
+AppleCare®, iCloud®, Apple Card®, and Apple Pay®.
+The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and
+resells third-party products in most of its major markets directly to consumers, small and mid-sized businesses, and education, enterprise and government customers through
+its retail and online stores and its direct sales force. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers,
+wholesalers, retailers and resellers. The Company’s fiscal year is the 52 or 53-week period that ends on the last Saturday of September, with fiscal year 2021 beginning
+September 26, 2020 and ending on September 25, 2021.
+Apple has provided responses in this Questionnaire upon the request of the CDP signatory investors. All such responses are provided solely on a non-reliance basis. Apple’s
+responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current expectations of future events based
+on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking statements are not guarantees of future
+performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements. Factors that might cause such differences
+include, but are not limited to, those discussed in the “Risk Factors” section of the Company’s most recently filed periodic reports on Form 10-K and Form 10-Q and
+subsequent filings with the U.S. Securities and Exchange Commission. Apple assumes no obligation to revise or update any information included in this Questionnaire.
+C0.2",371,2632,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.2,2.0,State the start and end date of the year for which you are reporting data.,"Start date
+End date
+Indicate if you are providing emissions data for past reporting
+years
+Select the number of past reporting years you will be providing emissions data
+for
+Reporting
+year
+September 26
+2020
+September 25
+2021
+No
+<Not Applicable>
+C0.3",41,248,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.3,2.0,Select the countries/areas in which you operate.,C0.4,1,4,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.4,2.0,Select the currency used for all financial information disclosed throughout your response.,"USD
+C0.5",2,8,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.5,2.0,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should,"align with your chosen approach for consolidating your GHG inventory.
+Operational control
+C0.8",13,94,True,False
+Additional Metrics,2022,Climate,additional metrics,1.0,C0.8,2.0,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?","Indicate whether you are able to provide a unique identifier for your organization
+Provide your unique identifier
+Yes, a Ticker symbol
+AAPL
+CDP
+Page of 97
+1
+
+
+================================================================================
+PAGE 2
+================================================================================
+
+C1. Governance
+C1.1",34,348,True,False
+Additional Metrics,2022,Climate,additional metrics,95.0,C15.1,2.0,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?,"Board-level
+oversight and/or
+executive
+management-level
+responsibility for
+biodiversity-
+related issues
+Description of oversight and objectives relating to biodiversity
+Scope of
+board-
+level
+oversight
+Row
+1
+Yes, executive
+management-level
+responsibility
+Apple’s Vice President of Environment, Social, and Policy Initiatives is responsible for the development, review, and execution of plans designed to minimize Apple’s impact
+on the environment. A number of Apple’s environmental programs have an impact on biodiversity, including Apple’s packaging specification, which requires that all fiber
+packaging be sourced from responsible sources, Apple’s closed loop initiatives, which reduce its reliance on mining and the associated environmental impacts, water
+restoration initiatives, as well as carbon removal projects, many of which have conservation benefits. Apple’s Board of Directors (Board) reviews and discusses updates on
+environmental matters with Apple’s Vice President of Environment, Social, and Policy Initiatives. These reports include Apples’s progress towards environmental and climate
+goals and the environmental impact of our products and operations.
+<Not
+Applicabl
+e>
+C15.2",157,1192,True,True
+Additional Metrics,2022,Climate,additional metrics,95.0,C15.2,2.0,Has your organization made a public commitment and/or endorsed any initiatives related to biodiversity?,"Indicate whether your organization made a public commitment or endorsed any initiatives related to
+biodiversity
+Biodiversity-related public commitments
+Initiatives
+endorsed
+Row
+1
+Yes, we have made public commitments and publicly endorsed initiatives related to biodiversity
+Commitment to respect legally designated protected areas
+Commitment to no conversion of High Conservation Value
+areas
+SDG
+C15.3",53,401,True,True
+Additional Metrics,2022,Climate,additional metrics,95.0,C15.3,2.0,Does your organization assess the impact of its value chain on biodiversity?,"Does your organization assess the impact of its value chain on biodiversity?
+Portfolio
+Row 1
+No, and we do not plan to assess biodiversity-related impacts within the next two years
+<Not Applicable>
+C15.4",33,203,True,True
+Additional Metrics,2022,Climate,additional metrics,95.0,C15.4,2.0,What actions has your organization taken in the reporting year to progress your biodiversity-related commitments?,"Have you taken any actions in the reporting period to progress your biodiversity-related commitments?
+Type of action taken to progress biodiversity- related commitments
+Row 1
+Yes, we are taking actions to progress our biodiversity-related commitments
+Land/water protection
+Land/water management
+Education & awareness
+Livelihood, economic & other incentives
+CDP
+Page
+ of 97
+95
+
+
+================================================================================
+PAGE 96
+================================================================================
+
+C15.5",57,554,True,True
+Additional Metrics,2022,Climate,additional metrics,96.0,C15.5,2.0,Does your organization use biodiversity indicators to monitor performance across its activities?,"Does your organization use indicators to monitor biodiversity performance?
+Indicators used to monitor biodiversity performance
+Row 1
+No
+Please select
+C15.6",21,155,True,True
+Additional Metrics,2022,Climate,additional metrics,96.0,C15.6,2.0,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP,"response? If so, please attach the publication(s).
+Report type
+Content elements
+Attach the document and indicate where in the document the relevant biodiversity
+information is located
+In voluntary sustainability report or other voluntary
+communications
+Content of biodiversity-related policies or commitments
+Other, please specify (Description of the biodiversity benefits of
+carbon removal solutions.)
+2022 EPR (FY21) page 29 (description of the biodiversity benefits of carbon removal)
+and page 121 (EHS policy)
+Apple_Environmental_Progress_Report_2022.pdf
+C16. Signoff
+C-FI
+(C-FI) Use this field to provide any additional information or context that you feel is relevant to your organization's response. Please note that this field is optional
+and is not scored.
+C16.1",106,771,True,False
+Additional Metrics,2022,Climate,additional metrics,96.0,C16.1,2.0,Provide details for the person that has signed off (approved) your CDP climate change response.,"Job title
+Corresponding job category
+Row 1
+Vice President; Environment, Policy, and Social Initiatives
+Chief Sustainability Officer (CSO)
+SC. Supply chain module
+SC0.0
+(SC0.0) If you would like to do so, please provide a separate introduction to this module.
+We have a number of programs to reduce product-related emissions. We recently announced our goal to become carbon neutral across our entire business, manufacturing
+supply chain, and product life cycle by 2030. Apple is already carbon neutral today for its global corporate operations, and this new commitment means that by 2030, every
+Apple device sold will have net zero climate impact. This goal builds on Apple’s prior success powering all of our facilities worldwide with 100 percent renewable energy,
+which is another example of our substantive, visible commitment to mitigating climate change. As part of its carbon neutrality goal, Apple also plans to transition its entire
+supply chain to 100 percent renewable energy, which will significantly reduce our Scope 3 emissions from manufacturing products. The Supplier Clean Energy Program now
+has almost 16 gigawatts of clean energy commitments, of which nearly two-thirds is already operational. In fiscal year 2021, the 10.3 gigawatts of renewable energy already
+online in Apple’s supply chain generated 18.1 million megawatt-hours of clean energy, avoiding 13.9 million metric tons of carbon emissions — a 62 percent increase over
+fiscal year 2020.
+Our Product Environmental Reports include product-level carbon emissions data for each major product release. These are available at:
+https://www.apple.com/environment/#reports-product
+SC0.1
+(SC0.1) What is your company’s annual revenue for the stated reporting period?
+Annual Revenue
+Row 1
+CDP
+Page
+ of 97
+96
+
+
+================================================================================
+PAGE 97
+================================================================================
+
+SC1.1
+(SC1.1) Allocate your emissions to your customers listed below according to the goods or services you have sold them in this reporting period.
+SC1.2
+(SC1.2) Where published information has been used in completing SC1.1, please provide a reference(s).
+SC1.3
+(SC1.3) What are the challenges in allocating emissions to different customers, and what would help you to overcome these challenges?
+Allocation challenges
+Please explain what would help you overcome these challenges
+Doing so would require we disclose business sensitive/proprietary information
+SC1.4
+(SC1.4) Do you plan to develop your capabilities to allocate emissions to your customers in the future?
+SC2.1
+(SC2.1) Please propose any mutually beneficial climate-related projects you could collaborate on with specific CDP Supply Chain members.
+SC2.2
+(SC2.2) Have requests or initiatives by CDP Supply Chain members prompted your organization to take organizational-level emissions reduction initiatives?
+SC4.1
+(SC4.1) Are you providing product level data for your organization’s goods or services?
+Submit your response
+In which language are you submitting your response?
+English
+Please confirm how your response should be handled by CDP
+I understand that my response will be shared with all requesting stakeholders
+Response permission
+Please select your submission options
+Yes
+Public
+Please confirm below
+I have read and accept the applicable Terms
+CDP
+Page
+ of 97
+97",479,3383,True,True
+Additional Metrics,2022,Climate,additional metrics,81.0,C9.1,2.0,Provide any additional climate-related metrics relevant to your business.,"C10. Verification
+C10.1",3,23,True,False
+Additional Metrics,2023,Climate,additional metrics,1.0,C0.1,2.0,Give a general description and introduction to your organization.,"Apple Inc. and its wholly-owned subsidiaries (hereinafter, collectively, Apple or the Company) designs, manufactures and markets smartphones, personal computers, tablets,
+wearables and accessories, and sells a variety of related services. The Company’s products include iPhone®, iPad®, Mac®, Apple Watch®, AirPods®, AirPods Max™, Apple
+TV®, Beats® products, HomePod® and accessories. The Company operates various platforms, including the App Store®, that allow customers to discover and download
+applications and digital content, such as books, music, videos, games and podcasts. Apple also offers digital content through subscription-based services, including Apple
+Arcade®, Apple Music®, Apple News+®, Apple TV+® and Apple Fitness+SM, and a variety of other services, including AppleCare®, iCloud®, Apple Card®, and Apple Pay®.
+The Company’s customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. The Company sells its products and
+resells third-party products in most of its major markets directly to consumers, small and mid-sized businesses, and education, enterprise and government customers through
+its retail and online stores and its direct sales force. The Company also employs a variety of indirect distribution channels, such as third-party cellular network carriers,
+wholesalers, retailers and resellers. The Company’s fiscal year is the 52 or 53-week period that ends on the last Saturday of September, with fiscal year 2022 beginning
+September 26, 2021 and ending on September 24, 2022. Please note the reporting year end date in C0.2 has been modified solely to meet CDP's Online Reporting System
+(ORS) system constraints.
+Apple has provided responses in this Questionnaire upon the request of the CDP signatory investors, RE100, and select customers. All such responses are provided solely
+on a non-reliance basis. Apple’s responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current
+expectations of future events based on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking
+statements are not guarantees of future performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements.
+Factors that might cause such differences include, but are not limited to, those discussed in the “Risk Factors” section of the Company’s most recently filed periodic reports on
+Form 10-K and Form 10-Q and subsequent filings with the U.S. Securities and Exchange Commission. Apple assumes no obligation to revise or update any information
+included in this Questionnaire.
+C0.2",391,2750,True,False
+Additional Metrics,2023,Climate,additional metrics,1.0,C0.3,2.0,Select the countries/areas in which you operate.,"Australia
+Austria
+Belgium
+Brazil
+Canada
+Chile
+China
+China, Macao Special Administrative Region
+Colombia
+Czechia
+Denmark
+Egypt
+Finland
+France
+Germany
+Greece
+Hong Kong SAR, China
+Hungary
+India
+Indonesia
+Ireland
+Israel
+Italy
+Japan
+Lithuania
+Malaysia
+Mexico
+Netherlands
+New Zealand
+Norway
+Philippines
+Poland
+Portugal
+Republic of Korea
+Romania
+Russian Federation
+Saudi Arabia
+Singapore
+South Africa
+Spain
+Sweden
+Switzerland
+Taiwan, China
+Thailand
+Turkey
+Ukraine
+United Arab Emirates
+United Kingdom of Great Britain and Northern Ireland
+United States of America
+Viet Nam
+C0.4",78,569,True,False
+Additional Metrics,2023,Climate,additional metrics,2.0,C0.4,2.0,Select the currency used for all financial information disclosed throughout your response.,"USD
+C0.5",2,8,True,False
+Additional Metrics,2023,Climate,additional metrics,2.0,C0.5,2.0,Select the option that describes the reporting boundary for which climate-related impacts on your business are being reported. Note that this option should,"align with your chosen approach for consolidating your GHG inventory.
+Operational control
+C0.8",13,94,True,False
+Additional Metrics,2023,Climate,additional metrics,2.0,C0.8,2.0,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?","Indicate whether you are able to provide a unique identifier for your organization
+Provide your unique identifier
+Yes, a Ticker symbol
+AAPL
+CDP
+Page of 133
+2
+
+
+================================================================================
+PAGE 3
+================================================================================
+
+C1. Governance
+C1.1",34,349,True,False
+Additional Metrics,2023,Climate,additional metrics,130.0,C15.1,2.0,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?,"Board-level oversight
+and/or executive
+management-level
+responsibility for
+biodiversity-related
+issues
+Description of oversight and objectives relating to biodiversity
+Scope of
+board-
+level
+oversight
+Row
+1
+Yes, executive
+management-level
+responsibility
+Apple’s Vice President of Environment, Social, and Policy Initiatives is responsible for the development, review, and execution of plans designed to minimize Apple’s
+impact on the environment. A number of Apple’s environmental programs have an impact on biodiversity, including Apple’s packaging specification, which requires
+that all fiber packaging be sourced from responsible sources, Apple’s closed loop initiatives, which reduce its reliance on mining and the associated environmental
+impacts, water restoration initiatives, as well as carbon removal projects, many of which have conservation benefits.
+Apple's Board of Directors reviews and discusses updates on environmental matters with Apple’s Vice President of Environment, Policy and Social Initiatives, who is
+responsible for the development, review, and execution of plans designed to minimize Apple’s impact on the environment. These reports include updates on Apple’s
+progress towards environmental and climate goals and the environmental impact of our products and operations. In 2022, the Board formalized the Nominating and
+Corporate Governance Committee’s oversight of Apple’s strategies, policies, and practices relating to environmental and social matters.
+<Not
+Applicabl
+e>
+C15.2
+CDP
+Page
+ of 133
+130
+
+
+================================================================================
+PAGE 131
+================================================================================",209,1698,True,True
+Additional Metrics,2023,Climate,additional metrics,130.0,C15.2,2.0,Has your organization made a public commitment and/or endorsed any initiatives related to biodiversity?,"Indicate whether your organization made a public commitment or endorsed any initiatives related to
+biodiversity
+Biodiversity-related public commitments
+Initiatives
+endorsed
+Row
+1
+Yes, we have made public commitments and publicly endorsed initiatives related to biodiversity
+Commitment to respect legally designated protected areas
+Commitment to no conversion of High Conservation Value
+areas
+SDG
+C15.3",53,401,True,True
+Additional Metrics,2023,Climate,additional metrics,131.0,C15.3,2.0,Does your organization assess the impacts and dependencies of its value chain on biodiversity?,"Impacts on biodiversity
+Indicate whether your organization undertakes this type of assessment
+No and we don’t plan to within the next two years
+Value chain stage(s) covered
+<Not Applicable>
+Portfolio activity
+<Not Applicable>
+Tools and methods to assess impacts and/or dependencies on biodiversity
+<Not Applicable>
+Please explain how the tools and methods are implemented and provide an indication of the associated outcome(s)
+<Not Applicable>
+Dependencies on biodiversity
+Indicate whether your organization undertakes this type of assessment
+No and we don’t plan to within the next two years
+Value chain stage(s) covered
+<Not Applicable>
+Portfolio activity
+<Not Applicable>
+Tools and methods to assess impacts and/or dependencies on biodiversity
+<Not Applicable>
+Please explain how the tools and methods are implemented and provide an indication of the associated outcome(s)
+<Not Applicable>
+C15.4",129,898,True,False
+Additional Metrics,2023,Climate,additional metrics,131.0,C15.4,2.0,Does your organization have activities located in or near to biodiversity- sensitive areas in the reporting year?,"Not assessed
+C15.5",3,18,True,False
+Additional Metrics,2023,Climate,additional metrics,131.0,C15.5,2.0,What actions has your organization taken in the reporting year to progress your biodiversity-related commitments?,"Have you taken any actions in the reporting period to progress your biodiversity-related commitments?
+Type of action taken to progress biodiversity- related commitments
+Row 1
+Yes, we are taking actions to progress our biodiversity-related commitments
+Land/water protection
+Land/water management
+Education & awareness
+Livelihood, economic & other incentives
+C15.6",48,362,True,True
+Additional Metrics,2023,Climate,additional metrics,131.0,C15.6,2.0,Does your organization use biodiversity indicators to monitor performance across its activities?,"Does your organization use indicators to monitor biodiversity performance?
+Indicators used to monitor biodiversity performance
+Row 1
+No
+Please select
+C15.7
+CDP
+Page
+ of 133
+131
+
+
+================================================================================
+PAGE 132
+================================================================================",30,349,True,True
+Additional Metrics,2023,Climate,additional metrics,131.0,C15.7,2.0,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP,"response? If so, please attach the publication(s).
+Report type
+Content elements
+Attach the document and indicate where in the document the relevant biodiversity information is
+located
+In voluntary sustainability report or other
+voluntary communications
+Content of biodiversity-related policies or commitments
+Other, please specify (Description of the biodiversity
+benefits of carbon removal solutions.)
+2023 EPR (FY22) page 27-28 (description of the biodiversity benefits of carbon removal), page 78
+(biodiversity benefits of carbon offset projects), and page 109 (EHS policy)
+Apple_Environmental_Progress_Report_2023.pdf
+C16. Signoff
+C-FI
+(C-FI) Use this field to provide any additional information or context that you feel is relevant to your organization's response. Please note that this field is optional
+and is not scored.
+C16.1",114,834,True,False
+Additional Metrics,2023,Climate,additional metrics,132.0,C16.1,2.0,Provide details for the person that has signed off (approved) your CDP climate change response.,"Job title
+Corresponding job category
+Row 1
+Vice President, Environment, Policy and Social Initiatives
+Chief Sustainability Officer (CSO)
+SC. Supply chain module
+SC0.0
+(SC0.0) If you would like to do so, please provide a separate introduction to this module.
+We have a number of programs to reduce product-related emissions. We recently announced our goal to become carbon neutral across our entire business, manufacturing
+supply chain, and product life cycle by fiscal year 2030. Apple is already carbon neutral today for its global corporate operations, and this new commitment means that by
+fiscal year 2030, every Apple device sold will have net zero climate impact. This goal builds on Apple’s prior success powering all of our facilities worldwide with 100 percent
+renewable energy, which is another example of our substantive, visible commitment to mitigating climate change. As part of its carbon neutrality goal, Apple also plans to
+transition its entire supply chain to 100 percent renewable energy, which will significantly reduce our Scope 3 emissions from manufacturing products. The Supplier Clean
+Energy Program now has over 20 gigawatts of clean energy commitments, of which nearly two-thirds is already operational. In fiscal year 2022, the 13.7 gigawatts of
+renewable energy already online in Apple’s supply chain generated 23.7 million megawatt-hours of clean energy, avoiding 17.4 million metric tons of carbon emissions — a
+23 percent increase over fiscal year 2021.
+Our Product Environmental Reports include product-level carbon emissions data for each major product release. These are available at:
+https://www.apple.com/environment/#reports-product
+SC0.1
+(SC0.1) What is your company’s annual revenue for the stated reporting period?
+Annual Revenue
+Row 1
+SC1.1
+(SC1.1) Allocate your emissions to your customers listed below according to the goods or services you have sold them in this reporting period.
+SC1.2
+(SC1.2) Where published information has been used in completing SC1.1, please provide a reference(s).
+CDP
+Page
+ of 133
+132
+
+
+================================================================================
+PAGE 133
+================================================================================
+
+SC1.3
+(SC1.3) What are the challenges in allocating emissions to different customers, and what would help you to overcome these challenges?
+Allocation challenges
+Please explain what would help you overcome these challenges
+Doing so would require we disclose business sensitive/proprietary information
+SC1.4
+(SC1.4) Do you plan to develop your capabilities to allocate emissions to your customers in the future?
+SC2.1
+(SC2.1) Please propose any mutually beneficial climate-related projects you could collaborate on with specific CDP Supply Chain members.
+SC2.2
+(SC2.2) Have requests or initiatives by CDP Supply Chain members prompted your organization to take organizational-level emissions reduction initiatives?
+Please select
+SC4.1
+(SC4.1) Are you providing product level data for your organization’s goods or services?
+Submit your response
+In which language are you submitting your response?
+English
+Please confirm how your response should be handled by CDP
+I understand that my response will be shared with all requesting stakeholders
+Response permission
+Please select your submission options
+Yes
+Public
+Please confirm below
+I have read and accept the applicable Terms
+CDP
+Page
+ of 133
+133",485,3423,True,True
+Additional Metrics,2023,Climate,additional metrics,116.0,C9.1,2.0,Provide any additional climate-related metrics relevant to your business.,"C10. Verification
+C10.1
+CDP
+Page
+ of 133
+116
+
+
+================================================================================
+PAGE 117
+================================================================================",12,217,True,False
+Additional Metrics,2024,Corporate,additional metrics,7.0,1.1,2.0,In which language are you submitting your response?,"Select from:
+☑ English",4,22,False,True
+Additional Metrics,2024,Corporate,additional metrics,7.0,1.2,2.0,Select the currency used for all financial information disclosed throughout your response.,"Select from:
+☑ USD",4,18,False,True
+Additional Metrics,2024,Corporate,additional metrics,10.0,1.24,2.0,Has your organization mapped its value chain?,,0,0,False,False
+Additional Metrics,2024,Corporate,additional metrics,10.0,1.24.1,3.0,Value chain mapped,"Select from:
+☑ Yes, we have mapped or are currently in the process of mapping our value chain",18,93,False,True
+Additional Metrics,2024,Corporate,additional metrics,10.0,1.24.2,3.0,Value chain stages covered in mapping,"Select all that apply
+☑ Upstream value chain
+☑ Downstream value chain",12,69,False,False
+Additional Metrics,2024,Corporate,additional metrics,10.0,1.24.7,3.0,Description of mapping process and coverage,"================================================================================
+PAGE 11
+================================================================================
+
+10
+Apple’s global supply chain spans more than 50 countries and regions, with thousands of companies around the world contributing to the process of building our
+products and services. Our supply chain includes everything that goes into designing, manufacturing, delivering, supporting, and recycling Apple products, as well as
+the suppliers that support our Apple Store locations, our content and support services — including Apple One and AppleCare — and all of the other services and
+logistics that are part of our supply chain ecosystem. As we work to protect the planet and uphold the human rights of people throughout our supply chain, Apple is
+committed to setting the highest standards when it comes to responsibly sourcing the materials used in our products. For more information on our supply chain
+efforts, visit apple.com/supply-chain to view our Supplier List, Smelter and Refiner List, and our Progress Report.
+[Fixed row]
+
+
+================================================================================
+PAGE 12
+================================================================================
+
+11
+
+C2. Identification, assessment, and management of dependencies, impacts, risks, and opportunities",167,1382,True,True
+Additional Metrics,2024,Corporate,additional metrics,7.0,1.3,2.0,Provide an overview and introduction to your organization.,,0,0,False,False
+Additional Metrics,2024,Corporate,additional metrics,7.0,1.3.2,3.0,Organization type,"Select from:
+☑ Publicly traded organization",6,43,False,True
+Additional Metrics,2024,Corporate,additional metrics,7.0,1.3.3,3.0,Description of organization,"Apple designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services. Our
+products include iPhone, Mac, iPad, AirPods, Apple Watch, and Apple Vision Pro. Our services include the App Store, Apple Music, Apple Pay, iCloud, and Apple TV.
+Our customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. We sell our products and resell third-
+party products in most of our major markets directly to customers through our retail and online stores and our direct sales force. We also employ a variety of indirect
+distribution channels, such as third-party cellular network carriers, wholesalers, retailers and resellers. The Company’s fiscal year is the 52 or 53-week period that
+ends on the last Saturday of September, with fiscal year 2023 beginning September 25, 2022 and ending on September 30, 2023. Apple has provided responses in
+this Questionnaire upon the request of the CDP signatory investors, RE100, and select customers. All such responses are provided solely on a non-reliance basis.
+Apple’s responses may also contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide current expectations of
+future events based on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-looking statements are
+not guarantees of future performance and the Company’s actual results may differ significantly from the results discussed in the forward-looking statements. Factors
+that might cause such differences include, but are not limited to, those discussed in the “Risk Factors” section of the Company’s most recently filed periodic reports on
+Form 10-K and Form 10-Q and subsequent filings with the U.S. Securities and Exchange Commission. Apple assumes no obligation to revise or update any
+information included in this Questionnaire, which speaks only as of the date it is submitted.
+[Fixed row]
+
+
+================================================================================
+PAGE 8
+================================================================================
+
+7",308,2216,True,True
+Additional Metrics,2024,Corporate,additional metrics,8.0,1.4.1,3.0,What is your organization’s annual revenue for the reporting period?,383285000000,1,12,True,False
+Additional Metrics,2024,Corporate,additional metrics,8.0,1.5,2.0,Provide details on your reporting boundary.,,0,0,False,False
+Additional Metrics,2024,Corporate,additional metrics,8.0,1.5.1,3.0,Is your reporting boundary for your CDP disclosure the same as that used in your financial statements?,"Select from:
+☑ No",4,17,False,True
+Additional Metrics,2024,Corporate,additional metrics,8.0,1.5.2,3.0,How does your reporting boundary differ to that used in your financial statement?,"Our consolidated financial statements include the accounts of Apple Inc. and its wholly owned subsidiaries. We use an operational control approach for our reporting
+boundary.
+[Fixed row]",27,186,False,True
+Additional Metrics,2024,Corporate,additional metrics,8.0,1.6,2.0,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?","================================================================================
+PAGE 9
+================================================================================
+
+8
+
+Does your organization use this unique identifier?
+Provide your unique identifier
+Ticker symbol
+Select from:
+☑ Yes
+AAPL
+[Add row]",25,302,True,True
+Additional Metrics,2024,Corporate,additional metrics,9.0,1.7,2.0,Select the countries/areas in which you operate.,"Select all that apply
+☑ Chile
+☑ Japan
+☑ China
+☑ Spain
+☑ Egypt
+☑ Brazil
+☑ India
+☑ Canada
+☑ Italy
+☑ France
+☑ Greece
+☑ Sweden
+☑ Israel
+☑ Turkey
+☑ Mexico
+☑ Austria
+☑ Norway
+☑ Belgium
+☑ Poland
+☑ Czechia
+☑ Denmark
+☑ Nigeria
+☑ Finland
+☑ Romania
+☑ Germany
+☑ Ukraine
+☑ Hungary
+☑ Colombia
+☑ Ireland
+☑ Malaysia
+☑ Portugal
+☑ Lithuania
+☑ Thailand
+☑ Singapore
+☑ Viet Nam
+☑ Netherlands
+
+
+================================================================================
+PAGE 10
+================================================================================
+
+9
+☑ Australia
+☑ New Zealand
+☑ Indonesia
+☑ Philippines
+☑ Switzerland
+☑ Russian Federation
+☑ Saudi Arabia
+☑ Hong Kong SAR, China
+☑ South Africa
+☑ United Arab Emirates
+☑ Taiwan, China
+☑ United States of America
+☑ Republic of Korea
+☑ United Kingdom of Great Britain and Northern Ireland",132,826,True,False
+Additional Metrics,2024,Corporate,additional metrics,471.0,13.1,2.0,"Indicate if any environmental information included in your CDP response (not already reported in 7.9.1/2/3,","8.9.1/2/3/4, and 9.3.2) is verified and/or assured by a third party?
+
+Other environmental information included in your CDP response is verified and/or
+assured by a third party
+
+Select from:
+☑ Yes
+[Fixed row]",33,207,True,True
+Additional Metrics,2024,Corporate,additional metrics,472.0,13.3,2.0,Provide the following information for the person that has signed off (approved) your CDP response.,,0,0,False,False
+Additional Metrics,2024,Corporate,additional metrics,472.0,13.3.1,3.0,Job title,"Vice President, Environment, Policy and Social Initiatives",7,58,False,False
+Additional Metrics,2024,Corporate,additional metrics,472.0,13.3.2,3.0,Corresponding job category,"Select from:
+☑ Chief Sustainability Officer (CSO)
+[Fixed row]
+
+
+================================================================================
+PAGE 473
+================================================================================
+
+472",14,239,True,True
+Additional Metrics,2025,Corporate,additional metrics,6.0,1.1,2.0,In which language are you submitting your response?,"Select from:
+☑English",3,21,False,True
+Additional Metrics,2025,Corporate,additional metrics,6.0,1.2,2.0,Select the currency used for all financial information disclosed throughout your response.,"Select from:
+☑USD",3,17,False,True
+Additional Metrics,2025,Corporate,additional metrics,9.0,1.24,2.0,Has your organization mapped its value chain?,,0,0,False,False
+Additional Metrics,2025,Corporate,additional metrics,9.0,1.24.1,3.0,Value chain mapped,"Select from:
+☑Yes, we have mapped or are currently in the process of mapping our value chain",17,92,False,True
+Additional Metrics,2025,Corporate,additional metrics,9.0,1.24.2,3.0,Value chain stages covered in mapping,"Select all that apply
+☑Upstream value chain
+☑Downstream value chain",10,67,False,False
+Additional Metrics,2025,Corporate,additional metrics,9.0,1.24.7,3.0,Description of mapping process and coverage,"================================================================================
+PAGE 10
+================================================================================
+
+9
+Our worldwide corporate operations have been carbon neutral since 2020, and we’ve committed to being carbon neutral across our supply chain and the lifecycle of
+each of our products by 2030. Our journey to 2030 starts with our goal to first reduce our scope 1, 2, and 3 emissions by 75 percent compared with 2015, and then
+invest in high-quality carbon removal solutions for the remaining emissions. We’re already well on our way, having reduced emissions by more than 60 percent since
+2015, even as our business has grown. We work with our suppliers to take steps to reduce their environmental impact while also becoming better stewards of the
+resources we share. Our suppliers are required to address the management of regulated substances, stormwater, wastewater, air emissions, and waste, as well as
+pollution prevention, resource use, and environmental permits. We support our suppliers in meeting these requirements through dedicated programs, tools, and
+resources. We’re addressing supplier emissions through targeted programs that have evolved with our goals and strategy, such as our Supplier Clean Energy
+Program and Supplier Energy Efficiency Program, which focus on decarbonizing electricity usage at our supplier sites and making them as energy-efficient as
+possible. For more information on our supply chain efforts, visit apple.com/supply-chain.
+[Fixed row]
+
+
+================================================================================
+PAGE 11
+================================================================================
+
+10
+C2. Identification, assessment, and management of dependencies, impacts, risks, and opportunities",230,1819,True,True
+Additional Metrics,2025,Corporate,additional metrics,6.0,1.3,2.0,Provide an overview and introduction to your organization.,,0,0,False,False
+Additional Metrics,2025,Corporate,additional metrics,6.0,1.3.2,3.0,Organization type,"Select from:
+☑Publicly traded organization",5,42,False,True
+Additional Metrics,2025,Corporate,additional metrics,6.0,1.3.3,3.0,Description of organization,"Apple designs, manufactures and markets smartphones, personal computers, tablets, wearables and accessories, and sells a variety of related services. Our
+products include iPhone®, Mac®, iPad®, AirPods®, Apple Watch®, and Apple Vision Pro®. Our services include the App Store®, Apple Music®, Apple Pay®,
+iCloud®, and Apple TV®. Our customers are primarily in the consumer, small and mid-sized business, education, enterprise and government markets. We sell our
+products and resell third-party products in most of our major markets directly to customers through our retail and online stores and our direct sales force. We also
+employ a variety of indirect distribution channels, such as third-party cellular network carriers, wholesalers, retailers and resellers. Our fiscal year is the 52 or 53-week
+period that ends on the last Saturday of September, with fiscal year 2024 beginning October 1, 2023 and ending on September 28, 2024. All responses are provided
+solely on a non-reliance basis. Apple’s responses may contain forward-looking statements that involve risks and uncertainties. Forward-looking statements provide
+current expectations of future events based on certain assumptions and include any statement that does not directly relate to any historical or current fact. Forward-
+looking statements are not guarantees of future performance and the Company’s actual results may differ significantly from the results discussed in the forward-
+looking statements. Factors that might cause such differences include, but are not limited to, those discussed in the “Risk Factors” section of the Company’s most
+recently filed periodic reports on Form 10-K and Form 10-Q and subsequent filings with the U.S. Securities and Exchange Commission. Apple assumes no obligation
+to revise or update any information included in this Questionnaire, which speaks only as of the date it is submitted.
+[Fixed row]
+
+
+================================================================================
+PAGE 7
+================================================================================
+
+6",287,2076,True,True
+Additional Metrics,2025,Corporate,additional metrics,7.0,1.4.1,3.0,What is your organization’s annual revenue for the reporting period?,391035000000,1,12,True,False
+Additional Metrics,2025,Corporate,additional metrics,7.0,1.5,2.0,Provide details on your reporting boundary.,,0,0,False,False
+Additional Metrics,2025,Corporate,additional metrics,7.0,1.5.1,3.0,Is your reporting boundary for your CDP disclosure the same as that used in your financial statements?,"Select from:
+☑No",3,16,False,True
+Additional Metrics,2025,Corporate,additional metrics,7.0,1.5.2,3.0,How does your reporting boundary differ to that used in your financial statement?,"Our consolidated financial statements include the accounts of Apple Inc. and its wholly owned subsidiaries. We use an operational control approach for our reporting
+boundary.
+[Fixed row]",27,186,False,True
+Additional Metrics,2025,Corporate,additional metrics,7.0,1.6,2.0,"Does your organization have an ISIN code or another unique identifier (e.g., Ticker, CUSIP, etc.)?","================================================================================
+PAGE 8
+================================================================================
+
+7
+Does your organization use this unique identifier?
+Provide your unique identifier
+Ticker symbol
+Select from:
+☑Yes
+AAPL
+[Add row]",24,300,True,True
+Additional Metrics,2025,Corporate,additional metrics,8.0,1.7,2.0,Select the countries/areas in which you operate.,"Select all that apply
+☑Chile
+☑Japan
+☑China
+☑Spain
+☑Egypt
+☑Brazil
+☑India
+☑Canada
+☑Italy
+☑France
+☑Greece
+☑Sweden
+☑Israel
+☑Turkey
+☑Mexico
+☑Austria
+☑Norway
+☑Belgium
+☑Poland
+☑Czechia
+☑Denmark
+☑Nigeria
+☑Finland
+☑Romania
+☑Germany
+☑Ukraine
+☑Hungary
+☑Colombia
+☑Ireland
+☑Malaysia
+☑Portugal
+☑Lithuania
+☑Thailand
+☑Singapore
+☑Viet Nam
+☑Netherlands
+
+
+================================================================================
+PAGE 9
+================================================================================
+
+8
+☑Australia
+☑New Zealand
+☑Indonesia
+☑Philippines
+☑Switzerland
+☑Hong Kong SAR, China
+☑Saudi Arabia
+☑United Arab Emirates
+☑South Africa
+☑United States of America
+☑Taiwan, China
+☑United Kingdom of Great Britain and Northern Ireland
+☑Republic of Korea",80,755,True,False
+Additional Metrics,2025,Corporate,additional metrics,450.0,13.1,2.0,"Indicate if any environmental information included in your CDP response (not already reported in 7.9.1/2/3,","8.9.1/2/3/4, and 9.3.2) is verified and/or assured by a third party?
+
+Other environmental information included in your CDP response is verified and/or
+assured by a third party
+
+Select from:
+☑ Yes
+[Fixed row]",33,207,True,True
+Additional Metrics,2025,Corporate,additional metrics,451.0,13.3,2.0,Provide the following information for the person that has signed off (approved) your CDP response.,,0,0,False,False
+Additional Metrics,2025,Corporate,additional metrics,451.0,13.3.1,3.0,Job title,"Vice President, Environment, Policy and Social Initiatives",7,58,False,False
+Additional Metrics,2025,Corporate,additional metrics,451.0,13.3.2,3.0,Corresponding job category,"Select from:
+☑ Chief Sustainability Officer (CSO)
+[Fixed row]",9,61,False,True

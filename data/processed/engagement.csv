@@ -1,0 +1,2371 @@
+Theme,Year,Questionnaire,Section,Page,Question_ID,Level,Question,Response,Word_Count,Character_Count,Has_Numeric,Has_Table
+Engagement,2019,Climate,engagement,41.0,C12.1,2.0,Do you engage with your value chain on climate-related issues?,"Yes, our suppliers
+Yes, our customers
+C12.1a",7,44,True,False
+Engagement,2019,Climate,engagement,41.0,C12.1a,2.0,Provide details of your climate-related supplier engagement strategy.,"Type of engagement
+Innovation & collaboration (changing markets)
+Details of engagement
+Run a campaign to encourage innovation to reduce climate impacts on products and services
+% of suppliers by number
+24
+% total procurement spend (direct and indirect)
+% Scope 3 emissions as reported in C6.5
+26
+Rationale for the coverage of your engagement
+Based on our corporate carbon footprint, we know that the manufacturing of our products—from mining to final assembly—represents the most significant source of our
+carbon emissions—74 percent in fiscal year 2018. That is why we’ve engaged deeply with our suppliers to reduce our footprint from manufacturing, with a focus on energy
+use and material selection. Through these programs we’ve engaged at least 24% of all of Apple's direct suppliers. We selected all direct suppliers as the denominator for
+our disclosure to reflect the extensive coverage of our carbon reduction engagement programs. To drive energy efficiency in our supply chain, in 2015, we started
+conducting surveys of all of our suppliers to collect annual energy consumption data. In 2016, our Supplier Energy Efficiency Program launched a supplier energy training
+program to increase the suppliers’ awareness of energy conservation and to stimulate energy efficiency improvement activities. As part of this engagement, Apple conducts
+energy audits to identify energy saving opportunities and offers technical assistance to drive energy improvements. For the energy that is needed, we launched our Supplier
+Clean Energy Program to help suppliers transition to renewable energy through a combination of direct engagement and through online resources. The Supplier Clean
+Energy Program’s SupplierCare portal is available to all our suppliers, and provides up-to-date market and regulatory analysis for most key manufacturing countries; it also
+is designed specifically to assist suppliers in identifying and executing the most viable renewable energy solutions available. Suppliers who commit to addressing 100
+percent of their global manufacturing footprint for Apple become official Supplier Clean Energy Program participants, and are publicly championed as such. We also work
+with suppliers to innovate around the materials used in our products, which can reduce emissions even further up in our supply chain. For example, we’ve worked with
+suppliers across product lines to switch to aluminum smelted using hydroelectricity rather than fossil fuels. And we have identified 14 priority materials to transition to
+recycled and renewable sources, including tin, copper, and cobalt. By engaging with suppliers directly to switch to secondary materials, we reduce the carbon emissions
+associated with their manufacturing.
+Impact of engagement, including measures of success
+To measure the success of the Supplier Clean Energy Program, participants are asked to update their annual renewable energy information and progress to date, and this
+information is then verified through third party assurances; this allows us to track suppliers’ progress towards powering 100 percent of their Apple production with renewable
+energy. The Supplier Clean Energy Program is targeting a total of 4 GW of operational renewable energy by 2020, which equates to roughly 6.5 million metric tons of CO2e
+—this target represents 26% of scope 3 emissions for fiscal year 2018 reported in C6.5 By the end of fiscal year 2018, we had partnered with suppliers across the globe to
+secure over 3.7 gigawatts of clean energy commitments, including 29 suppliers that had committed to powering their Apple production with 100 percent renewable energy.
+Once completed, these commitments will avoid over 5.2 million metric tons of CO2e annually. We also engage a far broader pool of suppliers through our supplier energy
+efficiency program and our work to use only renewable and recyclable materials. Regarding energy efficiency, we measure success based on level of engagement in our
+program and reduction in energy use. By the end of 2018, 272 facility management staff across 54 supplier sites received energy trainings and developed energy reduction
+action plans with 666,101 tons of carbon reduction potentially identified for implementation. To measure the success of our work to use recycled materials, we measure the
+use of recycled materials in each of our products, as well as the impact on the product’s carbon footprint, and release this information in our Product Environmental
+Reports. For example, we launched the 2018 13-inch MacBook Air with Retina display and 2018 Mac mini with 100 percent recycled aluminum enclosures, cutting the
+carbon footprint of each product nearly in half. This allows us to measure our progress across our priority materials, and towards our long-term goal to one day use only
+recycled and renewable materials.
+Comment
+CDP
+Page
+ of 48
+41
+
+
+================================================================================
+PAGE 42
+================================================================================
+
+C12.1b",746,5038,True,False
+Engagement,2019,Climate,engagement,42.0,C12.1b,2.0,Give details of your climate-related engagement strategy with your customers.,"Type of engagement
+Collaboration & innovation
+Details of engagement
+Run a campaign to encourage innovation to reduce climate change impacts
+% of customers by number
+100
+% Scope 3 emissions as reported in C6.5
+19
+Please explain the rationale for selecting this group of customers and scope of engagement
+We engage with our customers to address emissions from use and end of life of our products. To address the impact from product use, we aim to reduce energy
+consumption associated with the use of products. We do so by designing more efficient power supplies to bring electricity from the wall to the device, more efficient
+hardware, and smarter power management software. We also encourage our customers to return purchased products that have reached the end of their life. The recovery
+and reuse of materials contained in Apple products offsets greenhouse gas emissions resulting from extraction of raw materials. We continue to expand and evolve our
+program to collect products for reuse or responsible recycling. This program, Apple Trade In, lets customers return their device at any Apple Store or online at
+https://www.apple.com/shop/trade-in/. Apple Trade In is a simple way to exchange an old device for credit so that it can be reused by a new owner. If it isn’t eligible for
+credit, we’ll recycle it free of charge. Either way, Apple Trade In helps reduce the amount of materials that need to be mined from the Earth. We also have product recycling
+programs in 99 percent of the countries in which we sell our products. These engagements target Scope 3 emissions attributable to customers as reported in C6.5,
+including emissions from product use and end of life processing, which represent 19% and <1% of scope 3 emissions respectively. We selected this group of customers—all
+those who use our energy efficient products and/or have recycling programs available to them—in order to best address the emissions from product use and end of life.
+Impact of engagement, including measures of success
+We use U.S. Environmental Protection Agency’s ENERGY STAR standards to measure our progress on product energy efficiency. Every single product not only meets but
+exceeds the U.S. Environmental Protection Agency’s strict guidelines for efficiency, when applicable. From improvements in energy efficiency, since 2008, we’ve reduced
+the average energy consumed by Apple products by 70%. Engagement success for end of life is initiatives is measured by tracking the quantity of products returned to us
+through our programs as well as the materials recovered. We created our own disassembly robot, Daisy, to take apart and sort components, so we can recover more
+materials at a higher quality than traditional recyclers. In the U.S. and the Netherlands, Daisy is now processing end-of-life iPhone models returned to us through Apple
+Trade In and AppleCare. Daisy has the potential to recover the following materials for every 100,000 iPhone devices*: Aluminum (1500 kg), Copper (1,000 kg), Gold (1.1
+kg), Silver (6.3 kg), Tin (29 kg), Rare Earth Elements (32 kg), Cobalt (790 kg), and Tungsten (83 kg). Overall, the program aims to encourage higher rates of recycling of
+Apple products as well as improved material recovery rates once those products are recycled. During a two week period around Earth Day 2018, we launched a promotion
+to incentivize customers to participate in Apple Trade In: for every device received through Apple Trade In, Apple made a donation to Conservation International. We then
+partnered with the nonprofit to use the funds to protect and restore a 27,000-acre mangrove forest in Colombia, which is expected to sequester 1 million metric tons of CO2
+over the project’s lifetime. We also donated to the SEE Foundation in China with funds raised from the Earth Day campaign. With this contribution, SEE Foundation
+supported 20 grassroots NGOs in China focused on enhancing waste management and pollution control. We also communicate to our customers about product energy
+efficiency and recycling options in the Product Environmental Reports that we publish for each product we launch. *These quantities are based on an estimated product mix
+for what Daisy is likely to disassemble in the upcoming year, including additional iPhone models. Recovery quantities do not reflect potential losses that may occur during
+the recycling process.
+C12.3",697,4370,True,False
+Engagement,2019,Climate,engagement,42.0,C12.3,2.0,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?,"Direct engagement with policy makers
+Trade associations
+Other
+C12.3a
+CDP
+Page
+ of 48
+42
+
+
+================================================================================
+PAGE 43
+================================================================================",18,259,True,False
+Engagement,2019,Climate,engagement,42.0,C12.3a,2.0,On what issues have you been engaging directly with policy makers?,"Focus of
+legislation
+Corporate
+position
+Details of engagement
+Proposed legislative solution
+Energy
+efficiency
+Support
+with minor
+exceptions
+We are engaged with the California Energy Commission to develop energy efficiency standards for computers and monitors. Our
+engagement centers on ensuring the energy efficiency standards that are being developed are strong, clear, and actionable. Apple
+has a long-standing commitment to the energy efficiency of our products. In 10 years, we’ve reduced average product energy use
+by 70%. Every Apple product not only meets but exceeds, ENERGY STAR standards, where applicable.
+Enhanced California energy efficiency standards for
+computers and monitors.
+Clean
+energy
+generation
+Support
+We joined China's Green Electricity Consumption Cooperative, a group of business and NGOs working with the Chinese
+government, in June 2017 to promote renewable energy procurement in China.
+Provided feedback on China's renewable energy
+certificate market design following the launch of the
+voluntary green certificate market.
+Clean
+energy
+generation
+Support
+Apple submitted formal comments to China’s National Development and Reform Commission in April 2018 on China’s draft RPS to
+communicate potential implications for corporate buyers.
+Encouraged long-term DPP arrangements between
+generators and voluntary buyers beyond the scope of
+RPS targets; Encouraged utilization of a tracking
+system to ensure transparency and avoid double
+counting.
+Clean
+energy
+generation
+Support
+Apple filed comments with the Japanese government, calling for the development of a renewable energy credit trading system
+better designed for market involvement and offering more detailed project data to accompany credits
+Development of a renewable energy credit trading
+system
+Clean
+energy
+generation
+Oppose
+In January of 2018, Apple urged the Federal Energy Regulatory Commission (FERC) to reject calls from the Department of Energy
+to subsidize coal and nuclear assets, which in effect would artificially render clean energy to be more expensive.
+Strengthen electricity markets
+Clean
+energy
+generation
+Oppose
+Apple urged the United States Environmental Protection Agency (EPA) not to not withdraw the Clean Power Plan, which would
+have reduced greenhouse gas emissions from the electricity sector.
+Retain existing Clean Power Plan
+C12.3b",331,2342,True,False
+Engagement,2019,Climate,engagement,43.0,C12.3b,2.0,Are you on the board of any trade associations or do you provide funding beyond membership?,"Yes
+C12.3c
+CDP
+Page
+ of 48
+43
+
+
+================================================================================
+PAGE 44
+================================================================================",11,201,True,False
+Engagement,2019,Climate,engagement,43.0,C12.3c,2.0,Enter the details of those trade associations that are likely to take a position on climate change legislation.,"Trade association
+Information Technology Industry Council
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+The Information Technology Industry Council (ITI) has a clear position supporting innovation leading to increased energy efficiency and the promotion of clean, renewable
+energy sources, as indicated on their website (https://www.itic.org/policy/energy): “ITI and our members seek to continuously improve the energy efficiency landscape in the
+U.S. and globally to leverage energy-efficient technologies. ITI works on behalf of our member companies to advocate for policies that advance both intelligent efficiency
+and product efficiency… On energy efficiency, ITI unites the tech sector and the NGO community to advance policies that drive sustainable economic growth through
+technology-enabled energy and product efficiency innovation. ITI works proactively with the Environmental Protection Agency as an active partner in and advisor to the
+ENERGY STAR program.”
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+Trade association
+Advanced Energy Economy (“AEE”)
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+AEE is an association of businesses working to make energy secure, clean, and affordable. Its mission is to transform public policy to enable rapid growth of “advanced
+energy” companies. Advanced energy encompasses a broad range of products and services that constitute the best available technologies to meet energy needs today and
+tomorrow—these include energy efficiency, demand response, natural gas electric generation, solar, wind, hydro, nuclear, electric vehicles, biofuels, and smart grid. AEE's
+vision is of a prosperous world that runs on secure, clean, affordable energy. Apple is a Leadership Council Member and Lisa Jackson is on the leadership council.
+Additional information is available on AEE’s website: https://www.aee.net/about/aee
+How have you influenced, or are you attempting to influence their position?
+We are supporting the activities of AEE, whose positions are in alignment with ours.
+Trade association
+Center for Climate and Energy Solutions (C2ES)
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+As indicated on their website (https://www.c2es.org/), their mission is to is to advance strong policy and action to reduce greenhouse gas emissions, promote clean energy,
+and strengthen resilience to climate impacts. Apple is on their Business Environment Leadership Council.
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+Trade association
+C2ES
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+As indicated on their website (https://www.c2es.org/) , their mission is to is to advance strong policy and action to reduce greenhouse gas emissions, promote clean energy,
+and strengthen resilience to climate impacts
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+C12.3e",496,3481,True,False
+Engagement,2019,Climate,engagement,44.0,C12.3e,2.0,Provide details of the other engagement activities that you undertake.,"We engage with industry, sustainability, and cross-sector organizations to share knowledge while learning from subject-matter experts in strategic areas. We prioritize
+associations that share our values, passion, and deeply held belief that companies can make a difference.
+Great relationships are built over time. So we have renewed our commitments to Ceres, Corporate Eco Forum, the World Business Council for Sustainable Development
+(WBCSD), the GreenBiz Executive Network, and the Paulson Institute, among others. More recently, we joined several new organizations, including the Business
+Environmental Leadership Council of the Center for Climate and Energy Solutions (C2ES), and the Japan Climate Leaders Partnership. We also joined the Green Electricity
+Consumption Cooperative as a Board Member Company to support the use of voluntary renewable energy certificates in China. We believe that sharing our vision and our
+commitment can make a difference well beyond Apple’s business. To increase our impact, our team presented at several notable conferences, meetings, and events
+throughout fiscal year 2018. At these events we demonstrated how business has the power to influence renewable energy markets.
+C12.3f
+CDP
+Page
+ of 48
+44
+
+
+================================================================================
+PAGE 45
+================================================================================",184,1409,True,False
+Engagement,2019,Climate,engagement,44.0,C12.3f,2.0,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate,"change strategy?
+Apple’s Vice President of Environment, Policy and Social Initiatives, Lisa Jackson, oversees Apple’s worldwide governmental affairs team to ensure alignment of policy-
+influencing activities with our climate change strategy. Ms. Jackson reviews all significant legislative, public policy, and communications initiatives related to climate and
+environment, as well as all substantive participation requests for environmental advocacy. Apple believes that its clear and forceful position on climate action—through direct
+communications to employees and the broader public from both Ms. Jackson and Apple’s CEO Tim Cook—leaves no ambiguity among its policy teams about Apple’s stance
+on climate change. Apple works with various groups including those listed in C12.3c, to drive U.S. state, federal, and foreign-government policies that support climate action,
+such as increased access to renewable energy. When deciding whether to join or maintain membership in a trade association, that trade association’s position and activity on
+climate change is a factor Apple considers. If direct or indirect engagement activities become inconsistent with our overall climate change strategy, we may disengage. For
+example, in 2009, Apple resigned its membership at the U.S. Chamber of Commerce directly as a result of the Chamber's public statements opposing the regulation of GHG
+emissions and its opposition to climate change legislation.
+C12.4",206,1451,True,False
+Engagement,2019,Climate,engagement,45.0,C12.4,2.0,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places,"other than in your CDP response? If so, please attach the publication(s).
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Y
+Definitive Proxy Statement 2019.pdf
+Page/Section reference
+Page 5 (14 in the pdf)
+Content elements
+Strategy
+Emission targets
+Other metrics
+Comment
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Y
+Apple Form 10-k 2018.pdf
+Page/Section reference
+Page 15
+Content elements
+Risks & opportunities
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Y
+Apple_GreenBond_Report_2018_021219_FINAL.pdf
+Page/Section reference
+Pages 4, 6, & 7
+Content elements
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Y
+Apple_Environmental_Responsibility_Report_2019.pdf
+CDP
+Page
+ of 48
+45
+
+
+================================================================================
+PAGE 46
+================================================================================
+
+Page/Section reference
+Pages 7-21
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Y
+Apple_SR_2019_Progress_Report-2.pdf
+Page/Section reference
+Page 41
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Y
+13-inch_MacBookAir_w_Retina_PER_oct2018-5.pdf
+Page/Section reference
+Page 1
+Content elements
+Strategy
+Emissions figures
+Other metrics
+Comment
+C14. Signoff
+C-FI
+(C-FI) Use this field to provide any additional information or context that you feel is relevant to your organization's response. Please note that this field is optional
+and is not scored.
+C14.1",211,1802,True,False
+Engagement,2020,Climate,engagement,41.0,C12.1,2.0,Do you engage with your value chain on climate-related issues?,"Yes, our suppliers
+Yes, our customers
+C12.1a
+CDP
+Page
+ of 49
+41
+
+
+================================================================================
+PAGE 42
+================================================================================",16,235,True,False
+Engagement,2020,Climate,engagement,41.0,C12.1a,2.0,Provide details of your climate-related supplier engagement strategy.,"Type of engagement
+Innovation & collaboration (changing markets)
+Details of engagement
+Run a campaign to encourage innovation to reduce climate impacts on products and services
+% of suppliers by number
+100
+% total procurement spend (direct and indirect)
+% of supplier-related Scope 3 emissions as reported in C6.5
+32
+Rationale for the coverage of your engagement
+Based on our comprehensive carbon footprint, we know that the manufacturing of our products—from mining to final assembly—represents the most significant source of
+our carbon emissions—about 76 percent in fiscal year 2019. That is why we’ve engaged deeply with our suppliers to reduce our footprint from manufacturing, with a focus
+on energy use and material selection. Through these programs, we’ve engaged 100% of all of Apple-managed direct suppliers. This pool of suppliers extends beyond our
+top 200 suppliers by spend, to all direct suppliers involved in the manufacturing of Apple products. The Apple Supplier Code of Conduct requires all Apple suppliers to
+“regularly quantify, set targets, monitor progress, and reduce its emissions of greenhouse gasses through conservation, use of clean energy, or other measures.” Apple
+suppliers sign and are required to uphold the provisions set forth in the Apple Supplier Code of Conduct and associated Supplier Responsibility Standards. In 2016, our
+Supplier Energy Efficiency Program launched a supplier energy training program to increase the suppliers’ awareness of energy conservation and to stimulate energy
+efficiency improvement activities. As part of this engagement, Apple conducts energy audits to identify energy saving opportunities and offers technical assistance. In 2019,
+we developed a supplier GHG emission inventory reporting tool and distributed it to 100% of Apple-managed supplier facilities. The GHG tool helps suppliers calculate their
+Scope 1 and Scope 2 GHG emissions. For the energy that is needed, we launched our Supplier Clean Energy Program in 2015 to help suppliers transition to renewable
+energy through a combination of direct engagement and online resources. The program’s Clean Energy portal of resources is available to all our suppliers, while suppliers
+who commit to addressing 100 percent of their global manufacturing footprint for Apple become official Supplier Clean Energy Program participants. We also work with
+suppliers to innovate around the materials used in our products. We’ve worked with suppliers to switch to aluminum smelted using hydroelectricity rather than fossil fuels,
+and are engaging with suppliers to transition to recycled materials, reducing the carbon emissions associated with manufacturing.
+Impact of engagement, including measures of success
+To measure the success of the Supplier Clean Energy Program, participants are asked to update their annual renewable energy information and progress to date, and this
+information is then verified through third party assurances; this allows us to track suppliers’ progress towards powering 100 percent of their Apple production with renewable
+energy. To-date 71 suppliers have commited to procuring 100 percent clean energy for their Apple-related load, and even more have engaged with the Supplier Clean
+Energy Program. The Supplier Clean Energy Program has 7.8 gigawatts of clean energy commitments. Once completed, these commitments will avoid over 14.3 million
+metric tons of CO2e annually. Regarding energy efficiency, we measure success based on level of engagement in our program and reduction in energy use. The number
+of facilities participating in our Supplier Energy Efficiency Program grew to 92 in 2019—an 8 percent increase over the previous year—and suppliers engaged in our
+program saved more than 900,000,000 kWh of electricity through efficiency efforts. To measure the success of our work to use recycled materials, we measure the use of
+recycled materials in each of our products, as well as the impact on the product’s carbon footprint, and release this information in our Product Environmental Reports. For
+example, through these efforts, we reduced iPad (7th generation) emissions by about 10 percent compared to the previous generation.
+Comment
+C12.1b
+CDP
+Page
+ of 49
+42
+
+
+================================================================================
+PAGE 43
+================================================================================",637,4388,True,False
+Engagement,2020,Climate,engagement,42.0,C12.1b,2.0,Give details of your climate-related engagement strategy with your customers.,"Type of engagement
+Collaboration & innovation
+Details of engagement
+Run a campaign to encourage innovation to reduce climate change impacts
+% of customers by number
+100
+% of customer - related Scope 3 emissions as reported in C6.5
+100
+Portfolio coverage (total or outstanding)
+<Not Applicable>
+Please explain the rationale for selecting this group of customers and scope of engagement
+We engage with our customers to address emissions from use and manufacturing of our products. To address the impact from product use, we aim to reduce energy
+consumption associated with the use of products. We do so by designing more efficient power supplies to bring electricity from the wall to the device, more efficient
+hardware, and smarter power management software. To address the impact of use of services, our data centers are powered by 100% renewable energy and we are
+requiring third-party computing services to adopt a 100 percent renewable energy strategy for their Apple energy use. And to avoid greenhouse gas emissions from
+extraction of new raw materials, w e also encourage our customers to return Apple products that have reached the end of their life for recycling. Through Apple Trade In,
+customers can trade in eligible devices for credit toward a purchase or an Apple Store Gift Card. If a device is not eligible for credit, we recycle it for free. We also offer and
+participate in product take-back and recycling collection programs for 99 percent of the countries where we sell products—and we hold our recyclers to high standards.
+Beyond product collection, we’re working to enhance recycling technology. We designed disassembly robots, Daisy and Dave, to take apart iPhone devices and
+components so that recyclers can recover more important materials and at a higher quality than traditional recycling technologies. We communicate to our customers about
+product energy efficiency and recycling options both on our website and through Product Environmental Reports. These reports, released for core products at launch, also
+communicate the full lifecycle carbon footprint of the product to customers. These engagements and communications target emissions from product use and select
+manufacturing emissions (through promoting use of recycled rather than newly-extracted materials. We selected this group of customers—all those who use our energy
+efficient products and/or have products for which we offer recycling—in order to best address the emissions relating to customers.
+Impact of engagement, including measures of success
+We use U.S. Environmental Protection Agency’s ENERGY STAR standards to measure our progress on product energy efficiency. We measure our success by continuing
+to meet this standard as we introduce new products: In 2019, 100 percent of our eligible products received an ENERGY STAR rating for superior energy efficiency. And we
+disclose how each product’s energy performance compares to the ENERGY STAR standard in our Product Environmental Reports. We also measure success by our
+ability to decrease overall product energy use as well: as a result of energy efficiency improvements, we’ve decreased the average product energy use across all major
+product lines by 73 percent since 2008, an improvement from 2018. Engagement success for end of life initiatives is measured by tracking the quantity of products returned
+to us through our programs and re-directed to refurbishing or recycling for recovery of materials. We sent more than 11 million devices collected from customers and other
+stakeholders to be refurbished for new users in 2019, a 42 percent increase from the previous year. And we directed 47,000 metric tons of e-waste—including devices
+returned to us by customers—to recycling globally in 2019. Aluminum and cobalt recovered from iPhone devices disassembled by Daisy have been redirected back into our
+supply chain for use in new products. The recovery and reuse of materials helps avoid greenhouse gas emissions resulting from extraction of raw materials.
+C12.3",622,4020,True,False
+Engagement,2020,Climate,engagement,43.0,C12.3,2.0,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?,"Direct engagement with policy makers
+Trade associations
+Other
+C12.3a",9,68,True,False
+Engagement,2020,Climate,engagement,43.0,C12.3a,2.0,On what issues have you been engaging directly with policy makers?,"Focus of
+legislation
+Corporate
+position
+Details of engagement
+Proposed legislative solution
+Energy
+efficiency
+Support
+with minor
+exceptions
+We are engaged with the California Energy Commission to develop energy efficiency standards for computers and monitors. Our engagement
+centers on ensuring the energy efficiency standards that are being developed are strong, clear, and actionable. As a result of energy efficiency
+improvements, we’ve decreased the average product energy use across all major product lines by 73 percent since 2008. Every Apple product not
+only meets but exceeds, ENERGY STAR standards, where applicable.
+Enhanced California energy efficiency
+standards for computers and monitors.
+Clean
+energy
+generation
+Support
+Apple filed comments with the Japanese government, calling for the development of a renewable energy credit trading system better designed for
+market involvement and offering more detailed project data to accompany credits.
+Development of a renewable energy
+credit trading system
+Clean
+energy
+generation
+Oppose
+Apple urged the United States Environmental Protection Agency (EPA) not to not withdraw the Clean Power Plan, which would have reduced
+greenhouse gas emissions from the electricity sector.
+Retain existing Clean Power Plan
+Clean
+energy
+generation
+Support
+We joined China's Green Electricity Consumption Cooperative, a group of business and NGOs working with the Chinese government, in June 2017
+to promote renewable energy procurement in China.
+Provided feedback on China's
+renewable energy certificate market
+design following the launch of the
+voluntary green certificate market.
+C12.3b",230,1632,True,False
+Engagement,2020,Climate,engagement,43.0,C12.3b,2.0,Are you on the board of any trade associations or do you provide funding beyond membership?,"Yes
+CDP
+Page
+ of 49
+43
+
+
+================================================================================
+PAGE 44
+================================================================================
+
+C12.3c",11,202,True,False
+Engagement,2020,Climate,engagement,44.0,C12.3c,2.0,Enter the details of those trade associations that are likely to take a position on climate change legislation.,"Trade association
+Information Technology Industry Council
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+The Information Technology Industry Council (ITI) has a clear position supporting innovation leading to increased energy efficiency and the promotion of clean, renewable
+energy sources, as indicated on their website (https://www.itic.org/policy/energy): “ITI and our members seek to continuously improve the energy efficiency landscape in the
+U.S. and globally to leverage energy-efficient technologies. ITI works on behalf of our member companies to advocate for policies that advance both intelligent efficiency
+and product efficiency… On energy efficiency, ITI unites the tech sector and the NGO community to advance policies that drive sustainable economic growth through
+technology-enabled energy and product efficiency innovation. ITI works proactively with the Environmental Protection Agency as an active partner in and advisor to the
+ENERGY STAR program.”
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+Trade association
+Advanced Energy Economy (“AEE”)
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+AEE is an association of businesses working to make energy secure, clean, and affordable. Its mission is to transform public policy to enable rapid growth of “advanced
+energy” companies. Advanced energy encompasses a broad range of products and services that constitute the best available technologies to meet energy needs today and
+tomorrow—these include energy efficiency, demand response, natural gas electric generation, solar, wind, hydro, nuclear, electric vehicles, biofuels, and smart grid. AEE's
+vision is of a prosperous world that runs on secure, clean, affordable energy. During the reporting year, Apple was a Leadership Council Member with Lisa Jackson on the
+leadership council. As of fall 2019, Apple is no longer on the board of AEE. Additional information is available on AEE’s website: https://www.aee.net/about/aee
+How have you influenced, or are you attempting to influence their position?
+We are supporting the activities of AEE, whose positions are in alignment with ours.
+Trade association
+Center for Climate and Energy Solutions (C2ES)
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+As indicated on their website (https://www.c2es.org/), their mission is to is to advance strong policy and action to reduce greenhouse gas emissions, promote clean energy,
+and strengthen resilience to climate impacts. Apple is on their Business Environment Leadership Council.
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+Trade association
+Japan Climate Leadership Partners
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+JCLP advocates that companies should work aggressively to decarbonize their operations, and should speak up on climate policy. It is a coalition of Japanese companies,
+and companies that do business in Japan.
+How have you influenced, or are you attempting to influence their position?
+We are the first non-Japanese members, and are active in leadership, participating in the Executive Committee and the Advocacy Working Group.
+C12.3e
+CDP
+Page
+ of 49
+44
+
+
+================================================================================
+PAGE 45
+================================================================================",529,3815,True,False
+Engagement,2020,Climate,engagement,44.0,C12.3e,2.0,Provide details of the other engagement activities that you undertake.,"We engage with industry, sustainability, and cross-sector organizations to share knowledge while learning from subject-matter experts in strategic areas. We prioritize
+associations that share our values, passion, and deeply held belief that companies can make a difference.
+Great relationships are built over time. So we have renewed our commitments to Ceres, Corporate Eco Forum, the World Business Council for Sustainable Development
+(WBCSD), the GreenBiz Executive Network, and the Paulson Institute, among others. We joined several organizations, including the Business Environmental Leadership
+Council of the Center for Climate and Energy Solutions (C2ES), Japan Climate Leaders Partnership, and the Green Electricity Consumption Cooperative as a Board Member
+Company. We believe that sharing our vision and our commitment can make a difference well beyond Apple’s business. To increase our impact, our team presented at
+several notable events and hosted multi-stakeholder engagements throughout fiscal year 2019. We hosted our first in-person training for over 30 suppliers in China,
+equipping them with tools and insights needed to drive renewable energy solutions. We hosted our first in-person training for over 30 suppliers in China. The intensive, two-
+day training equipped suppliers with the market insights, policy analysis, and tools needed to drive renewable energy solutions— within Apple’s supply chain and beyond. In
+Korea and Vietnam, we sat down with policymakers to advocate for energy market reform, including allowing businesses to purchase power directly from renewable power
+plants. We’ve held roundtables with companies and NGOs to identify possible solutions to some of the challenges for creating renewable energy projects in Korea,
+Singapore, and Taiwan. We’ve undertaken similar efforts in Japan, where we joined other companies to formally encourage the Japanese government to promote corporate
+renewable energy use and set more ambitious renewable energy targets.
+C12.3f",288,2003,True,False
+Engagement,2020,Climate,engagement,45.0,C12.3f,2.0,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate,"change strategy?
+Apple’s Vice President of Environment, Policy and Social Initiatives, Lisa Jackson, oversees Apple’s worldwide governmental affairs team to ensure alignment of policy-
+influencing activities with our climate change strategy. Ms. Jackson reviews all significant legislative, public policy, and communications initiatives related to climate and
+environment, as well as all substantive participation requests for environmental advocacy. Apple believes that its clear and forceful position on climate action—through direct
+communications to employees and the broader public from both Ms. Jackson and Apple’s CEO Tim Cook—leaves no ambiguity among its policy teams about Apple’s stance
+on climate change. This clear direction from leadership also enables a unified approach to climate action regardless of employees’ geographic location or business division.
+Apple works with various groups including those listed in C12.3c, to drive U.S. state, federal, and foreign-government policies that support climate action, such as increased
+access to renewable energy. When deciding whether to join or maintain membership in a trade association, that trade association’s position and activity on climate change is
+a factor Apple considers. If direct or indirect engagement activities become inconsistent with our overall climate change strategy, we may disengage. For example, in 2009,
+Apple resigned its membership at the U.S. Chamber of Commerce directly as a result of the Chamber's public statements opposing the regulation of GHG emissions and its
+opposition to climate change legislation.
+C12.4",227,1605,True,False
+Engagement,2020,Climate,engagement,45.0,C12.4,2.0,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places,"other than in your CDP response? If so, please attach the publication(s).
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+1
+Apple Proxy Statement FY19.pdf
+Page/Section reference
+Page 9
+Content elements
+Strategy
+Emission targets
+Other metrics
+Comment
+Includes our high-level strategy to look across both products and facilities, with a link to our environment website and full strategy disclosure. It includes renewable energy
+use targets to reduce emissions both for facilities and supply chain. And it speaks to our commitment to using recycled materials, which also supports the reduction of our
+overall carbon footprint.
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+_10-K-2019-(As-Filed).pdf
+Page/Section reference
+Page 7,8,12
+Content elements
+Risks & opportunities
+Comment
+CDP
+Page
+ of 49
+45
+
+
+================================================================================
+PAGE 46
+================================================================================
+
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Apple_SR_2020_Progress_Report.pdf
+Page/Section reference
+Pages 55-73
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Apple-Supplier-Responsible-Standards-2.pdf
+Page/Section reference
+Pages 78-80
+Content elements
+Governance
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+PER.pdf
+Page/Section reference
+Page 2
+Content elements
+Strategy
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_Environmental_Progress_Report_2020.pdf
+Page/Section reference
+All
+Content elements
+Governance
+Strategy
+Risks & opportunities
+Emissions figures
+Emission targets
+Other metrics
+Comment
+C15. Signoff
+C-FI
+CDP
+Page
+ of 49
+46
+
+
+================================================================================
+PAGE 47
+================================================================================
+
+(C-FI) Use this field to provide any additional information or context that you feel is relevant to your organization's response. Please note that this field is optional
+and is not scored.
+Apple uses five steps when conducting a product life cycle assessment (LCA):
+To model the manufacturing phase, we use part-by-part measurements of the entire product along with data on part production. The measurements help us accurately
+determine the size and weight of the components and materials in the product, while data on manufacturing processes and yield loss during production allows us to account
+for the impact of manufacturing. The LCA includes accessories and packaging, as well as decreased emissions through Apple’s Supplier Clean Energy Program. When
+calculating Apple’s comprehensive carbon footprint, we also include units that are repaired and replaced through AppleCare.
+To model customer use, we measure the power consumed by a product while it is running in a simulated scenario. Daily usage patterns are specific to each product and are
+a mixture of actual and modeled customer use data. For the purposes of our assessment, years of use, which are based on first owners, are modeled to be four years for
+macOS and tvOS devices and three years for iOS, iPad OS and watchOS devices. Most Apple products last longer and are often passed along, resold, or returned to Apple
+by the first owner for others to use. More information on our product energy use is provided in our Product Environmental Reports.
+To model transportation, we use data collected on shipments of single products and multipack units by land, sea, and air. We account for transporting materials between
+manufacturing sites; transporting products from manufacturing sites to regional distribution hubs; transporting products from regional distribution hubs to individual customers;
+and transporting products from final customers to recycling facilities.
+To model end of life, we use material composition data on our products and estimate the ratio of products that are sent to recycling or disposal. For products sent to recycling,
+we capture the initial processing by the recycler to prepare the product for recovery of electronic, metal, plastic, and glass material streams. Subsequent downstream
+recycling processes are not included, as these are considered stages of production and not end‑of‑life processing. For products sent to disposal, we capture the emissions
+associated with landfilling or incineration of each type of material.
+After we collect data about manufacturing, use, transportation, and end of life, we combine it with detailed greenhouse gas emission data. This emission data is based on a
+combination of Apple-specific and industry-average datasets for material production, manufacturing processes, electricity generation, and transportation. Renewable energy
+used in the supply chain, initiated by suppliers independently or through the Apple Supplier Clean Energy Program, is also accounted for within the LCA model. Combining
+product-specific information with emission data in our LCA allows us to compile detailed results for greenhouse gas emissions as they relate to each product. The data and
+modeling approaches are checked for quality and accuracy by the Fraunhofer Institute in Germany.
+There is inherent uncertainty in modeling carbon emissions due primarily to data limitations. For the top component contributors to Apple’s ca
+C15.1",754,5553,True,False
+Engagement,2021,Climate,engagement,40.0,C12.1,2.0,Do you engage with your value chain on climate-related issues?,"Yes, our suppliers
+Yes, our customers
+C12.1a",7,44,True,False
+Engagement,2021,Climate,engagement,40.0,C12.1a,2.0,Provide details of your climate-related supplier engagement strategy.,"Type of engagement
+Innovation & collaboration (changing markets)
+Details of engagement
+Run a campaign to encourage innovation to reduce climate impacts on products and services
+% of suppliers by number
+100
+% total procurement spend (direct and indirect)
+% of supplier-related Scope 3 emissions as reported in C6.5
+50
+Rationale for the coverage of your engagement
+Based on our comprehensive carbon footprint, we know that the manufacturing of our products—from mining to final assembly—represents the most significant source of
+our emissions—about 70 percent in fiscal year 2020. That is why we’ve engaged deeply with our suppliers to reduce our footprint from manufacturing, with a focus on
+energy use and material selection. Through these programs, we’ve engaged all Apple-managed direct suppliers. This pool of suppliers extends beyond our top suppliers by
+spend, to all direct suppliers involved in the manufacturing of Apple products. The Apple Supplier Code of Conduct requires all Apple suppliers to “regularly quantify, set
+targets, monitor progress, and reduce its emissions of greenhouse gasses through conservation, use of clean energy, or other measures.” Apple suppliers sign and are
+required to uphold the provisions set forth in the Apple Supplier Code of Conduct and associated Supplier Responsibility Standards. In 2016, our Supplier Energy Efficiency
+Program launched a supplier energy training program to increase the suppliers’ awareness of energy conservation and to stimulate energy efficiency improvement
+activities. As part of this engagement, Apple conducts energy audits to identify energy saving opportunities and offers technical assistance. We also developed a supplier
+GHG emission inventory reporting tool and distributed it to 100% of Apple-managed supplier facilities. The GHG tool helps suppliers calculate their Scope 1 and 2
+emissions. As of 2019, we required our suppliers to report both their emissions and their reduction targets. For the energy that is needed, we launched our Supplier Clean
+Energy Program in 2015 to help suppliers transition to renewable energy through a combination of direct engagement and online resources. The program’s Clean Energy
+portal of resources is available to all our suppliers, while suppliers who commit to addressing 100 percent of their global manufacturing footprint for Apple become official
+Clean Energy Program participants. We also work with suppliers to innovate around the materials used in our products. We’ve worked with suppliers to switch to aluminum
+smelted using hydroelectricity rather than fossil fuels, and are engaging with suppliers to transition to recycled materials, reducing the carbon emissions associated with
+manufacturing.
+Impact of engagement, including measures of success
+To measure the success of the Supplier Clean Energy Program, participants are asked to update their annual renewable energy information and progress to date, and this
+information is then verified through third party assurances; this allows us to track suppliers’ progress towards powering 100 percent of their Apple production with renewable
+energy. To-date 110 suppliers have committed to procuring 100 percent clean energy for their Apple-related load, and even more have engaged with the Supplier Clean
+Energy Program. The Supplier Clean Energy Program has nearly 8 gigawatts of clean energy commitments. The renewable energy already online generated 11.4 million
+megawatt-hours of clean energy in fiscal year 2020, avoiding 8.6 million metric tons of carbon emissions in our supply chain. Regarding energy efficiency, we measure
+success based on level of engagement in our program and reduction in energy savings. Suppliers engaged in our program saved more than 1 million MWh of electricity
+through efficiency efforts. From the collaborative actions we’ve taken with our suppliers to accelerate toward carbon neutrality, more than 900,000 annualized metric tons of
+supply chain carbon emissions were avoided, a 44 percent improvement over 2019. To measure the success of our work to use recycled materials, we measure the use of
+recycled materials in each of our products, as well as the impact on the product’s carbon footprint, and release this information in our Product Environmental Reports. For
+example, iPad Pro (11-inch) carbon footprint decreased by 16 percent compared with the previous generation, due in part to use of recycled aluminum in the enclosure.
+Comment
+C12.1b
+CDP
+Page
+ of 46
+40
+
+
+================================================================================
+PAGE 41
+================================================================================",677,4653,True,False
+Engagement,2021,Climate,engagement,40.0,C12.1b,2.0,Give details of your climate-related engagement strategy with your customers.,"Type of engagement
+Collaboration & innovation
+Details of engagement
+Run a campaign to encourage innovation to reduce climate change impacts
+% of customers by number
+100
+% of customer - related Scope 3 emissions as reported in C6.5
+100
+Portfolio coverage (total or outstanding)
+<Not Applicable>
+Please explain the rationale for selecting this group of customers and scope of engagement
+We engage with our customers to address emissions from use and manufacturing of our products. To address the impact from product use, we aim to reduce energy
+consumption associated with the use of products. We do so by designing more efficient power supplies to bring electricity from the wall to the device, more efficient
+hardware, and smarter power management software. To address the impact of use of services, our data centers are powered by 100% renewable energy and we are
+requiring third-party computing services to adopt a 100% renewable energy strategy for their Apple energy use. And to avoid greenhouse gas emissions from extraction of
+new raw materials, we also encourage our customers to return Apple products that have reached the end of their life for recycling. Through Apple Trade In, customers can
+trade in eligible devices for credit toward a purchase or an Apple Store Gift Card. If a device is not eligible for credit, we recycle it for free. We also offer and participate in
+product take-back and recycling collection programs for 99 percent of the countries where we sell products—and we hold our recyclers to high standards. Beyond product
+collection, we’re working to enhance recycling technology. We designed disassembly robots, Daisy and Dave, to take apart iPhone devices and components so that
+recyclers can recover more important materials and at a higher quality than traditional recycling technologies. We communicate to our customers about product energy
+efficiency and recycling options both on our website and through Product Environmental Reports. These reports, released for core products at launch, also communicate the
+full lifecycle carbon footprint of the product to customers. These engagements and communications target emissions from product use and select manufacturing emissions
+(through promoting use of recycled rather than newly-extracted materials. We selected this group of customers—all those who use our energy efficient products and/or
+have products for which we offer recycling—in order to best address the emissions relating to customers.
+Impact of engagement, including measures of success
+We use U.S. Environmental Protection Agency’s ENERGY STAR standards to measure our progress on product energy efficiency. We measure our success by continuing
+to meet this standard as we introduce new products: In fiscal year 2020, 100 percent of our eligible products received an ENERGY STAR rating for superior energy
+efficiency. And we disclose how each product’s energy performance compares to the ENERGY STAR standard in our Product Environmental Reports. We also measure
+success by our ability to decrease overall product energy use as well. Through our efforts to improve energy efficiency, the average product energy use across all major
+product lines has declined by more than 70 percent since 2008. Engagement success for end of life initiatives is measured by tracking the quantity of products returned to
+us through our programs and re-directed to refurbishing or recycling for recovery of materials. In fiscal year 2020, we sent 10.4 million devices to be refurbished for new
+users. And we directed 39,000 metric tons of e-waste—including devices returned to us by customers—to recycling globally in 2020. The recovery and reuse of materials
+helps avoid greenhouse gas emissions resulting from extraction of raw materials.
+C12.3",583,3774,True,False
+Engagement,2021,Climate,engagement,41.0,C12.3,2.0,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?,"Direct engagement with policy makers
+Trade associations
+Other
+C12.3a
+CDP
+Page
+ of 46
+41
+
+
+================================================================================
+PAGE 42
+================================================================================",18,259,True,False
+Engagement,2021,Climate,engagement,41.0,C12.3a,2.0,On what issues have you been engaging directly with policy makers?,"Focus of
+legislation
+Corporate
+position
+Details of engagement
+Proposed legislative solution
+Energy
+efficiency
+Support
+with minor
+exceptions
+We are engaged with the California Energy Commission to develop energy efficiency standards for computers and monitors. Our engagement centers
+on ensuring the energy efficiency standards that are being developed are strong, clear, and actionable. Through our efforts to improve energy
+efficiency, the average product energy use across all major product lines has declined by more than 70 percent since 2008. And Apple products are
+consistently ranked by ENERGY STAR, which sets specifications that typically reflect the 25 percent most energy-efficient devices on the market.
+Enhanced California energy
+efficiency standards for
+computers and monitors.
+Clean
+energy
+generation
+Support
+Apple filed comments with the Japanese government, calling for the development of a renewable energy credit trading system better designed for
+market involvement and offering more detailed project data to accompany credits. Also, in Japan, we became the first of several multinationals to join
+the Japan Climate Leader’s Partnership, which aligns business objectives with environmental goals. Apple is an Executive Member and participates in
+Advisory Working groups. Apple supported JCLP and RE100 letters to the Government supporting more ambitious climate and energy targets.
+Development of a renewable
+energy credit trading system
+Clean
+energy
+generation
+Support
+In Vietnam, we advocated for government action to enable companies to purchase renewable energy.
+Advocating for a direct power
+purchase agreement to enable
+companies to purchase new
+renewable electricity
+Clean
+energy
+generation
+Oppose
+Apple urged the United States Environmental Protection Agency (EPA) not to not withdraw the Clean Power Plan, which would have reduced
+greenhouse gas emissions from the electricity sector. Apple filed briefs and spoke out against policies to withdraw the clean power plan.
+Retain existing Clean Power Plan
+Clean
+energy
+generation
+Support
+We joined China's Green Electricity Consumption Cooperative, a group of business and NGOs working with the Chinese government, in June 2017 to
+promote renewable energy procurement in China.
+Provided feedback on China's
+renewable energy certificate
+market design following the
+launch of the voluntary green
+certificate market.
+Other,
+please
+specify
+(regulation
+of GHG
+emissions)
+Support
+Apple is a signatory of “America Is All In”, which supports the United States federal government in pursuing the newly announced national climate target
+of 50-52% emissions reductions by 2030. “We are all in” is a consortium of organizations engaging with the Biden administration on U.S. re-entry into
+the Paris Agreement.
+Support the U.S. re-entry into the
+Paris Agreement.
+Clean
+energy
+generation
+Support
+Support the creation of RE100’s ‘policy asks’ in support of clean energy in India.
+Advocating for more consistent
+policy for corporate renewable
+energy and clearer approval
+pathways for open access
+projects.
+C12.3b",443,3071,True,False
+Engagement,2021,Climate,engagement,42.0,C12.3b,2.0,Are you on the board of any trade associations or do you provide funding beyond membership?,"Yes
+C12.3c",2,10,True,False
+Engagement,2021,Climate,engagement,42.0,C12.3c,2.0,Enter the details of those trade associations that are likely to take a position on climate change legislation.,"Trade association
+Information Technology Industry Council
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+The Information Technology Industry Council (ITI) has a clear position supporting innovation leading to increased energy efficiency and the promotion of clean, renewable
+energy sources, as indicated on their website (https://www.itic.org/policy/energy): “ITI and our members seek to continuously improve the energy efficiency landscape in the
+U.S. and globally to leverage energy-efficient technologies. ITI works on behalf of our member companies to advocate for policies that advance both intelligent efficiency
+and product efficiency… On energy efficiency, ITI unites the tech sector and the NGO community to advance policies that drive sustainable economic growth through
+technology-enabled energy and product efficiency innovation. ITI works proactively with the Environmental Protection Agency as an active partner in and advisor to the
+ENERGY STAR program.
+How have you influenced, or are you attempting to influence their position?
+Our position and their positions are in alignment; we are not attempting to influence their position.
+Trade association
+Japan Climate Leadership Partners
+Is your position on climate change consistent with theirs?
+Consistent
+Please explain the trade association’s position
+JCLP advocates that companies should work aggressively to decarbonize their operations, and should speak up on climate policy. It is a coalition of Japanese companies,
+and companies that do business in Japan.
+How have you influenced, or are you attempting to influence their position?
+We are the first non-Japanese members, and are active in leadership, participating in the Executive Committee and the Advocacy Working Group.
+C12.3e
+CDP
+Page
+ of 46
+42
+
+
+================================================================================
+PAGE 43
+================================================================================",266,2012,True,False
+Engagement,2021,Climate,engagement,42.0,C12.3e,2.0,Provide details of the other engagement activities that you undertake.,"We engage with industry, sustainability, and cross-sector organizations to share knowledge while learning from subject-matter experts in strategic areas. We prioritize
+associations that share our values, passion, and deeply held belief that companies can make a difference.
+Great relationships are built over time. So we have renewed our commitments to Ceres, Corporate Eco Forum, the World Business Council for Sustainable Development
+(WBCSD), and the GreenBiz Executive Network, among others. We continue to serve as a member of several organizations, including the Japan Climate Leaders
+Partnership, and the Green Electricity Consumption Cooperative as a Board Member Company. We are also a member of RE100’s advisory committee, which serves as the
+guiding body of the RE100 campaign through providing expert insight and advice relating to current plans, proposals and external opportunities. And in 2020, we received the
+RE100 award for “best green catalyst” due to our work engaging our suppliers on renewable energy. We believe that sharing our vision and our commitment can make a
+difference well beyond Apple’s business. To increase our impact, our team presented at several notable events and hosted multi-stakeholder engagements. Last year in
+Seoul, we hosted members of RE100, a global initiative of some of the world’s most influential businesses committed to 100 percent renewable electricity. In Vietnam, we
+advocated for government action to enable companies to purchase renewable energy. Also, in Japan, we became the first of several multinationals to join the Japan Climate
+Leader’s Partnership, which aligns business objectives with environmental goals. In 2020, Lisa Jackson spoke at TED Countdown, a global initiative to champion and
+accelerate solutions to the climate crisis, and at the World Economic Forum Sustainable Development Impact Summit. In addition, our CEO Tim Cook addressed the United
+Nations’ Climate Ambition Summit, resoundingly reinforcing our commitment to transition to a carbon neutral economy and create inclusive opportunities.
+C12.3f",306,2079,True,False
+Engagement,2021,Climate,engagement,43.0,C12.3f,2.0,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate,"change strategy?
+Apple’s Vice President of Environment, Policy and Social Initiatives, Lisa Jackson, oversees Apple’s worldwide governmental affairs team to ensure alignment of policy-
+influencing activities with our climate change strategy. Ms. Jackson reviews all significant legislative, public policy, and communications initiatives related to climate and
+environment, as well as all substantive participation requests for environmental advocacy. Apple believes that its clear and forceful position on climate action—through direct
+communications to employees and the broader public from both Ms. Jackson and Apple’s CEO Tim Cook—leaves no ambiguity among its policy teams about Apple’s stance
+on climate change. This clear direction from leadership also enables a unified approach to climate action regardless of employees’ geographic location or business division.
+Apple works with various groups including those listed in C12.3c, to drive U.S. state, federal, and foreign-government policies that support climate action, such as increased
+access to renewable energy. When deciding whether to join or maintain membership in a trade association, that trade association’s position and activity on climate change is
+a factor Apple considers. If direct or indirect engagement activities become inconsistent with our overall climate change strategy, we may disengage. For example, in 2009,
+Apple resigned its membership at the U.S. Chamber of Commerce directly as a result of the Chamber's public statements opposing the regulation of GHG emissions and its
+opposition to climate change legislation.
+C12.4",227,1605,True,False
+Engagement,2021,Climate,engagement,43.0,C12.4,2.0,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places,"other than in your CDP response? If so, please attach the publication(s).
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Proxy_Statement_2020.pdf
+Page/Section reference
+Page 9
+Content elements
+Strategy
+Emission targets
+Other metrics
+Comment
+Includes our high-level strategy to look across both products and facilities, with a link to our environment website and full strategy disclosure. It includes renewable energy
+use targets to reduce emissions both for facilities and supply chain. And it speaks to our commitment to using recycled materials, which also supports the reduction of our
+overall carbon footprint.
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Apple_10-K_2020.pdf
+Page/Section reference
+Page 8, 13
+Content elements
+Risks & opportunities
+Comment
+CDP
+Page
+ of 46
+43
+
+
+================================================================================
+PAGE 44
+================================================================================
+
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_SR_2021_Progress_Report_Select Pages.pdf
+Page/Section reference
+Pages 1-21
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Apple-ESG-Index_2020.pdf
+Page/Section reference
+Pages all
+Content elements
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Apple-Supplier-Responsibility-Standards.pdf
+Page/Section reference
+Pages 38-40, 66- 83
+Content elements
+Governance
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_Watch_Series6_PER_sept2020.pdf
+Page/Section reference
+Page 2-9
+Content elements
+Strategy
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_Environmental_Progress_Report_2021.pdf
+Page/Section reference
+All
+Content elements
+Governance
+CDP
+Page
+ of 46
+44
+
+
+================================================================================
+PAGE 45
+================================================================================
+
+Strategy
+Risks & opportunities
+Emissions figures
+Emission targets
+Other metrics
+Comment
+C15. Signoff
+C-FI
+(C-FI) Use this field to provide any additional information or context that you feel is relevant to your organization's response. Please note that this field is optional
+and is not scored.
+C15.1",284,2536,True,False
+Engagement,2022,Climate,engagement,84.0,C12.1,2.0,Do you engage with your value chain on climate-related issues?,"Yes, our suppliers
+Yes, our customers/clients
+C12.1a
+CDP
+Page
+ of 97
+84
+
+
+================================================================================
+PAGE 85
+================================================================================",16,243,True,False
+Engagement,2022,Climate,engagement,84.0,C12.1a,2.0,Provide details of your climate-related supplier engagement strategy.,"Type of engagement
+Innovation & collaboration (changing markets)
+Details of engagement
+Collaborate with suppliers on innovative business models to source renewable energy
+% of suppliers by number
+100
+% total procurement spend (direct and indirect)
+% of supplier-related Scope 3 emissions as reported in C6.5
+50
+Rationale for the coverage of your engagement
+Based on our comprehensive carbon footprint, we know that the manufacturing of our products — from mining to final assembly — represents the most significant source of
+Apple’s emissions (about 70 percent in fiscal year 2021). That is why we’ve engaged deeply with our suppliers to reduce our footprint from manufacturing, with a focus on
+energy use and material selection. Through these programs, we’ve engaged all Apple-managed direct suppliers. This pool of suppliers extends beyond our top suppliers by
+spend, to all suppliers with whom we directly contract in the manufacturing of Apple products. The Apple Supplier Code of Conduct requires all Apple suppliers to report
+their emissions and their reduction targets. Apple suppliers sign and are required to uphold the provisions set forth in the Apple Supplier Code of Conduct and associated
+Supplier Responsibility Standards. In addition to this requirement, we have a number of engagement programs in place to help suppliers reduce their emissions. In 2016,
+our Supplier Energy Efficiency Program launched a supplier energy training program to increase the suppliers’ awareness of energy conservation and to stimulate energy
+efficiency improvement activities. As part of this engagement, Apple conducts energy audits to identify energy saving opportunities and offers technical assistance. We also
+developed a supplier GHG emission inventory reporting tool and distributed it to 100% of Apple-managed supplier facilities. The GHG tool helps suppliers calculate their
+Scope 1 and 2 emissions. For the energy that is needed, we launched our Supplier Clean Energy Program in 2015 to help suppliers transition to renewable energy through
+a combination of direct engagement and online resources. The program’s Clean Energy portal of resources is available to all our suppliers, while suppliers who commit to
+addressing 100 percent of their global manufacturing footprint for Apple become official Clean Energy Program participants. We also work with suppliers to innovate on the
+materials used in our products. We’ve worked with suppliers to switch to aluminum smelted using renewable sources of electricity rather than fossil fuels, and are engaging
+with suppliers to transition to recycled materials, reducing the carbon emissions associated with manufacturing.
+Impact of engagement, including measures of success
+Our threshold of success across our supplier engagement is represented by our goal to transition our manufacturing supply chain to 100 percent renewable energy --
+enabled by wins in energy efficiency -- and reaching carbon neutrality for our entire carbon footprint by 2030. We measure progress towards success based on increasing
+level of engagement, energy savings, use of clean energy, and use of recycled materials. To measure the success of the Supplier Clean Energy Program, participants are
+asked to update their annual renewable energy information and progress to date, and this information is then verified through third party assurances; this allows us to track
+suppliers’ progress towards powering 100 percent of their Apple production with renewable energy. We measure clean energy success based on level of engagement in
+our program and clean energy generated per year. To-date 213 suppliers have committed to procuring 100 percent clean energy for their Apple-related load, and even
+more have engaged with the Supplier Clean Energy Program. The Supplier Clean Energy Program has nearly 16 gigawatts of clean energy commitments. The renewable
+energy already online generated 18.1 million megawatt-hours of clean energy in fiscal year 2021, avoiding 13.9 million metric tons of carbon emissions in our supply chain.
+Regarding energy efficiency, we measure success based on level of engagement in our program and reduction in energy savings. Suppliers engaged in our program saved
+more than 1.15 million MWh of electricity through efficiency efforts. To measure the success of our work to use recycled materials, we measure the use of recycled
+materials in each of our products, as well as the impact on the product’s carbon footprint, and release this information in our Product Environmental Reports. For example,
+iPad Pro (11-inch) carbon footprint decreased by 16 percent compared with the previous generation, due in part to use of recycled aluminum in the enclosure. These
+measures of success show progress toward our our goal of transitioning our manufacturing supply chain to 100 percent renewable electricity and reaching carbon neutrality
+for our entire footprint by 2030 — our ultimate threshold for success across initiatives.
+Comment
+C12.1b
+CDP
+Page
+ of 97
+85
+
+
+================================================================================
+PAGE 86
+================================================================================",764,5179,True,False
+Engagement,2022,Climate,engagement,85.0,C12.1b,2.0,Give details of your climate-related engagement strategy with your customers.,"Type of engagement & Details of engagement
+Collaboration & innovation
+Run a campaign to encourage innovation to reduce climate change impacts
+% of customers by number
+100
+% of customer - related Scope 3 emissions as reported in C6.5
+100
+Please explain the rationale for selecting this group of customers and scope of engagement
+We engage with our customers to address emissions from use and manufacturing of our products. To address the impact from product use, we aim to reduce energy
+consumption associated with the use of products. We do so by designing more efficient power supplies to bring electricity from the wall to the device, more efficient
+hardware, and smarter power management software. To address the impact of use of services, we procure 100% renewable electricity to power our data centers and we
+are requiring third-party computing services to adopt a 100% renewable energy strategy for their Apple energy use. We communicate to our customers about product
+energy efficiency on our website and through Product Environmental Reports. These reports, released for core products at launch, also communicate the full lifecycle
+carbon footprint of the product to customers. These engagements and communications target emissions from product use and select manufacturing emissions. In
+summary, the group of customers engaged through our efforts include all those who use our energy efficient products and/or services run from Apple data centers. We
+selected this group of customers, in order to best address the emissions relating to customers.
+Impact of engagement, including measures of success
+Our threshold of success for these programs is represented by our 2030 goal to be carbon neutral across our entire footprint, including our supply chain and use of our
+products; and to reduce total emissions by 75% compared with fiscal year 2015. This requires us, amongst other things, to continue to create energy efficient products and
+to procure 100% renewable energy at all Apple facilities, including data centers. We use U.S. Environmental Protection Agency’s ENERGY STAR standards to measure our
+progress on product energy efficiency: in fiscal year 2021, over 99 percent of Apple eligible products, by revenue, received an ENERGY STAR rating for superior energy
+efficiency. And we disclose how each product’s energy performance compares to the ENERGY STAR standard in our Product Environmental Reports. We also measure
+success by our ability to decrease overall product energy use as well. Through our efforts to improve energy efficiency, the average product energy use across all major
+product lines has declined by more than 70 percent since 2008.
+C12.2",418,2673,True,False
+Engagement,2022,Climate,engagement,86.0,C12.2,2.0,Do your suppliers have to meet climate-related requirements as part of your organization’s purchasing process?,"Yes, climate-related requirements are included in our supplier contracts
+C12.2a
+CDP
+Page
+ of 97
+86
+
+
+================================================================================
+PAGE 87
+================================================================================",19,270,True,False
+Engagement,2022,Climate,engagement,86.0,C12.2a,2.0,Provide details of the climate-related requirements that suppliers have to meet as part of your organization’s purchasing process and the compliance,"mechanisms in place.
+Climate-related requirement
+Climate-related disclosure through a non-public platform
+Description of this climate related requirement
+Apple is committed to respecting the highest standards of environmental conduct including climate change. Apple’s suppliers are required to use environmentally
+responsible practices wherever they make products or perform services for Apple, to operate in accordance with the principles and requirements, as applicable, in this
+Apple’s Supplier Code of Conduct (“Code”), and in full compliance with all Applicable Laws and Regulations.
+% suppliers by procurement spend that have to comply with this climate-related requirement
+100
+% suppliers by procurement spend in compliance with this climate-related requirement
+95
+Mechanisms for monitoring compliance with this climate-related requirement
+First-party verification
+Response to supplier non-compliance with this climate-related requirement
+Retain and engage
+Climate-related requirement
+Purchasing renewable energy
+Description of this climate related requirement
+Apple is committed to addressing climate change and increasing the use of renewable energy around the world. We transitioned to 100 percent renewable electricity in our
+offices, retail stores, and data centers in 2018. And in 2020, we took steps to be carbon neutral for our corporate emissions, including business travel and employee
+commute, and announced our ambitious goal to become carbon neutral for the entire life cycle of our products by 2030. To reach this target, we plan to transition our entire
+manufacturing supply chain — including material extraction, component manufacturing, and final product assembly — to 100 percent renewable electricity. We launched
+the Supplier Clean Energy Program in 2015 to help facilitate this transition to clean energy in our manufacturing supply chain. As of April 2022, 213 manufacturing partners
+in 25 countries have committed to 100 percent renewable energy for their Apple production. We’ve targeted carbon-intensive suppliers or those that represent a large
+portion of Apple’s direct spend with suppliers. Both large and small suppliers have committed to 100 percent renewable electricity for Apple production. Over 70 percent of
+companies on Apple’s Supplier List — those suppliers that make up 98 percent of Apple’s direct spend for materials, manufacturing, and assembly of our products
+worldwide — have committed to 100 percent renewable electricity (this corresponds to 68 percent of Apple's direct spend).
+% suppliers by procurement spend that have to comply with this climate-related requirement
+68
+% suppliers by procurement spend in compliance with this climate-related requirement
+68
+Mechanisms for monitoring compliance with this climate-related requirement
+Off-site third-party verification
+Response to supplier non-compliance with this climate-related requirement
+Retain and engage
+C12.3",409,2920,True,False
+Engagement,2022,Climate,engagement,87.0,C12.3,2.0,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?","Row 1
+Direct or indirect engagement that could influence policy, law, or regulation that may impact the climate
+Yes, we engage directly with policy makers
+Yes, we engage indirectly through trade associations
+Yes, we engage indirectly by funding other organizations whose activities may influence policy, law, or regulation that may significantly impact the climate
+Does your organization have a public commitment or position statement to conduct your engagement activities in line with the goals of the Paris Agreement?
+No, and we do not plan to have one in the next two years
+Attach commitment or position statement(s)
+<Not Applicable>
+Describe the process(es) your organization has in place to ensure that your engagement activities are consistent with your overall climate change strategy
+Apple’s Vice President of Environment, Policy and Social Initiatives, Lisa Jackson, oversees Apple’s worldwide governmental affairs team to ensure alignment of policy
+influencing activities with our climate change strategy. Ms. Jackson reviews all significant legislative, public policy, and communications initiatives related to climate and
+environment, as well as all substantive participation requests for environmental advocacy. Apple believes that its clear and forceful position on climate action—through
+direct communications to employees and the broader public from both Ms. Jackson and Apple’s CEO Tim Cook—leaves no ambiguity among its policy teams about Apple’s
+stance on climate change. This clear direction from leadership also enables a unified approach to climate action regardless of employees’ geographic location or business
+division. Apple works with various groups including those listed in C12.3, to drive U.S. state, federal, and foreign-government policies that support climate action, such as
+increased access to renewable energy. When deciding whether to join or maintain membership in a trade association (such as those select ones listed in 12.3b), that trade
+association’s position and activity on climate change is a factor Apple considers. If direct or indirect engagement activities become inconsistent with our overall climate
+change strategy, we may disengage. For example, in 2009, Apple resigned its membership at the U.S. Chamber of Commerce directly as a result of the Chamber's public
+statements opposing the regulation of GHG emissions and its opposition to climate change legislation.
+Primary reason for not engaging in activities that could directly or indirectly influence policy, law, or regulation that may impact the climate
+<Not Applicable>
+Explain why your organization does not engage in activities that could directly or indirectly influence policy, law, or regulation that may impact the climate
+<Not Applicable>
+CDP
+Page
+ of 97
+87
+
+
+================================================================================
+PAGE 88
+================================================================================
+
+C12.3a",413,2953,True,True
+Engagement,2022,Climate,engagement,88.0,C12.3a,2.0,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?","Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Energy Efficiency)
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+CEC EE Standards
+Policy, law, or regulation geographic coverage
+Sub-national
+Country/region the policy, law, or regulation applies to
+Other, please specify (California)
+Your organization’s position on the policy, law, or regulation
+Support with minor exceptions
+Description of engagement with policy makers
+We are engaged with the California Energy Commission to develop energy efficiency standards for computers and monitors. Our engagement centers on ensuring the
+energy efficiency standards that are being developed are strong, clear, and actionable. Through our efforts to improve energy efficiency, the average product energy use
+across all major product lines has declined by more than 70 percent since 2008. And Apple products are consistently ranked by ENERGY STAR, which sets specifications
+that typically reflect the 25 percent most energy-efficient devices on the market.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+Enhanced California energy efficiency standards for computers and monitors.
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Clean energy generation)
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Japan RE policies
+Policy, law, or regulation geographic coverage
+National
+Country/region the policy, law, or regulation applies to
+Japan
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Apple filed comments with the Japanese government, calling for the development of a renewable energy credit trading system better designed for market involvement and
+offering more detailed project data to accompany credits. Also, in Japan, we became the first of several multinationals to join the Japan Climate Leader’s Partnership, which
+aligns business objectives with environmental goals. Apple is an Executive Member and participates in Advisory Working groups. Apple supported JCLP and RE100 letters
+to the Government supporting more ambitious climate and energy targets. More recently, Apple is advocating for direct transactions of Non-Fossil Fuel Certificates (NFCs),
+and accelerated implementation of virtual power purchase agreements.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Clean energy generation)
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Vietnam Direct Power Purchase Pilot
+Policy, law, or regulation geographic coverage
+National
+Country/region the policy, law, or regulation applies to
+Viet Nam
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+In Vietnam, we advocated for government action to enable companies to purchase renewable energy.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Rollback of climate standards)
+CDP
+Page
+ of 97
+88
+
+
+================================================================================
+PAGE 89
+================================================================================
+
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Rollback of the EPA Clean Power Plan
+Policy, law, or regulation geographic coverage
+National
+Country/region the policy, law, or regulation applies to
+United States of America
+Your organization’s position on the policy, law, or regulation
+Oppose
+Description of engagement with policy makers
+Apple urged the United States Environmental Protection Agency (EPA) to not withdraw the Clean Power Plan, which would have reduced greenhouse gas emissions from
+the electricity sector. Apple filed briefs and spoke out against policies to withdraw the clean power plan.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+Retain existing Clean Power Plan
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Regulation of GHG emissions)
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Paris Agreement
+Policy, law, or regulation geographic coverage
+Global
+Country/region the policy, law, or regulation applies to
+<Not Applicable>
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Apple is a signatory of “America Is All In”, which supports the United States federal government in pursuing the newly announced national climate target of 50-52%
+emissions reductions by 2030. “We are all in” is a consortium of organizations engaging with the Biden administration on U.S. re-entry into the Paris Agreement.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Focus of policy, law, or regulation that may impact the climate
+Other, please specify (Clean energy generation)
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Korea Green premium, PPA rules
+Policy, law, or regulation geographic coverage
+National
+Country/region the policy, law, or regulation applies to
+Republic of Korea
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+We are engaged in Korea to improve transparency of the Green Premium auction and accelerate implementation of cost-effective PPA options.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Focus of policy, law, or regulation that may impact the climate
+Circular economy
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Basel Convention
+Policy, law, or regulation geographic coverage
+Global
+Country/region the policy, law, or regulation applies to
+<Not Applicable>
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Support policies to recycle and reuse material in support of Apple's goal to have products made of fully recycled material.
+CDP
+Page
+ of 97
+89
+
+
+================================================================================
+PAGE 90
+================================================================================
+
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Focus of policy, law, or regulation that may impact the climate
+Mandatory climate-related reporting
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+SEC rule
+Policy, law, or regulation geographic coverage
+National
+Country/region the policy, law, or regulation applies to
+United States of America
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Apple was one of the first company to publicly support the proposal of a rule to require disclose of carbon emissions by the SEC.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+C12.3b",1290,9074,True,False
+Engagement,2022,Climate,engagement,90.0,C12.3b,2.0,"Provide details of the trade associations your organization engages with which are likely to take a position on any policy, law or regulation that may","impact the climate.
+Trade association
+Advanced Energy Economy (AEE)
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+AEE is an association of businesses working to make energy secure, clean, and affordable. Its mission is to transform public policy to enable rapid growth of “advanced
+energy” companies. Advanced energy encompasses a broad range of products and services that constitute the best available technologies to meet energy needs today and
+tomorrow—these include energy efficiency, demand response, natural gas electric generation, solar, wind, hydro, nuclear, electric vehicles, biofuels, and smart grid. AEE’s
+vision is of a prosperous world that runs on secure, clean, affordable energy. For more information, please visit aee.net
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (American Council for an Energy-Efficient Economy (ACEEE))
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+The ACEEE is a nonprofit research organization, develops transformative policies to reduce energy waste and combat climate change. With independent analysis, ACEEE
+aims to build a vibrant and equitable economy - one that uses energy more productivity, reduces costs, protects the environment, and promotes the health, safety, and well-
+being of everyone.
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Japan Climate Leadership Partners (JCLP))
+CDP
+Page
+ of 97
+90
+
+
+================================================================================
+PAGE 91
+================================================================================
+
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+JCLP advocates that companies should work aggressively to decarbonize their operations, and should speak up on climate policy. It is a coalition of Japanese companies,
+and companies that do business in Japan. For more information, please visit https://japan-clp.jp/en
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Information Technology Industry Council)
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+The Information Technology Industry Council (ITI) has a clear position supporting innovation leading to increased energy efficiency and the promotion of clean, renewable
+energy sources, as indicated on their website (https://www.itic.org/policy/energy): “ITI and our members seek to continuously improve the energy efficiency landscape in the
+U.S. and globally to leverage energy-efficient technologies. ITI works on behalf of our member companies to advocate for policies that advance both intelligent efficiency
+and product efficiency…” On energy efficiency, ITI unites the tech sector and the NGO community to advance policies that drive sustainable economic growth through
+technology-enabled energy and product efficiency innovation. ITI works proactively with the Environmental Protection Agency as an active partner in and advisor to the
+ENERGY STAR program. Our position and their positions are in alignment; we are not attempting to influence their position.
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+Trade association
+BusinessEurope
+Is your organization’s position on climate change consistent with theirs?
+Mixed
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+BusinessEurope represents national business federations who are their direct members. They work across all policy areas affecting their members. “BusinessEurope is
+committed to and aware of the challenges that climate change presents as well as the impacts of human activities. This is why BusinessEurope highly welcomed the Paris
+Agreement, which reflects the long-term objective of limiting global warming below 2°C.”
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Digital Europe)
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+DIGITALEUROPE is convinced that digital technologies are key enablers for attaining the sustainability goals of the European Green Deal and contributing to the Paris
+Agreement and United Nations Sustainable Development Goals (SDGs).
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+CDP
+Page
+ of 97
+91
+
+
+================================================================================
+PAGE 92
+================================================================================
+
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Clean Energy Buyers Association)
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+CEBA is a membership association for energy customers seeking to procure clean energy across the U.S. CEBA’s aspiration is to achieve a 90% carbon-free U.S.
+electricity system by 2030 and to cultivate a global community of energy customers driving clean energy.
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (AmCham EU)
+Is your organization’s position on climate change consistent with theirs?
+Consistent
+Has your organization influenced, or is your organization attempting to influence their position?
+We are not attempting to influence their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+AmchamEU represent companies that are already researching, developing and investing in low-carbon solutions and technologies. AmchamEU has advocated for a stable
+and predictable framework for investments to encourage and sustain these efforts. AmchamEU believes the Paris Agreement provides clear goals as well as a balanced
+and cost-efficient approach to reducing emissions.
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+Trade association
+Business Roundtable
+Is your organization’s position on climate change consistent with theirs?
+Mixed
+Has your organization influenced, or is your organization attempting to influence their position?
+We are attempting to influence them to change their position
+State the trade association’s position on climate change, explain where your organization’s position differs, and how you are attempting to influence their
+position (if applicable)
+Business Roundtable is an association of chief executive officers of America’s leading companies working to promote a thriving US economy and expanded opportunity for
+all Americans through sound public policy. Business Roundtable believes corporations should lead by example, support sound public policies and drive innovation needed
+to address climate change.
+Funding figure your organization provided to this trade association in the reporting year, if applicable (currency as selected in C0.4) (optional)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+No, we have not evaluated
+C12.3c
+CDP
+Page
+ of 97
+92
+
+
+================================================================================
+PAGE 93
+================================================================================",1676,12225,True,False
+Engagement,2022,Climate,engagement,92.0,C12.3c,2.0,"Provide details of the funding you provided to other organizations in the reporting year whose activities could influence policy, law, or regulation that","may impact the climate.
+Type of organization
+Non-Governmental Organization (NGO) or charitable organization
+State the organization to which you provided funding
+Ceres
+Funding figure your organization provided to this organization in the reporting year (currency as selected in C0.4)
+50000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+Ceres works with leading businesses to make the financial business case for sustainability. As members of their Company Network we provide information and support, and
+help drive state and federal action on climate change. We collaborate with other companies and participate in Ceres-driven advocacy. For more information, visit
+ceres.org/networks/ceres-company-network
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Type of organization
+Non-Governmental Organization (NGO) or charitable organization
+State the organization to which you provided funding
+World Business Council for Sustainable Development (WBCSD)
+Funding figure your organization provided to this organization in the reporting year (currency as selected in C0.4)
+94000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+As members of WBCSD, we engage with impactful coalitions and networks that create advocacy inputs for common policy asks, and enabling the adoption of standards
+and tools. WBCSD mobilizes its members to create the scale needed to transform their businesses and value chains to achieve Net Zero by 2050. For more information,
+visit wbcsd.org/Imperatives/Climate-Action
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Type of organization
+Non-Governmental Organization (NGO) or charitable organization
+State the organization to which you provided funding
+RE100
+Funding figure your organization provided to this organization in the reporting year (currency as selected in C0.4)
+15000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+As a RE100 Member and Advisory Committee member, we engage with local and national governments to accelerate the adoption of renewable electricity solutions. We
+work RE100 to enact policy measures that support corporate sourcing of renewable electric and creates a competitive market for businesses to buy renewables. For more
+information, visit there100.org
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+C12.4",403,2712,True,False
+Engagement,2022,Climate,engagement,93.0,C12.4,2.0,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places,"other than in your CDP response? If so, please attach the publication(s).
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Apple_2022_ProxyStatement.pdf
+Page/Section reference
+Pages 2, 16, 18, 39
+Content elements
+Strategy
+Emission targets
+Other metrics
+Comment
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+CDP
+Page
+ of 97
+93
+
+
+================================================================================
+PAGE 94
+================================================================================
+
+Apple_2021_10K.pdf
+Page/Section reference
+Pages 7, 14
+Content elements
+Risks & opportunities
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_Environmental_Progress_Report_2022.pdf
+Page/Section reference
+All
+Content elements
+Governance
+Strategy
+Risks & opportunities
+Emissions figures
+Emission targets
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_SR_2022_Progress_Report.pdf
+Page/Section reference
+Pages 7, 10, 11, 32-34, 74-89
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+2022_Apple_ESG_Report.pdf
+Page/Section reference
+Pages 12-21
+Content elements
+Governance
+Emissions figures
+Other metrics
+Comment
+Publication
+In voluntary communications
+Status
+Complete
+Attach the document
+Apple-Supplier-Code-of-Conduct-and-Supplier-Responsibility-Standards.pdf
+Page/Section reference
+Pages 38-40, 66- 83
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+CDP
+Page
+ of 97
+94
+
+
+================================================================================
+PAGE 95
+================================================================================
+
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+iPhone_13_Pro_Max_PER_Sept2021.pdf
+Page/Section reference
+All
+Content elements
+Strategy
+Emissions figures
+Other metrics
+Comment
+We publish product environmental reports at the launch of each product. These includes the carbon footprint of the product, as well as descriptions of other environmental
+features of the product. These are available here: https://www.apple.com/environment
+C15. Biodiversity
+C15.1",244,2348,True,False
+Engagement,2023,Climate,engagement,120.0,C12.1,2.0,Do you engage with your value chain on climate-related issues?,"Yes, our suppliers
+C12.1a
+CDP
+Page
+ of 133
+120
+
+
+================================================================================
+PAGE 121
+================================================================================",13,219,True,False
+Engagement,2023,Climate,engagement,120.0,C12.1a,2.0,Provide details of your climate-related supplier engagement strategy.,"Type of engagement
+Innovation & collaboration (changing markets)
+Details of engagement
+Collaborate with suppliers on innovative business models to source renewable energy
+% of suppliers by number
+100
+% total procurement spend (direct and indirect)
+85
+% of supplier-related Scope 3 emissions as reported in C6.5
+Rationale for the coverage of your engagement
+The manufacturing of our products represent the most significant source of Apple’s emissions (about 65% in FY22), per our comprehensive carbon footprint. That is why
+we’ve engaged deeply with our suppliers to reduce our footprint from manufacturing, with a focus on energy use and material selection. Through these programs, we’ve
+engaged 100% Apple-managed direct suppliers. This pool of suppliers extends beyond our top suppliers by spend, to 100% suppliers with whom we directly contract in the
+manufacturing of Apple products. The Apple Supplier Code of Conduct requires all Apple suppliers to report their emissions and their reduction targets. Apple suppliers sign
+and are required to uphold the provisions set forth in the Apple Supplier Code of Conduct and associated Supplier Responsibility Standards. As part of Apple’s supplier
+engagement, we are partnering with our worldwide supply chain to urge accelerated action to achieve carbon neutrality for their Apple-related corporate operations. Apple
+requires reporting on progress toward these goals — specifically Scope 1 & 2 emissions reductions related to our production — and will track and audit annual progress.
+Apple will partner with suppliers that are working with urgency and making measurable progress toward decarbonization.
+Our Supplier Energy Efficiency Program launched a supplier energy training program to increase the suppliers’ awareness of energy conservation and to stimulate energy
+efficiency improvement activities. Apple conducts energy audits to identify energy saving opportunities and offers technical assistance. And we developed and shared a
+supplier GHG emission inventory reporting tool with all of Apple-managed supplier facilities. This tool helps suppliers calculate their Scope 1 & 2 emissions. For the energy
+that's needed, our Supplier Clean Energy Program (CEP) helps suppliers transition to renewable energy through a combination of direct engagement and online resources.
+The program’s Clean Energy portal of resources is available to all our suppliers, while suppliers who commit to addressing 100% of their global manufacturing footprint for
+Apple become official CEP participants. We've also worked with suppliers on material selection -- including material innovation, switching to aluminum smelted using
+renewable sources of electricity, and transitioning to recycled materials.
+Impact of engagement, including measures of success
+Our threshold of success across our supplier engagement is represented by positive annual progress in the number of suppliers engaged, energy savings, and use of clean
+energy which supports our goal to transition our manufacturing supply chain to 100 percent renewable energy and reaching carbon neutrality for our entire carbon footprint
+by FY2030. Each year, participants of the Supplier Clean Energy Program (CEP) are asked to update their annual renewable energy information and progress to date, and
+this information is then verified through third party assurances; this allows us to track suppliers’ progress towards powering 100 percent of their Apple production with
+renewable energy. We measure clean energy participation based on the number of suppliers in our program and the total clean energy generated per year — and consider
+annual increases in these programs as success. To-date, over 250 suppliers — an increase from 213 since FY2021— have committed to procuring 100 percent clean
+energy for their Apple-related load, and even more have engaged with the CEP. The renewable energy already online generated 23.7M MWh of clean energy in FY2022
+(up from 18.1M MWh in FY2021), avoiding 17.4M MT of carbon emissions in our supply chain (up from 13.9M MT in FY2021). The CEP has over 20 GW of clean energy
+commitments — up from nearly 16 GW in FY21.
+Regarding energy efficiency, we measure success based on level of engagement in our program and reduction in energy savings. Suppliers engaged in our program saved
+more than 1.6B KWh of electricity through efficiency efforts (up from 1.15M MWh in FY21).
+Comment
+C12.2",666,4419,True,False
+Engagement,2023,Climate,engagement,121.0,C12.2,2.0,Do your suppliers have to meet climate-related requirements as part of your organization’s purchasing process?,"Yes, climate-related requirements are included in our supplier contracts
+C12.2a
+CDP
+Page
+ of 133
+121
+
+
+================================================================================
+PAGE 122
+================================================================================",19,273,True,False
+Engagement,2023,Climate,engagement,121.0,C12.2a,2.0,Provide details of the climate-related requirements that suppliers have to meet as part of your organization’s purchasing process and the compliance,"mechanisms in place.
+Climate-related requirement
+Climate-related disclosure through a non-public platform
+Description of this climate related requirement
+Apple is committed to respecting the highest standards of environmental conduct including climate change. Apple’s suppliers are required to use environmentally
+responsible practices wherever they make products or perform services for Apple, to operate in accordance with the principles and requirements, as applicable, in this
+Apple’s Supplier Code of Conduct (“Code”), and in full compliance with all Applicable Laws and Regulations.
+Apple Supplier Code of Conduct assessments, including surprise assessments, are conducted globally. In FY2022, our supply chain’s average assessment performance in
+the environmental category was 96 percent. Supplier assessment scores are reflective of a supplier’s performance at the time of assessment.
+% suppliers by procurement spend that have to comply with this climate-related requirement
+100
+% suppliers by procurement spend in compliance with this climate-related requirement
+96
+Mechanisms for monitoring compliance with this climate-related requirement
+First-party verification
+Off-site third-party verification
+Response to supplier non-compliance with this climate-related requirement
+Retain and engage
+Climate-related requirement
+Purchasing renewable energy
+Description of this climate related requirement
+Apple is committed to addressing climate change and increasing the use of renewable energy around the world. We transitioned to 100 percent renewable electricity in our
+offices, retail stores, and data centers in 2018. And in 2020, we took steps to be carbon neutral for our corporate emissions, including business travel and employee
+commute, and announced our ambitious goal to become carbon neutral for the entire life cycle of our products by fiscal year 2030. To reach this target, we plan to transition
+our entire manufacturing supply chain — including material extraction, component manufacturing, and final product assembly — to 100 percent renewable electricity. To
+help facilitate this transition to clean energy in our manufacturing supply chain, we launched the Supplier Clean Energy Program in 2015. We’ve targeted carbon-intensive
+suppliers or those that represent a large portion of Apple’s direct spend with suppliers. As of April 2023, over 250 manufacturing partners in 28 countries have committed to
+100 percent renewable energy for their Apple production, which corresponds to over 85 percent of Apple's direct spend for materials, manufacturing, and assembly of our
+products worldwide.
+% suppliers by procurement spend that have to comply with this climate-related requirement
+85
+% suppliers by procurement spend in compliance with this climate-related requirement
+85
+Mechanisms for monitoring compliance with this climate-related requirement
+First-party verification
+On-site third-party verification
+Response to supplier non-compliance with this climate-related requirement
+Retain and engage
+C12.3
+CDP
+Page
+ of 133
+122
+
+
+================================================================================
+PAGE 123
+================================================================================",424,3219,True,False
+Engagement,2023,Climate,engagement,122.0,C12.3,2.0,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?","Row 1
+External engagement activities that could directly or indirectly influence policy, law, or regulation that may impact the climate
+Yes, we engage directly with policy makers
+Yes, our membership of/engagement with trade associations could influence policy, law, or regulation that may impact the climate
+Yes, we fund organizations or individuals whose activities could influence policy, law, or regulation that may impact the climate
+Does your organization have a public commitment or position statement to conduct your engagement activities in line with the goals of the Paris Agreement?
+Yes
+Attach commitment or position statement(s)
+Apple_Environmental_Progress_Report_2023.pdf
+Describe the process(es) your organization has in place to ensure that your external engagement activities are consistent with your climate commitments and/or
+climate transition plan
+Apple’s Vice President of Environment, Policy and Social Initiatives, Lisa Jackson, oversees Apple’s worldwide governmental affairs team to ensure alignment of policy
+influencing activities with our climate change strategy. Ms. Jackson reviews all significant legislative, public policy, and communications initiatives related to climate and
+environment, as well as all substantive participation requests for environmental advocacy. Apple believes that its clear and forceful position on climate action—through
+direct communications to employees and the broader public from both Ms. Jackson and Apple’s CEO Tim Cook—leaves no ambiguity among its policy teams about Apple’s
+stance on climate change. This clear direction from leadership also enables a unified approach to climate action regardless of employees’ geographic location or business
+division. Apple works with various groups including those listed in C12.3, to drive U.S. state, federal, and foreign-government policies that support climate action, such as
+increased access to renewable energy. When deciding whether to join or maintain membership in a trade association (such as those select ones listed in 12.3b), that trade
+association’s position and activity on climate change is a factor Apple considers. If direct or indirect engagement activities become inconsistent with our overall climate
+change strategy, we may disengage. For example, in 2009, Apple resigned its membership at the U.S. Chamber of Commerce directly as a result of the Chamber's public
+statements opposing the regulation of GHG emissions and its opposition to climate change legislation.
+Primary reason for not engaging in activities that could directly or indirectly influence policy, law, or regulation that may impact the climate
+<Not Applicable>
+Explain why your organization does not engage in activities that could directly or indirectly influence policy, law, or regulation that may impact the climate
+<Not Applicable>
+C12.3a",403,2837,True,True
+Engagement,2023,Climate,engagement,123.0,C12.3a,2.0,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?","Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Japan RE policies
+Category of policy, law, or regulation that may impact the climate
+Climate change mitigation
+Focus area of policy, law, or regulation that may impact the climate
+Other, please specify  (Clean energy generation)
+Policy, law, or regulation geographic coverage
+National
+Country/area/region the policy, law, or regulation applies to
+Japan
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Apple is calling for the development of a renewable energy credit trading system better designed for market involvement and offering more detailed project data to
+accompany credits. Also, in Japan, we became the first of several multinationals to join the Japan Climate Leader’s Partnership, which aligns business objectives with
+environmental goals. Apple is an Executive Member and participates in Advisory Working groups. Apple supported JCLP and RE100 letters to the Government supporting
+more ambitious climate and energy targets, and greater accountability on emissions impacts of different energy solutions. More recently, Apple is advocating for direct
+transactions of Non-Fossil Fuel Certificates (NFCs), and accelerated implementation of virtual power purchase agreements, streamlining to avoid permitting and regulatory
+delays, ambitious carbon pricing, alignment with 1.5C pathway, and accelerated expansion of RE in Japan.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+There are several areas mentioned, and the overall goal is to increase RE supply and decrease emissions in Japan. The policies, if improved, will help suppliers access
+more RE, that is more cost-competitive. This supports efforts for the supply chain to transition to 100% RE, in line with Apple's carbon neutrality plan.
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Viet Nam Direct Power Purchase Pilot
+Category of policy, law, or regulation that may impact the climate
+Climate change mitigation
+Focus area of policy, law, or regulation that may impact the climate
+Other, please specify  (Clean energy generation)
+Policy, law, or regulation geographic coverage
+National
+CDP
+Page
+ of 133
+123
+
+
+================================================================================
+PAGE 124
+================================================================================
+
+Country/area/region the policy, law, or regulation applies to
+Viet Nam
+Your organization’s position on the policy, law, or regulation
+Support with minor exceptions
+Description of engagement with policy makers
+In Viet Nam, we advocated for government action to enable companies to purchase renewable energy. We are part of Asia Clean Energy Coalition, which also supports
+launch of DPPA in Viet Nam, and we are part of US ASEAN Business Council, where we have encouraged the association to take a position more in line with Viet Nam's
+net zero commitment.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+We support a design that takes into account interest of all parties, setting a transparent pricing mechanism that is cost competitive.
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+While this pilot scheme is not central to the achievement of our carbon neutrality plan by fiscal year 2030, it does support our plan by creating necessary mechanisms --
+enabling the transition to 100 percent renewable energy. Without such a mechanism, it could be difficult for suppliers to procure renewables in Vietnam.
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Korea Green premium, PPA rules
+Category of policy, law, or regulation that may impact the climate
+Climate change mitigation
+Focus area of policy, law, or regulation that may impact the climate
+Other, please specify  (Clean energy generation)
+Policy, law, or regulation geographic coverage
+National
+Country/area/region the policy, law, or regulation applies to
+Republic of Korea
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+We are engaged in Korea to improve transparency of the Green Premium auction and accelerate implementation of cost-effective PPA options.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+While this policy is not central to the achievement of our carbon neutrality goal by fiscal year 2030, this policy supports our goal through the accelerated implementation of
+cost-effective procurement mechanisms in the Republic of Korea, reducing difficulty for our suppliers in the procurement of 100 percent renewable energy.
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and Their Disposal (Basel Convention)
+Category of policy, law, or regulation that may impact the climate
+Low-carbon products and services
+Focus area of policy, law, or regulation that may impact the climate
+Circular economy
+Policy, law, or regulation geographic coverage
+Global
+Country/area/region the policy, law, or regulation applies to
+<Not Applicable>
+Your organization’s position on the policy, law, or regulation
+Support with minor exceptions
+Description of engagement with policy makers
+Support policies to recycle and reuse material in support of Apple's ambition to make all products from recycled or renewable materials.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+Support improvements to the Basel Convention that maintain critical environmental and community protections while enabling the more efficient global movement of
+material for recycling to best in class facilities.
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+Using more recycled content helps minimize the overall resource footprint supporting our products, which helps achieve our carbon neutrality goals. The Basel Convention
+plays an important role in enabling more material recycling and more recycled material in the supply chain.
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Transmission Interconnection Updates
+Category of policy, law, or regulation that may impact the climate
+Low-carbon products and services
+CDP
+Page
+ of 133
+124
+
+
+================================================================================
+PAGE 125
+================================================================================
+
+Focus area of policy, law, or regulation that may impact the climate
+Other, please specify  (Updating interconnection processes to get renewable electricity on the grid more quickly)
+Policy, law, or regulation geographic coverage
+National
+Country/area/region the policy, law, or regulation applies to
+United States of America
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Apple submitted a comment to the Federal Energy Regulatory Commission supporting the Notice of Proposed Rulemaking they put out with proposed modifications to the
+interconnection queue process.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+While this policy is not central to the achievement of our carbon neutrality goal by fiscal year 2030, this policy supports our goal by improving the time it takes to connect
+renewable energy to the grid, thus accelerating grid decarbonization overall.
+Specify the policy, law, or regulation on which your organization is engaging with policy makers
+Paris Agreement
+Category of policy, law, or regulation that may impact the climate
+Climate change mitigation
+Focus area of policy, law, or regulation that may impact the climate
+Other, please specify  (Regulation of GHG emissions)
+Policy, law, or regulation geographic coverage
+Global
+Country/area/region the policy, law, or regulation applies to
+<Not Applicable>
+Your organization’s position on the policy, law, or regulation
+Support with no exceptions
+Description of engagement with policy makers
+Through Race to Zero and America is All In, we’re tracking our shared commitment to support the Paris Agreement and efforts to achieve robust near-term emissions
+targets. Apple is also actively supporting the Asia Clean Energy Coalition — launched in 2022 at COP27 — to support accelerated corporate renewable electricity
+procurement in Asia, and the First Movers Coalition, a global initiative harnessing the purchasing power of companies to decarbonize seven “hard to abate” industrial
+sectors that currently account for 30 percent of global emissions according to WEF, also a key part of the corporate efforts at COP27.
+Details of exceptions (if applicable) and your organization’s proposed alternative approach to the policy, law or regulation
+<Not Applicable>
+Have you evaluated whether your organization’s engagement on this policy, law, or regulation is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Please explain whether this policy, law or regulation is central to the achievement of your climate transition plan and, if so, how?
+While no singular policy, law, or regulation is central to the achievement of our plan, the Paris Agreement aligns to our commitment to achieving carbon neutrality across our
+entire value chain by 2030 — reducing emissions by 75 percent compared with 2015 and balancing the residual emissions with high-quality carbon removal.
+C12.3b",1674,11442,True,False
+Engagement,2023,Climate,engagement,125.0,C12.3b,2.0,"Provide details of the trade associations your organization is a member of, or engages with, which are likely to take a position on any policy, law or","regulation that may impact the climate.
+Trade association
+Other, please specify (Advanced Energy United (AEU))
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+AEU is an association of businesses working to make energy secure, clean, and affordable by educating, engaging, and advocating for policies that allow its member
+companies to compete to repower our economy with 100% clean energy. Its mission is to accelerate the transition to 100% clean energy in the United States, and strives to
+achieve this goal by working with decision makers at every level of government as well as regulators of energy markets. Advanced Energy United encompasses a broad
+range of products and services that constitute the best available technologies to meet energy needs today and tomorrow—these include energy efficiency, demand
+response, natural gas electric generation, solar, wind, hydro, nuclear, electric vehicles, biofuels, and smart grid. AEU’s vision is of a prosperous world that runs on secure,
+clean, affordable energy. For more information, please visit advancedenergyunited.org/about
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+CDP
+Page
+ of 133
+125
+
+
+================================================================================
+PAGE 126
+================================================================================
+
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (American Council for an Energy-Efficient Economy (ACEEE))
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+The ACEEE is a nonprofit research organization, that develops transformative policies to reduce energy waste and combat climate change. With independent analysis,
+ACEEE aims to build a vibrant and equitable economy - one that uses energy more productively, reduces costs, protects the environment, and promotes the health, safety,
+and well-being of everyone.
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Japan Climate Leadership Partners (JCLP))
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+JCLP advocates that companies should work aggressively to decarbonize their operations, and should speak up on climate policy. It is a coalition of Japanese companies,
+and companies that do business in Japan. For more information, please visit https://japan-clp.jp/en
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Information Technology Industry Council)
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+The Information Technology Industry Council (ITI) has a clear position supporting innovation leading to increased energy efficiency and the promotion of clean, renewable
+energy sources, as indicated on their website (https://www.itic.org/policy/energy): “ITI and our members seek to continuously improve the energy efficiency landscape in the
+U.S. and globally to leverage energy-efficient technologies. ITI works on behalf of our member companies to advocate for policies that advance both intelligent efficiency
+and product efficiency…” On energy efficiency, ITI unites the tech sector and the NGO community to advance policies that drive sustainable economic growth through
+technology-enabled energy and product efficiency innovation. ITI works proactively with the Environmental Protection Agency as an active partner in and advisor to the
+ENERGY STAR program. Our position and their positions are in alignment; we are not attempting to influence their position.
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+BusinessEurope
+Is your organization’s position on climate change policy consistent with theirs?
+Mixed
+Has your organization attempted to influence their position in the reporting year?
+Yes, we decided to terminate our membership within the next two years
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+BusinessEurope represents national business federations who are their direct members. They work across all policy areas affecting their members. “BusinessEurope is
+committed to and aware of the challenges that climate change presents as well as the impacts of human activities. This is why BusinessEurope highly welcomed the Paris
+Agreement, which reflects the long-term objective of limiting global warming below 2°C.”
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+CDP
+Page
+ of 133
+126
+
+
+================================================================================
+PAGE 127
+================================================================================
+
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (DigitalEurope)
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+DIGITALEUROPE is convinced that digital technologies are key enablers for attaining the sustainability goals of the European Green Deal and contributing to the Paris
+Agreement and United Nations Sustainable Development Goals (SDGs).
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (Clean Energy Buyers Association (CEBA))
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+CEBA is a membership association for energy customers seeking to procure clean energy across the U.S. CEBA’s aspiration is to achieve a 90% carbon-free U.S.
+electricity system by 2030 and to cultivate a global community of energy customers driving clean energy.
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Other, please specify (AmCham EU)
+Is your organization’s position on climate change policy consistent with theirs?
+Consistent
+Has your organization attempted to influence their position in the reporting year?
+No, we did not attempt to influence their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+Amcham EU represent companies that are already researching, developing and investing in low-carbon solutions and technologies. Amcham EU has advocated for a stable
+and predictable framework for investments to encourage and sustain these efforts. Amcham EU believes the Paris Agreement provides clear goals as well as a balanced
+and cost-efficient approach to reducing emissions
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Trade association
+Business Roundtable
+Is your organization’s position on climate change policy consistent with theirs?
+Mixed
+Has your organization attempted to influence their position in the reporting year?
+Yes, we attempted to influence them but they did not change their position
+Describe how your organization’s position is consistent with or differs from the trade association’s position, and any actions taken to influence their position
+Business Roundtable is an association of chief executive officers of America’s leading companies working to promote a thriving US economy and expanded opportunity for
+all Americans through sound public policy. Business Roundtable believes corporations should lead by example, support sound public policies and drive innovation needed
+to address climate change. Apple actively engages with BRT staff and tries to influence the positions that the trade association takes so that they are more aligned with
+Apple's position on climate change.
+Funding figure your organization provided to this trade association in the reporting year (currency as selected in C0.4)
+Describe the aim of your organization’s funding
+<Not Applicable>
+CDP
+Page
+ of 133
+127
+
+
+================================================================================
+PAGE 128
+================================================================================
+
+Have you evaluated whether your organization’s engagement with this trade association is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+C12.3c",1738,12368,True,False
+Engagement,2023,Climate,engagement,128.0,C12.3c,2.0,"Provide details of the funding you provided to other organizations or individuals in the reporting year whose activities could influence policy, law, or","regulation that may impact the climate.
+Type of organization or individual
+Non-Governmental Organization (NGO) or charitable organization
+State the organization or individual to which you provided funding
+Ceres
+Funding figure your organization provided to this organization or individual in the reporting year (currency as selected in C0.4)
+50000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+Ceres works with leading businesses to make the financial business case for sustainability. As members of their Company Network we provide information and support, and
+help drive state and federal action on climate change. We collaborate with other companies and participate in Ceres-driven advocacy. For more information, visit
+ceres.org/networks/ceres-company-network
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Type of organization or individual
+Non-Governmental Organization (NGO) or charitable organization
+State the organization or individual to which you provided funding
+World Business Council for Sustainable Development (WBCSD)
+Funding figure your organization provided to this organization or individual in the reporting year (currency as selected in C0.4)
+115000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+As members of WBCSD, we engage with impactful coalitions and networks that create advocacy inputs for common policy asks, and enabling the adoption of standards
+and tools. WBCSD mobilizes its members to create the scale needed to transform their businesses and value chains to achieve Net Zero by 2050. For more information,
+visit wbcsd.org/Imperatives/Climate-Action.
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Type of organization or individual
+Non-Governmental Organization (NGO) or charitable organization
+State the organization or individual to which you provided funding
+RE100
+Funding figure your organization provided to this organization or individual in the reporting year (currency as selected in C0.4)
+18000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+As a RE100 Member and Advisory Committee member, we engage with local and national governments to accelerate the adoption of renewable electricity solutions. We
+work RE100 to enact policy measures that support corporate sourcing of renewable electricity and creates a competitive market for businesses to buy renewables. For
+more information, visit there100.org
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+Type of organization or individual
+Non-Governmental Organization (NGO) or charitable organization
+State the organization or individual to which you provided funding
+Asia Clean Energy Coalition (ACEC)
+Funding figure your organization provided to this organization or individual in the reporting year (currency as selected in C0.4)
+20000
+Describe the aim of this funding and how it could influence policy, law or regulation that may impact the climate
+As a Member and Advisory Committee member, we engage through ACEC with national governments to accelerate the adoption of renewable electricity solutions. We
+work to enact policy measures that support corporate sourcing of renewable electric and creates a competitive market for businesses to buy renewables.
+Have you evaluated whether this funding is aligned with the goals of the Paris Agreement?
+Yes, we have evaluated, and it is aligned
+C12.4",557,3750,True,False
+Engagement,2023,Climate,engagement,128.0,C12.4,2.0,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places,"other than in your CDP response? If so, please attach the publication(s).
+CDP
+Page
+ of 133
+128
+
+
+================================================================================
+PAGE 129
+================================================================================
+
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+Apple_2023_ProxyStatement.pdf
+Page/Section reference
+Pages 10, 22, 24, 50
+Content elements
+Strategy
+Emissions figures
+Other metrics
+Comment
+Publication
+In mainstream reports
+Status
+Complete
+Attach the document
+2022_Apple-10-K.pdf
+Page/Section reference
+Pages 5, 13, 14
+Content elements
+Risks & opportunities
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_Environmental_Progress_Report_2023.pdf
+Page/Section reference
+All
+Content elements
+Governance
+Strategy
+Risks & opportunities
+Emissions figures
+Emission targets
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+iPhone_14_iPhone_14_Plus_PER_Sept2022.pdf
+Page/Section reference
+All
+Content elements
+Strategy
+Emissions figures
+Emission targets
+Other metrics
+Comment
+We publish product environmental reports at the launch of each product. These includes the carbon footprint of the product, as well as descriptions of other environmental
+features of the product. These are available on our environmental website: https://www.apple.com/environment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+Apple_SR_2023_Progress_Report-compressed.pdf
+CDP
+Page
+ of 133
+129
+
+
+================================================================================
+PAGE 130
+================================================================================
+
+Page/Section reference
+Pages 6, 53-54, 62-90
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Emission targets
+Other metrics
+Comment
+Publication
+In voluntary sustainability report
+Status
+Complete
+Attach the document
+FY23-Supplier-Code-of-Conduct-and-Supplier-Responsibility-Standards.pdf
+Page/Section reference
+Pages 3-4, 56-60, 89-109
+Content elements
+Strategy
+Risks & opportunities
+Emissions figures
+Other metrics
+Comment
+C12.5",226,2210,True,False
+Engagement,2023,Climate,engagement,130.0,C12.5,2.0,"Indicate the collaborative frameworks, initiatives and/or commitments related to environmental issues for which you are a signatory/member.","Environmental
+collaborative
+framework, initiative
+and/or commitment
+Describe your organization’s role within each framework, initiative and/or commitment
+Row
+1
+RE100
+The B Team
+We Are Still In
+We Mean Business
+World Business Council
+for Sustainable
+Development
+(WBCSD)
+Apple is committed to achieving clear impact across our environmental goals — and beyond our footprint as a company. This is urgent work that we can’t do without others. This
+means working with our partners, learning from their feedback, and providing support where we can make a difference. We aim to effect positive change within and beyond our
+operations and supply chain. And we respond to the world around us by looking for opportunities where our leadership can impact policies, industries, and communities in a
+transformative way.
+C15. Biodiversity
+C15.1",126,830,True,True
+Engagement,2024,Corporate,engagement,10.0,1.24.3,3.0,Highest supplier tier mapped,"Select from:
+☑ Tier 1 suppliers",6,31,True,True
+Engagement,2024,Corporate,engagement,10.0,1.24.4,3.0,Highest supplier tier known but not mapped,"Select from:
+☑ Tier 4+ suppliers",6,32,True,True
+Engagement,2025,Corporate,engagement,9.0,1.24.3,3.0,Highest supplier tier mapped,"Select from:
+☑Tier 1 suppliers",5,30,True,True
+Engagement,2025,Corporate,engagement,9.0,1.24.4,3.0,Highest supplier tier known but not mapped,"Select from:
+☑Tier 2 suppliers",5,30,True,True

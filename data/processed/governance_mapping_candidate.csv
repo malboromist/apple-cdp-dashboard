@@ -1,0 +1,117 @@
+Year,Questionnaire,Page,Section,Question_ID,Level,Question
+2019,Climate,1,Governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2019,Climate,2,Governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2019,Climate,2,Governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2019,Climate,2,Governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2019,Climate,2,Governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2019,Climate,2,Governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2019,Climate,3,Governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2019,Climate,42,Engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2019,Climate,42,Engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2019,Climate,43,Engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2019,Climate,44,Engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2019,Climate,45,Engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2020,Climate,1,Governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2020,Climate,2,Governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2020,Climate,2,Governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2020,Climate,2,Governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2020,Climate,2,Governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2020,Climate,2,Governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2020,Climate,3,Governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2020,Climate,43,Engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2020,Climate,43,Engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2020,Climate,43,Engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2020,Climate,45,Engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2020,Climate,45,Engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2021,Climate,1,Governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2021,Climate,2,Governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2021,Climate,2,Governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2021,Climate,2,Governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2021,Climate,2,Governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2021,Climate,2,Governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2021,Climate,3,Governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2021,Climate,41,Engagement,C12.3,2,Do you engage in activities that could either directly or indirectly influence public policy on climate-related issues through any of the following?
+2021,Climate,41,Engagement,C12.3a,2,On what issues have you been engaging directly with policy makers?
+2021,Climate,42,Engagement,C12.3b,2,Are you on the board of any trade associations or do you provide funding beyond membership?
+2021,Climate,43,Engagement,C12.3f,2,What processes do you have in place to ensure that all of your direct and indirect activities that influence policy are consistent with your overall climate
+2021,Climate,43,Engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2022,Climate,2,Governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2022,Climate,2,Governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2022,Climate,2,Governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2022,Climate,2,Governance,C1.1d,2,Does your organization have at least one board member with competence on climate-related issues?
+2022,Climate,2,Governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2022,Climate,2,Governance,C1.2a,2,"Describe where in the organizational structure this/these position(s) and/or committees lie, what their associated responsibilities are, and how climate-"
+2022,Climate,3,Governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2022,Climate,3,Governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2022,Climate,87,Engagement,C12.3,2,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?"
+2022,Climate,88,Engagement,C12.3a,2,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?"
+2022,Climate,90,Engagement,C12.3b,2,"Provide details of the trade associations your organization engages with which are likely to take a position on any policy, law or regulation that may"
+2022,Climate,92,Engagement,C12.3c,2,"Provide details of the funding you provided to other organizations in the reporting year whose activities could influence policy, law, or regulation that"
+2022,Climate,93,Engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2022,Climate,95,Biodiversity,C15.1,2,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?
+2022,Climate,96,Biodiversity,C15.6,2,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP
+2023,Climate,3,Governance,C1.1,2,Is there board-level oversight of climate-related issues within your organization?
+2023,Climate,3,Governance,C1.1a,2,Identify the position(s) (do not include any names) of the individual(s) on the board with responsibility for climate-related issues.
+2023,Climate,3,Governance,C1.1b,2,Provide further details on the board’s oversight of climate-related issues.
+2023,Climate,3,Governance,C1.1d,2,Does your organization have at least one board member with competence on climate-related issues?
+2023,Climate,4,Governance,C1.2,2,Provide the highest management-level position(s) or committee(s) with responsibility for climate-related issues.
+2023,Climate,4,Governance,C1.3,2,"Do you provide incentives for the management of climate-related issues, including the attainment of targets?"
+2023,Climate,4,Governance,C1.3a,2,Provide further details on the incentives provided for the management of climate-related issues (do not include the names of individuals).
+2023,Climate,122,Engagement,C12.3,2,"Does your organization engage in activities that could either directly or indirectly influence policy, law, or regulation that may impact the climate?"
+2023,Climate,123,Engagement,C12.3a,2,"On what policy, law, or regulation that may impact the climate has your organization been engaging directly with policy makers in the reporting year?"
+2023,Climate,125,Engagement,C12.3b,2,"Provide details of the trade associations your organization is a member of, or engages with, which are likely to take a position on any policy, law or"
+2023,Climate,128,Engagement,C12.3c,2,"Provide details of the funding you provided to other organizations or individuals in the reporting year whose activities could influence policy, law, or"
+2023,Climate,128,Engagement,C12.4,2,Have you published information about your organization’s response to climate change and GHG emissions performance for this reporting year in places
+2023,Climate,130,Engagement,C12.5,2,"Indicate the collaborative frameworks, initiatives and/or commitments related to environmental issues for which you are a signatory/member."
+2023,Climate,130,Biodiversity,C15.1,2,Is there board-level oversight and/or executive management-level responsibility for biodiversity-related issues within your organization?
+2023,Climate,131,Biodiversity,C15.7,2,Have you published information about your organization’s response to biodiversity-related issues for this reporting year in places other than in your CDP
+2024,Corporate,23,Governance,4.1,2,Does your organization have a board of directors or an equivalent governing body?
+2024,Corporate,23,Governance,4.1.1,3,Board of directors or equivalent governing body
+2024,Corporate,23,Governance,4.1.2,3,Frequency with which the board or equivalent meets
+2024,Corporate,23,Governance,4.1.3,3,Types of directors your board or equivalent is comprised of
+2024,Corporate,23,Governance,4.1.4,3,Board diversity and inclusion policy
+2024,Corporate,23,Governance,4.1.5,3,Briefly describe what the policy covers
+2024,Corporate,33,Governance,4.10,2,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2024,Corporate,33,Governance,4.10.1,3,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2024,Corporate,33,Governance,4.10.2,3,Collaborative framework or initiative
+2024,Corporate,33,Governance,4.11,2,"In the reporting year, did your organization engage in activities that could directly or indirectly influence policy, law,"
+2024,Corporate,33,Governance,4.11.1,3,"External engagement activities that could directly or indirectly influence policy, law, or regulation that may impact"
+2024,Corporate,34,Governance,4.11.3,3,Global environmental treaties or policy goals in line with public commitment or position statement
+2024,Corporate,34,Governance,4.11.5,3,Indicate whether your organization is registered on a transparency register
+2024,Corporate,34,Governance,4.11.6,3,Types of transparency register your organization is registered on
+2024,Corporate,34,Governance,4.11.7,3,Disclose the transparency registers on which your organization is registered & the relevant ID numbers for your
+2024,Corporate,61,Governance,4.12,2,Have you published information about your organization’s response to environmental issues for this reporting year
+2024,Corporate,25,Governance,4.2,2,Does your organization’s board have competency on environmental issues?
+2024,Corporate,25,Governance,4.2.1,3,Board-level competency on this environmental issue
+2024,Corporate,26,Governance,4.2.2,3,Mechanisms to maintain an environmentally competent board
+2024,Corporate,26,Governance,4.2.3,3,Environmental expertise of the board member
+2024,Corporate,26,Governance,4.3,2,Is there management-level responsibility for environmental issues within your organization?
+2024,Corporate,26,Governance,4.3.1,3,Provide the highest senior management-level positions or committees with responsibility for environmental issues
+2024,Corporate,28,Governance,4.5,2,"Do you provide monetary incentives for the management of environmental issues, including the attainment of"
+2024,Corporate,28,Governance,4.5.1,3,Provision of monetary incentives related to this environmental issue
+2024,Corporate,30,Governance,4.6,2,Does your organization have an environmental policy that addresses environmental issues?
+2025,Corporate,21,Governance,4.1,2,Does your organization have a board of directors or an equivalent governing body?
+2025,Corporate,21,Governance,4.1.1,3,Board of directors or equivalent governing body
+2025,Corporate,21,Governance,4.1.2,3,Frequency with which the board or equivalent meets
+2025,Corporate,21,Governance,4.1.3,3,Types of directors your board or equivalent is comprised of
+2025,Corporate,21,Governance,4.1.4,3,Board diversity and inclusion policy
+2025,Corporate,21,Governance,4.1.5,3,Briefly describe what the policy covers
+2025,Corporate,30,Governance,4.10,2,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2025,Corporate,30,Governance,4.10.1,3,Are you a signatory or member of any environmental collaborative frameworks or initiatives?
+2025,Corporate,30,Governance,4.10.2,3,Collaborative framework or initiative
+2025,Corporate,31,Governance,4.11,2,"In the reporting year, did your organization engage in activities that could directly or indirectly influence policy, law,"
+2025,Corporate,31,Governance,4.11.1,3,"External engagement activities that could directly or indirectly influence policy, law, or regulation that may impact"
+2025,Corporate,31,Governance,4.11.3,3,Global environmental treaties or policy goals in line with public commitment or position statement
+2025,Corporate,32,Governance,4.11.5,3,Indicate whether your organization is registered on a transparency register
+2025,Corporate,32,Governance,4.11.6,3,Types of transparency register your organization is registered on
+2025,Corporate,32,Governance,4.11.7,3,Disclose the transparency registers on which your organization is registered & the relevant ID numbers for your
+2025,Corporate,54,Governance,4.12,2,Have you published information about your organization’s response to environmental issues for this reporting year
+2025,Corporate,23,Governance,4.2,2,Does your organization’s board have competency on environmental issues?
+2025,Corporate,23,Governance,4.2.1,3,Board-level competency on this environmental issue
+2025,Corporate,23,Governance,4.2.2,3,Mechanisms to maintain an environmentally competent board
+2025,Corporate,24,Governance,4.2.3,3,Environmental expertise of the board member
+2025,Corporate,24,Governance,4.3,2,Is there management-level responsibility for environmental issues within your organization?
+2025,Corporate,24,Governance,4.3.1,3,Provide the highest senior management-level positions or committees with responsibility for environmental issues
+2025,Corporate,26,Governance,4.5,2,"Do you provide monetary incentives for the management of environmental issues, including the attainment of"
+2025,Corporate,26,Governance,4.5.1,3,Provide further details on the monetary incentives provided for the management of environmental issues (do not
+2025,Corporate,28,Governance,4.6,2,Does your organization have an environmental policy that addresses environmental issues?
